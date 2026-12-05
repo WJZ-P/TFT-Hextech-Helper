@@ -1,0 +1,373 @@
+{
+  "id": "30d2627cca0927d96df0fe6aefd9575d",
+  "name": "舞者佛耶戈",
+  "season": "S19",
+  "finalComp": {
+    "champions": [
+      {
+        "name": "阿木木",
+        "isCore": true,
+        "items": [
+          "石像鬼石板甲",
+          "狂徒铠甲",
+          "振奋盔甲"
+        ],
+        "position": "R1_C4",
+        "starTarget": 3
+      },
+      {
+        "name": "盖伦",
+        "isCore": true,
+        "items": [
+          "薄暮法袍",
+          "日炎斗篷"
+        ],
+        "position": "R3_C2",
+        "starTarget": 2
+      },
+      {
+        "name": "佛耶戈",
+        "isCore": true,
+        "items": [
+          "无尽之刃",
+          "正义之手",
+          "夜之锋刃"
+        ],
+        "position": "R4_C1",
+        "starTarget": 3
+      },
+      {
+        "name": "贝蕾亚",
+        "isCore": true,
+        "items": [
+          "饮血剑",
+          "斯特拉克的挑战护手",
+          "泰坦的坚决"
+        ],
+        "position": "R4_C2",
+        "starTarget": 3
+      },
+      {
+        "name": "永恩",
+        "isCore": true,
+        "items": [
+          "窃贼手套"
+        ],
+        "position": "R4_C3",
+        "starTarget": 2
+      },
+      {
+        "name": "凯隐",
+        "isCore": false,
+        "position": "R4_C5",
+        "starTarget": 2
+      },
+      {
+        "name": "卡特琳娜",
+        "isCore": false,
+        "position": "R4_C6",
+        "starTarget": 2
+      },
+      {
+        "name": "卡蜜尔",
+        "isCore": false,
+        "position": "R4_C7",
+        "starTarget": 2
+      }
+    ],
+    "traits": [
+      {
+        "key": "DA_Mosher19",
+        "style": 3,
+        "numUnits": 6
+      },
+      {
+        "key": "DA_Choreographer19",
+        "style": 1,
+        "numUnits": 2
+      },
+      {
+        "key": "DA_Heartsteel19",
+        "style": 1,
+        "numUnits": 2
+      },
+      {
+        "key": "DA_Amumu19_UniqueTrait",
+        "style": 1,
+        "numUnits": 1
+      },
+      {
+        "key": "DA_Garen19_UniqueTrait",
+        "style": 1,
+        "numUnits": 1
+      },
+      {
+        "key": "DA_Pentakill19",
+        "style": 0,
+        "numUnits": 1
+      },
+      {
+        "key": "DA_IonicSpark19",
+        "style": 0,
+        "numUnits": 1
+      },
+      {
+        "key": "DA_Virtuosos19",
+        "style": 0,
+        "numUnits": 1
+      },
+      {
+        "key": "DA_DemonVision19",
+        "style": 0,
+        "numUnits": 1
+      }
+    ]
+  },
+  "stages": {
+    "level5": {
+      "champions": [
+        {
+          "name": "凯隐",
+          "isCore": false,
+          "position": "R1_C1"
+        },
+        {
+          "name": "佛耶戈",
+          "isCore": true,
+          "position": "R1_C2"
+        },
+        {
+          "name": "奥拉夫",
+          "isCore": false,
+          "position": "R1_C3"
+        },
+        {
+          "name": "塔里克",
+          "isCore": false,
+          "position": "R1_C4"
+        },
+        {
+          "name": "纳尔",
+          "isCore": false,
+          "position": "R4_C1"
+        }
+      ],
+      "traits": [
+        {
+          "key": "DA_Pentakill19",
+          "style": 1,
+          "numUnits": 3
+        },
+        {
+          "key": "DA_Mosher19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Juggernaut19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Heartsteel19",
+          "style": 1,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Choreographer19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_DemonVision19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_OceanSong19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Trickshot19",
+          "style": 0,
+          "numUnits": 1
+        }
+      ],
+      "tips": "前期过渡阵容"
+    },
+    "level7": {
+      "champions": [
+        {
+          "name": "阿木木",
+          "isCore": true,
+          "position": "R1_C4"
+        },
+        {
+          "name": "佛耶戈",
+          "isCore": true,
+          "position": "R4_C1"
+        },
+        {
+          "name": "贝蕾亚",
+          "isCore": true,
+          "position": "R4_C2"
+        },
+        {
+          "name": "永恩",
+          "isCore": true,
+          "position": "R4_C3"
+        },
+        {
+          "name": "凯隐",
+          "isCore": false,
+          "position": "R4_C5"
+        },
+        {
+          "name": "卡特琳娜",
+          "isCore": false,
+          "position": "R4_C6"
+        },
+        {
+          "name": "卡蜜尔",
+          "isCore": false,
+          "position": "R4_C7"
+        }
+      ],
+      "traits": [
+        {
+          "key": "DA_Mosher19",
+          "style": 3,
+          "numUnits": 6
+        },
+        {
+          "key": "DA_Heartsteel19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Amumu19_UniqueTrait",
+          "style": 1,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Pentakill19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Choreographer19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_IonicSpark19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Virtuosos19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_DemonVision19",
+          "style": 0,
+          "numUnits": 1
+        }
+      ],
+      "tips": "中期过渡阵容"
+    },
+    "level8": {
+      "champions": [
+        {
+          "name": "阿木木",
+          "isCore": true,
+          "position": "R1_C4"
+        },
+        {
+          "name": "盖伦",
+          "isCore": true,
+          "position": "R3_C2"
+        },
+        {
+          "name": "佛耶戈",
+          "isCore": true,
+          "position": "R4_C1"
+        },
+        {
+          "name": "贝蕾亚",
+          "isCore": true,
+          "position": "R4_C2"
+        },
+        {
+          "name": "永恩",
+          "isCore": true,
+          "position": "R4_C3"
+        },
+        {
+          "name": "凯隐",
+          "isCore": false,
+          "position": "R4_C5"
+        },
+        {
+          "name": "卡特琳娜",
+          "isCore": false,
+          "position": "R4_C6"
+        },
+        {
+          "name": "卡蜜尔",
+          "isCore": false,
+          "position": "R4_C7"
+        }
+      ],
+      "traits": [
+        {
+          "key": "DA_Mosher19",
+          "style": 3,
+          "numUnits": 6
+        },
+        {
+          "key": "DA_Choreographer19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Heartsteel19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Amumu19_UniqueTrait",
+          "style": 1,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Garen19_UniqueTrait",
+          "style": 1,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Pentakill19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_IonicSpark19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Virtuosos19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_DemonVision19",
+          "style": 0,
+          "numUnits": 1
+        }
+      ]
+    }
+  }
+}

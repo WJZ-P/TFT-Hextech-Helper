@@ -1,0 +1,367 @@
+{
+  "id": "ed9320cfc95ea9071d59b537df1b93ab",
+  "name": "海之歌男枪",
+  "season": "S19",
+  "finalComp": {
+    "champions": [
+      {
+        "name": "扎克",
+        "isCore": true,
+        "items": [
+          "石像鬼石板甲",
+          "狂徒铠甲",
+          "振奋盔甲"
+        ],
+        "position": "R1_C4",
+        "starTarget": 3
+      },
+      {
+        "name": "塔里克",
+        "isCore": false,
+        "position": "R2_C5",
+        "starTarget": 2
+      },
+      {
+        "name": "格雷福斯",
+        "isCore": true,
+        "items": [
+          "正义之手",
+          "斯特拉克的挑战护手",
+          "泰坦的坚决"
+        ],
+        "position": "R3_C1",
+        "starTarget": 3
+      },
+      {
+        "name": "派克",
+        "isCore": true,
+        "items": [
+          "窃贼手套",
+          "正义之手",
+          "斯特拉克的挑战护手"
+        ],
+        "position": "R3_C3",
+        "starTarget": 2
+      },
+      {
+        "name": "雷克顿",
+        "isCore": false,
+        "position": "R3_C4",
+        "starTarget": 2
+      },
+      {
+        "name": "俄洛伊",
+        "isCore": false,
+        "position": "R3_C5",
+        "starTarget": 2
+      },
+      {
+        "name": "塔莉垭",
+        "isCore": true,
+        "items": [
+          "珠光护手",
+          "朔极之矛",
+          "灭世者的死亡之帽"
+        ],
+        "position": "R4_C1",
+        "starTarget": 2
+      },
+      {
+        "name": "悠米",
+        "isCore": true,
+        "items": [
+          "海之歌纹章",
+          "虚空之杖",
+          "莫雷洛秘典"
+        ],
+        "position": "R4_C2",
+        "starTarget": 2
+      },
+      {
+        "name": "辛德拉",
+        "isCore": false,
+        "position": "R4_C7",
+        "starTarget": 2
+      }
+    ],
+    "traits": [
+      {
+        "key": "DA_OceanSong19",
+        "style": 2,
+        "numUnits": 6
+      },
+      {
+        "key": "DA_Juggernaut19",
+        "style": 1,
+        "numUnits": 2
+      },
+      {
+        "key": "DA_Renegade19",
+        "style": 1,
+        "numUnits": 2
+      },
+      {
+        "key": "DA_Frontman19",
+        "style": 1,
+        "numUnits": 2
+      },
+      {
+        "key": "DA_Illbeats19",
+        "style": 1,
+        "numUnits": 2
+      },
+      {
+        "key": "DA_Encore19",
+        "style": 1,
+        "numUnits": 2
+      },
+      {
+        "key": "DA_DemonVision19",
+        "style": 0,
+        "numUnits": 1
+      },
+      {
+        "key": "DA_Choreographer19",
+        "style": 0,
+        "numUnits": 1
+      }
+    ]
+  },
+  "stages": {
+    "level5": {
+      "champions": [
+        {
+          "name": "扎克",
+          "isCore": true,
+          "position": "R1_C6"
+        },
+        {
+          "name": "雷克顿",
+          "isCore": false,
+          "position": "R1_C7"
+        },
+        {
+          "name": "斯维因",
+          "isCore": false,
+          "position": "R2_C5"
+        },
+        {
+          "name": "派克",
+          "isCore": true,
+          "position": "R3_C6"
+        },
+        {
+          "name": "佐伊",
+          "isCore": false,
+          "position": "R3_C7"
+        }
+      ],
+      "traits": [
+        {
+          "key": "DA_OceanSong19",
+          "style": 1,
+          "numUnits": 3
+        },
+        {
+          "key": "DA_Frontman19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Arcanist19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_DemonVision19",
+          "style": 0,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Juggernaut19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Renegade19",
+          "style": 0,
+          "numUnits": 1
+        }
+      ],
+      "tips": "前期过渡阵容"
+    },
+    "level8": {
+      "champions": [
+        {
+          "name": "扎克",
+          "isCore": true,
+          "position": "R1_C4"
+        },
+        {
+          "name": "雷克顿",
+          "isCore": false,
+          "position": "R2_C3"
+        },
+        {
+          "name": "塔里克",
+          "isCore": false,
+          "position": "R2_C5"
+        },
+        {
+          "name": "格雷福斯",
+          "isCore": true,
+          "position": "R3_C1"
+        },
+        {
+          "name": "派克",
+          "isCore": true,
+          "position": "R3_C3"
+        },
+        {
+          "name": "俄洛伊",
+          "isCore": false,
+          "position": "R3_C4"
+        },
+        {
+          "name": "塔莉垭",
+          "isCore": true,
+          "position": "R4_C1"
+        },
+        {
+          "name": "悠米",
+          "isCore": true,
+          "position": "R4_C2"
+        }
+      ],
+      "traits": [
+        {
+          "key": "DA_OceanSong19",
+          "style": 2,
+          "numUnits": 5
+        },
+        {
+          "key": "DA_Juggernaut19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Frontman19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Renegade19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Illbeats19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Encore19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_DemonVision19",
+          "style": 0,
+          "numUnits": 1
+        }
+      ],
+      "tips": "中期过渡阵容"
+    },
+    "level9": {
+      "champions": [
+        {
+          "name": "扎克",
+          "isCore": true,
+          "position": "R1_C4"
+        },
+        {
+          "name": "塔里克",
+          "isCore": false,
+          "position": "R2_C5"
+        },
+        {
+          "name": "格雷福斯",
+          "isCore": true,
+          "position": "R3_C1"
+        },
+        {
+          "name": "派克",
+          "isCore": true,
+          "position": "R3_C3"
+        },
+        {
+          "name": "雷克顿",
+          "isCore": false,
+          "position": "R3_C4"
+        },
+        {
+          "name": "俄洛伊",
+          "isCore": false,
+          "position": "R3_C5"
+        },
+        {
+          "name": "塔莉垭",
+          "isCore": true,
+          "position": "R4_C1"
+        },
+        {
+          "name": "悠米",
+          "isCore": true,
+          "position": "R4_C2"
+        },
+        {
+          "name": "辛德拉",
+          "isCore": false,
+          "position": "R4_C7"
+        }
+      ],
+      "traits": [
+        {
+          "key": "DA_OceanSong19",
+          "style": 2,
+          "numUnits": 6
+        },
+        {
+          "key": "DA_Juggernaut19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Renegade19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Frontman19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Illbeats19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Encore19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_DemonVision19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Choreographer19",
+          "style": 0,
+          "numUnits": 1
+        }
+      ]
+    }
+  }
+}

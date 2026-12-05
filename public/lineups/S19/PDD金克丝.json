@@ -1,0 +1,488 @@
+{
+  "id": "9c68cdf6cd45d5ec76378c064273803d",
+  "name": "PDD金克丝",
+  "season": "S19",
+  "finalComp": {
+    "champions": [
+      {
+        "name": "加里奥",
+        "isCore": false,
+        "position": "R1_C2",
+        "starTarget": 2
+      },
+      {
+        "name": "布隆",
+        "isCore": false,
+        "position": "R1_C4",
+        "starTarget": 2
+      },
+      {
+        "name": "安妮",
+        "isCore": false,
+        "position": "R1_C5",
+        "starTarget": 2
+      },
+      {
+        "name": "希瓦娜",
+        "isCore": true,
+        "items": [
+          "冕卫",
+          "石像鬼石板甲",
+          "振奋盔甲"
+        ],
+        "position": "R1_C6",
+        "starTarget": 3
+      },
+      {
+        "name": "史密奇",
+        "isCore": true,
+        "items": [
+          "饮血剑",
+          "斯特拉克的挑战护手",
+          "泰坦的坚决"
+        ],
+        "position": "R3_C7",
+        "starTarget": 1
+      },
+      {
+        "name": "梅尔",
+        "isCore": true,
+        "items": [
+          "蓝霸符",
+          "虚空之杖",
+          "莫雷洛秘典"
+        ],
+        "position": "R4_C1",
+        "starTarget": 2
+      },
+      {
+        "name": "卢锡安",
+        "isCore": false,
+        "position": "R4_C2",
+        "starTarget": 2
+      },
+      {
+        "name": "悠米",
+        "isCore": true,
+        "items": [
+          "蓝霸符",
+          "珠光护手",
+          "灭世者的死亡之帽"
+        ],
+        "position": "R4_C6",
+        "starTarget": 2
+      },
+      {
+        "name": "金克丝",
+        "isCore": true,
+        "items": [
+          "无尽之刃",
+          "鬼索的狂暴之刃",
+          "海妖之怒"
+        ],
+        "position": "R4_C7",
+        "starTarget": 3
+      }
+    ],
+    "traits": [
+      {
+        "key": "DA_Jazz19",
+        "style": 2,
+        "numUnits": 3
+      },
+      {
+        "key": "DA_IonicSpark19",
+        "style": 1,
+        "numUnits": 3
+      },
+      {
+        "key": "DA_Frontman19",
+        "style": 1,
+        "numUnits": 2
+      },
+      {
+        "key": "DA_Illbeats19",
+        "style": 1,
+        "numUnits": 2
+      },
+      {
+        "key": "DA_Juggernaut19",
+        "style": 1,
+        "numUnits": 2
+      },
+      {
+        "key": "DA_Arcanist19",
+        "style": 1,
+        "numUnits": 2
+      },
+      {
+        "key": "DA_Hitmaker19",
+        "style": 1,
+        "numUnits": 2
+      },
+      {
+        "key": "DA_Encore19",
+        "style": 1,
+        "numUnits": 2
+      },
+      {
+        "key": "DA_RnB19",
+        "style": 1,
+        "numUnits": 1
+      },
+      {
+        "key": "DA_Mosher19",
+        "style": 0,
+        "numUnits": 1
+      }
+    ]
+  },
+  "stages": {
+    "level5": {
+      "champions": [
+        {
+          "name": "瑟提",
+          "isCore": false,
+          "position": "R1_C3"
+        },
+        {
+          "name": "安妮",
+          "isCore": false,
+          "position": "R1_C4"
+        },
+        {
+          "name": "伊莉丝",
+          "isCore": false,
+          "position": "R1_C5"
+        },
+        {
+          "name": "芸阿娜",
+          "isCore": false,
+          "position": "R4_C1"
+        },
+        {
+          "name": "吉格斯",
+          "isCore": false,
+          "position": "R4_C2"
+        }
+      ],
+      "traits": [
+        {
+          "key": "DA_IonicSpark19",
+          "style": 1,
+          "numUnits": 3
+        },
+        {
+          "key": "DA_Frontman19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Arcanist19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Swiftstriker19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Heartsteel19",
+          "style": 1,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Juggernaut19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_GlitterBomb19",
+          "style": 0,
+          "numUnits": 1
+        }
+      ],
+      "tips": "前期过渡阵容"
+    },
+    "level6": {
+      "champions": [
+        {
+          "name": "加里奥",
+          "isCore": false,
+          "position": "R1_C3"
+        },
+        {
+          "name": "伊莉丝",
+          "isCore": false,
+          "position": "R1_C4"
+        },
+        {
+          "name": "布隆",
+          "isCore": false,
+          "position": "R1_C5"
+        },
+        {
+          "name": "安妮",
+          "isCore": false,
+          "position": "R2_C4"
+        },
+        {
+          "name": "金克丝",
+          "isCore": true,
+          "position": "R4_C1"
+        },
+        {
+          "name": "卢锡安",
+          "isCore": false,
+          "position": "R4_C2"
+        }
+      ],
+      "traits": [
+        {
+          "key": "DA_IonicSpark19",
+          "style": 1,
+          "numUnits": 3
+        },
+        {
+          "key": "DA_Jazz19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Frontman19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Juggernaut19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Hitmaker19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Illbeats19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Arcanist19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Encore19",
+          "style": 0,
+          "numUnits": 1
+        }
+      ],
+      "tips": "中期过渡阵容"
+    },
+    "level9": {
+      "champions": [
+        {
+          "name": "加里奥",
+          "isCore": false,
+          "position": "R1_C2"
+        },
+        {
+          "name": "布隆",
+          "isCore": false,
+          "position": "R1_C4"
+        },
+        {
+          "name": "安妮",
+          "isCore": false,
+          "position": "R1_C5"
+        },
+        {
+          "name": "希瓦娜",
+          "isCore": true,
+          "position": "R1_C6"
+        },
+        {
+          "name": "史密奇",
+          "isCore": true,
+          "position": "R3_C7"
+        },
+        {
+          "name": "梅尔",
+          "isCore": true,
+          "position": "R4_C1"
+        },
+        {
+          "name": "卢锡安",
+          "isCore": false,
+          "position": "R4_C2"
+        },
+        {
+          "name": "悠米",
+          "isCore": true,
+          "position": "R4_C6"
+        },
+        {
+          "name": "金克丝",
+          "isCore": true,
+          "position": "R4_C7"
+        }
+      ],
+      "traits": [
+        {
+          "key": "DA_Jazz19",
+          "style": 2,
+          "numUnits": 3
+        },
+        {
+          "key": "DA_IonicSpark19",
+          "style": 1,
+          "numUnits": 3
+        },
+        {
+          "key": "DA_Frontman19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Illbeats19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Juggernaut19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Arcanist19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Hitmaker19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Encore19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_RnB19",
+          "style": 1,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Mosher19",
+          "style": 0,
+          "numUnits": 1
+        }
+      ]
+    },
+    "level8": {
+      "champions": [
+        {
+          "name": "加里奥",
+          "isCore": false,
+          "position": "R1_C2"
+        },
+        {
+          "name": "布隆",
+          "isCore": false,
+          "position": "R1_C4"
+        },
+        {
+          "name": "安妮",
+          "isCore": false,
+          "position": "R1_C5"
+        },
+        {
+          "name": "希瓦娜",
+          "isCore": true,
+          "position": "R1_C6"
+        },
+        {
+          "name": "史密奇",
+          "isCore": true,
+          "position": "R3_C7"
+        },
+        {
+          "name": "梅尔",
+          "isCore": true,
+          "position": "R4_C1"
+        },
+        {
+          "name": "卢锡安",
+          "isCore": false,
+          "position": "R4_C2"
+        },
+        {
+          "name": "悠米",
+          "isCore": true,
+          "position": "R4_C6"
+        },
+        {
+          "name": "金克丝",
+          "isCore": true,
+          "position": "R4_C7"
+        }
+      ],
+      "traits": [
+        {
+          "key": "DA_Jazz19",
+          "style": 2,
+          "numUnits": 3
+        },
+        {
+          "key": "DA_IonicSpark19",
+          "style": 1,
+          "numUnits": 3
+        },
+        {
+          "key": "DA_Frontman19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Illbeats19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Juggernaut19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Arcanist19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Hitmaker19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Encore19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_RnB19",
+          "style": 1,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Mosher19",
+          "style": 0,
+          "numUnits": 1
+        }
+      ]
+    }
+  }
+}

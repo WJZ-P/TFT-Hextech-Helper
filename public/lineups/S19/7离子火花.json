@@ -1,0 +1,493 @@
+{
+  "id": "d4e86e6c8a4c8678e29488d9f9a93bd9",
+  "name": "7离子火花",
+  "season": "S19",
+  "finalComp": {
+    "champions": [
+      {
+        "name": "希瓦娜",
+        "isCore": true,
+        "items": [
+          "狂徒铠甲",
+          "振奋盔甲",
+          "石像鬼石板甲"
+        ],
+        "position": "R1_C4",
+        "starTarget": 3
+      },
+      {
+        "name": "提伯斯",
+        "isCore": false,
+        "position": "R1_C5",
+        "starTarget": 2
+      },
+      {
+        "name": "安妮",
+        "isCore": false,
+        "position": "R2_C3",
+        "starTarget": 3
+      },
+      {
+        "name": "格温",
+        "isCore": true,
+        "items": [
+          "正义之手",
+          "珠光护手",
+          "虚空之杖"
+        ],
+        "position": "R2_C4",
+        "starTarget": 2
+      },
+      {
+        "name": "伊莉丝",
+        "isCore": false,
+        "position": "R2_C5",
+        "starTarget": 2
+      },
+      {
+        "name": "阿萝拉",
+        "isCore": false,
+        "position": "R3_C4",
+        "starTarget": 1
+      },
+      {
+        "name": "蕾欧娜",
+        "isCore": false,
+        "position": "R3_C5",
+        "starTarget": 1
+      },
+      {
+        "name": "金克丝",
+        "isCore": true,
+        "items": [
+          "鬼索的狂暴之刃",
+          "海妖之怒",
+          "最后的轻语"
+        ],
+        "position": "R4_C1",
+        "starTarget": 3
+      },
+      {
+        "name": "厄运小姐",
+        "isCore": false,
+        "position": "R4_C7",
+        "starTarget": 1
+      }
+    ],
+    "traits": [
+      {
+        "key": "DA_IonicSpark19",
+        "style": 3,
+        "numUnits": 7
+      },
+      {
+        "key": "DA_Frontman19",
+        "style": 1,
+        "numUnits": 2
+      },
+      {
+        "key": "DA_Bodyguard19",
+        "style": 1,
+        "numUnits": 2
+      },
+      {
+        "key": "DA_Hitmaker19",
+        "style": 1,
+        "numUnits": 2
+      },
+      {
+        "key": "DA_Gwen19_UniqueTrait",
+        "style": 1,
+        "numUnits": 1
+      },
+      {
+        "key": "DA_MissFortune19_UniqueTrait",
+        "style": 1,
+        "numUnits": 1
+      },
+      {
+        "key": "DA_Arcanist19",
+        "style": 0,
+        "numUnits": 1
+      },
+      {
+        "key": "DA_Juggernaut19",
+        "style": 0,
+        "numUnits": 1
+      },
+      {
+        "key": "DA_Renegade19",
+        "style": 0,
+        "numUnits": 1
+      },
+      {
+        "key": "DA_KDA19",
+        "style": 0,
+        "numUnits": 1
+      },
+      {
+        "key": "DA_Manager19",
+        "style": 0,
+        "numUnits": 1
+      }
+    ]
+  },
+  "stages": {
+    "level5": {
+      "champions": [
+        {
+          "name": "可酷伯",
+          "isCore": false,
+          "position": "R1_C3"
+        },
+        {
+          "name": "安妮",
+          "isCore": false,
+          "position": "R1_C4"
+        },
+        {
+          "name": "伊莉丝",
+          "isCore": false,
+          "position": "R1_C5"
+        },
+        {
+          "name": "芸阿娜",
+          "isCore": false,
+          "position": "R4_C1"
+        },
+        {
+          "name": "吉格斯",
+          "isCore": false,
+          "position": "R4_C2"
+        }
+      ],
+      "traits": [
+        {
+          "key": "DA_IonicSpark19",
+          "style": 1,
+          "numUnits": 3
+        },
+        {
+          "key": "DA_GlitterBomb19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Frontman19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Arcanist19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Swiftstriker19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Juggernaut19",
+          "style": 0,
+          "numUnits": 1
+        }
+      ],
+      "tips": "前期过渡阵容"
+    },
+    "level7": {
+      "champions": [
+        {
+          "name": "可酷伯",
+          "isCore": false,
+          "position": "R1_C2"
+        },
+        {
+          "name": "贝蕾亚",
+          "isCore": false,
+          "position": "R1_C3"
+        },
+        {
+          "name": "安妮",
+          "isCore": false,
+          "position": "R1_C4"
+        },
+        {
+          "name": "伊莉丝",
+          "isCore": false,
+          "position": "R1_C5"
+        },
+        {
+          "name": "芸阿娜",
+          "isCore": false,
+          "position": "R4_C1"
+        },
+        {
+          "name": "吉格斯",
+          "isCore": false,
+          "position": "R4_C2"
+        },
+        {
+          "name": "拉克丝",
+          "isCore": false,
+          "position": "R4_C3"
+        }
+      ],
+      "traits": [
+        {
+          "key": "DA_IonicSpark19",
+          "style": 2,
+          "numUnits": 5
+        },
+        {
+          "key": "DA_GlitterBomb19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Frontman19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Arcanist19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Swiftstriker19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Mosher19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Juggernaut19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Prodigy19",
+          "style": 0,
+          "numUnits": 1
+        }
+      ],
+      "tips": "中期过渡阵容"
+    },
+    "level9": {
+      "champions": [
+        {
+          "name": "希瓦娜",
+          "isCore": true,
+          "position": "R1_C4"
+        },
+        {
+          "name": "提伯斯",
+          "isCore": false,
+          "position": "R1_C5"
+        },
+        {
+          "name": "安妮",
+          "isCore": false,
+          "position": "R2_C3"
+        },
+        {
+          "name": "格温",
+          "isCore": true,
+          "position": "R2_C4"
+        },
+        {
+          "name": "伊莉丝",
+          "isCore": false,
+          "position": "R2_C5"
+        },
+        {
+          "name": "阿萝拉",
+          "isCore": false,
+          "position": "R3_C4"
+        },
+        {
+          "name": "蕾欧娜",
+          "isCore": false,
+          "position": "R3_C5"
+        },
+        {
+          "name": "金克丝",
+          "isCore": true,
+          "position": "R4_C1"
+        },
+        {
+          "name": "厄运小姐",
+          "isCore": false,
+          "position": "R4_C7"
+        }
+      ],
+      "traits": [
+        {
+          "key": "DA_IonicSpark19",
+          "style": 3,
+          "numUnits": 7
+        },
+        {
+          "key": "DA_Frontman19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Bodyguard19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Hitmaker19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Gwen19_UniqueTrait",
+          "style": 1,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_MissFortune19_UniqueTrait",
+          "style": 1,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Arcanist19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Juggernaut19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Renegade19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_KDA19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Manager19",
+          "style": 0,
+          "numUnits": 1
+        }
+      ]
+    },
+    "level8": {
+      "champions": [
+        {
+          "name": "希瓦娜",
+          "isCore": true,
+          "position": "R1_C4"
+        },
+        {
+          "name": "提伯斯",
+          "isCore": false,
+          "position": "R1_C5"
+        },
+        {
+          "name": "安妮",
+          "isCore": false,
+          "position": "R2_C3"
+        },
+        {
+          "name": "格温",
+          "isCore": true,
+          "position": "R2_C4"
+        },
+        {
+          "name": "伊莉丝",
+          "isCore": false,
+          "position": "R2_C5"
+        },
+        {
+          "name": "阿萝拉",
+          "isCore": false,
+          "position": "R3_C4"
+        },
+        {
+          "name": "蕾欧娜",
+          "isCore": false,
+          "position": "R3_C5"
+        },
+        {
+          "name": "金克丝",
+          "isCore": true,
+          "position": "R4_C1"
+        },
+        {
+          "name": "厄运小姐",
+          "isCore": false,
+          "position": "R4_C7"
+        }
+      ],
+      "traits": [
+        {
+          "key": "DA_IonicSpark19",
+          "style": 3,
+          "numUnits": 7
+        },
+        {
+          "key": "DA_Frontman19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Bodyguard19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Hitmaker19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Gwen19_UniqueTrait",
+          "style": 1,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_MissFortune19_UniqueTrait",
+          "style": 1,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Arcanist19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Juggernaut19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Renegade19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_KDA19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Manager19",
+          "style": 0,
+          "numUnits": 1
+        }
+      ]
+    }
+  }
+}

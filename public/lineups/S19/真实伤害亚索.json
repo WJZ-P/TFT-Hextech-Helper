@@ -1,0 +1,397 @@
+{
+  "id": "b3110517727009b96b5444ba67a6daae",
+  "name": "真实伤害亚索",
+  "season": "S19",
+  "finalComp": {
+    "champions": [
+      {
+        "name": "蕾欧娜",
+        "isCore": false,
+        "position": "R1_C1",
+        "starTarget": 1
+      },
+      {
+        "name": "艾克",
+        "isCore": false,
+        "position": "R1_C2",
+        "starTarget": 2
+      },
+      {
+        "name": "凯南",
+        "isCore": false,
+        "position": "R1_C3",
+        "starTarget": 2
+      },
+      {
+        "name": "永恩",
+        "isCore": false,
+        "position": "R1_C4",
+        "starTarget": 1
+      },
+      {
+        "name": "亚索",
+        "isCore": true,
+        "items": [
+          "夜之锋刃",
+          "正义之手",
+          "无尽之刃"
+        ],
+        "position": "R1_C5",
+        "starTarget": 3
+      },
+      {
+        "name": "蒙多医生",
+        "isCore": true,
+        "items": [
+          "振奋盔甲",
+          "石像鬼石板甲",
+          "薄暮法袍"
+        ],
+        "position": "R1_C6",
+        "starTarget": 2
+      },
+      {
+        "name": "真实伤害阿卡丽",
+        "isCore": true,
+        "items": [
+          "夜之锋刃",
+          "珠光护手",
+          "红霸符"
+        ],
+        "position": "R2_C7",
+        "starTarget": 2
+      },
+      {
+        "name": "赛娜",
+        "isCore": false,
+        "position": "R4_C1",
+        "starTarget": 2
+      },
+      {
+        "name": "厄运小姐",
+        "isCore": false,
+        "position": "R4_C7",
+        "starTarget": 1
+      }
+    ],
+    "traits": [
+      {
+        "key": "DA_TrueDamage19",
+        "style": 2,
+        "numUnits": 5
+      },
+      {
+        "key": "DA_Bodyguard19",
+        "style": 1,
+        "numUnits": 2
+      },
+      {
+        "key": "DA_Manager19",
+        "style": 1,
+        "numUnits": 2
+      },
+      {
+        "key": "DA_Mosher19",
+        "style": 1,
+        "numUnits": 2
+      },
+      {
+        "key": "DA_Hitmaker19",
+        "style": 1,
+        "numUnits": 2
+      },
+      {
+        "key": "DA_Heartsteel19",
+        "style": 1,
+        "numUnits": 1
+      },
+      {
+        "key": "DA_DrMundo19_UniqueTrait",
+        "style": 1,
+        "numUnits": 1
+      },
+      {
+        "key": "DA_Akali_TrueDamage19_UniqueTrait",
+        "style": 1,
+        "numUnits": 1
+      },
+      {
+        "key": "DA_MissFortune19_UniqueTrait",
+        "style": 1,
+        "numUnits": 1
+      },
+      {
+        "key": "DA_KDA19",
+        "style": 0,
+        "numUnits": 1
+      },
+      {
+        "key": "DA_Juggernaut19",
+        "style": 0,
+        "numUnits": 1
+      },
+      {
+        "key": "DA_Prodigy19",
+        "style": 0,
+        "numUnits": 1
+      }
+    ]
+  },
+  "stages": {
+    "level4": {
+      "champions": [
+        {
+          "name": "赛娜",
+          "isCore": false,
+          "position": "R1_C4"
+        },
+        {
+          "name": "凯南",
+          "isCore": false,
+          "position": "R4_C1"
+        },
+        {
+          "name": "奇亚娜",
+          "isCore": false,
+          "position": "R4_C2"
+        }
+      ],
+      "traits": [
+        {
+          "key": "DA_TrueDamage19",
+          "style": 1,
+          "numUnits": 3
+        },
+        {
+          "key": "DA_Hitmaker19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Bodyguard19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Renegade19",
+          "style": 0,
+          "numUnits": 1
+        }
+      ],
+      "tips": "前期过渡阵容"
+    },
+    "level8": {
+      "champions": [
+        {
+          "name": "约里克",
+          "isCore": false,
+          "position": "R1_C1"
+        },
+        {
+          "name": "艾克",
+          "isCore": false,
+          "position": "R1_C2"
+        },
+        {
+          "name": "凯南",
+          "isCore": false,
+          "position": "R1_C3"
+        },
+        {
+          "name": "永恩",
+          "isCore": false,
+          "position": "R1_C4"
+        },
+        {
+          "name": "亚索",
+          "isCore": true,
+          "position": "R1_C5"
+        },
+        {
+          "name": "蕾欧娜",
+          "isCore": false,
+          "position": "R1_C6"
+        },
+        {
+          "name": "真实伤害阿卡丽",
+          "isCore": true,
+          "position": "R2_C7"
+        },
+        {
+          "name": "赛娜",
+          "isCore": false,
+          "position": "R4_C7"
+        }
+      ],
+      "traits": [
+        {
+          "key": "DA_TrueDamage19",
+          "style": 2,
+          "numUnits": 5
+        },
+        {
+          "key": "DA_Juggernaut19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Bodyguard19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Mosher19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Heartsteel19",
+          "style": 1,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Akali_TrueDamage19_UniqueTrait",
+          "style": 1,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Pentakill19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Prodigy19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_KDA19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Manager19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Hitmaker19",
+          "style": 0,
+          "numUnits": 1
+        }
+      ],
+      "tips": "中期过渡阵容"
+    },
+    "level9": {
+      "champions": [
+        {
+          "name": "蕾欧娜",
+          "isCore": false,
+          "position": "R1_C1"
+        },
+        {
+          "name": "艾克",
+          "isCore": false,
+          "position": "R1_C2"
+        },
+        {
+          "name": "凯南",
+          "isCore": false,
+          "position": "R1_C3"
+        },
+        {
+          "name": "永恩",
+          "isCore": false,
+          "position": "R1_C4"
+        },
+        {
+          "name": "亚索",
+          "isCore": true,
+          "position": "R1_C5"
+        },
+        {
+          "name": "蒙多医生",
+          "isCore": true,
+          "position": "R1_C6"
+        },
+        {
+          "name": "真实伤害阿卡丽",
+          "isCore": true,
+          "position": "R2_C7"
+        },
+        {
+          "name": "赛娜",
+          "isCore": false,
+          "position": "R4_C1"
+        },
+        {
+          "name": "厄运小姐",
+          "isCore": false,
+          "position": "R4_C7"
+        }
+      ],
+      "traits": [
+        {
+          "key": "DA_TrueDamage19",
+          "style": 2,
+          "numUnits": 5
+        },
+        {
+          "key": "DA_Bodyguard19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Manager19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Mosher19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Hitmaker19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Heartsteel19",
+          "style": 1,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_DrMundo19_UniqueTrait",
+          "style": 1,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Akali_TrueDamage19_UniqueTrait",
+          "style": 1,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_MissFortune19_UniqueTrait",
+          "style": 1,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_KDA19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Juggernaut19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Prodigy19",
+          "style": 0,
+          "numUnits": 1
+        }
+      ]
+    }
+  }
+}

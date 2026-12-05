@@ -1,0 +1,382 @@
+{
+  "id": "07caed5746fa52d6aca25308c84418cd",
+  "name": "五杀天使",
+  "season": "S19",
+  "finalComp": {
+    "champions": [
+      {
+        "name": "约里克",
+        "isCore": true,
+        "items": [
+          "狂徒铠甲",
+          "振奋盔甲",
+          "石像鬼石板甲"
+        ],
+        "position": "R1_C2",
+        "starTarget": 2
+      },
+      {
+        "name": "洛克",
+        "isCore": false,
+        "position": "R1_C3",
+        "starTarget": 1
+      },
+      {
+        "name": "佛耶戈",
+        "isCore": false,
+        "position": "R1_C4",
+        "starTarget": 2
+      },
+      {
+        "name": "斯维因",
+        "isCore": false,
+        "position": "R1_C5",
+        "starTarget": 2
+      },
+      {
+        "name": "奥拉夫",
+        "isCore": false,
+        "position": "R1_C6",
+        "starTarget": 2
+      },
+      {
+        "name": "莫德凯撒",
+        "isCore": true,
+        "items": [
+          "鬼索的狂暴之刃",
+          "夜之锋刃",
+          "珠光护手"
+        ],
+        "position": "R3_C1",
+        "starTarget": 2
+      },
+      {
+        "name": "凯尔",
+        "isCore": true,
+        "items": [
+          "鬼索的狂暴之刃",
+          "珠光护手",
+          "虚空之杖"
+        ],
+        "position": "R4_C1",
+        "starTarget": 3
+      },
+      {
+        "name": "卡尔萨斯",
+        "isCore": false,
+        "position": "R4_C4",
+        "starTarget": 2
+      },
+      {
+        "name": "纳尔",
+        "isCore": false,
+        "position": "R4_C7",
+        "starTarget": 2
+      }
+    ],
+    "traits": [
+      {
+        "key": "DA_Pentakill19",
+        "style": 3,
+        "numUnits": 7
+      },
+      {
+        "key": "DA_DemonVision19",
+        "style": 1,
+        "numUnits": 3
+      },
+      {
+        "key": "DA_Juggernaut19",
+        "style": 1,
+        "numUnits": 2
+      },
+      {
+        "key": "DA_Swiftstriker19",
+        "style": 1,
+        "numUnits": 2
+      },
+      {
+        "key": "DA_Arcanist19",
+        "style": 1,
+        "numUnits": 2
+      },
+      {
+        "key": "DA_Choreographer19",
+        "style": 0,
+        "numUnits": 1
+      },
+      {
+        "key": "DA_Mosher19",
+        "style": 0,
+        "numUnits": 1
+      },
+      {
+        "key": "DA_Frontman19",
+        "style": 0,
+        "numUnits": 1
+      },
+      {
+        "key": "DA_Trickshot19",
+        "style": 0,
+        "numUnits": 1
+      }
+    ]
+  },
+  "stages": {
+    "level5": {
+      "champions": [
+        {
+          "name": "安妮",
+          "isCore": false,
+          "position": "R1_C3"
+        },
+        {
+          "name": "奥拉夫",
+          "isCore": false,
+          "position": "R1_C4"
+        },
+        {
+          "name": "纳尔",
+          "isCore": false,
+          "position": "R4_C1"
+        },
+        {
+          "name": "莎弥拉",
+          "isCore": false,
+          "position": "R4_C2"
+        },
+        {
+          "name": "卡尔萨斯",
+          "isCore": false,
+          "position": "R4_C3"
+        }
+      ],
+      "traits": [
+        {
+          "key": "DA_Pentakill19",
+          "style": 1,
+          "numUnits": 3
+        },
+        {
+          "key": "DA_Arcanist19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Juggernaut19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Trickshot19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_IonicSpark19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_DemonVision19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Virtuosos19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Renegade19",
+          "style": 0,
+          "numUnits": 1
+        }
+      ],
+      "tips": "前期过渡阵容"
+    },
+    "level8": {
+      "champions": [
+        {
+          "name": "约里克",
+          "isCore": true,
+          "position": "R1_C2"
+        },
+        {
+          "name": "洛克",
+          "isCore": false,
+          "position": "R1_C3"
+        },
+        {
+          "name": "佛耶戈",
+          "isCore": false,
+          "position": "R1_C4"
+        },
+        {
+          "name": "奥拉夫",
+          "isCore": false,
+          "position": "R1_C6"
+        },
+        {
+          "name": "莫德凯撒",
+          "isCore": true,
+          "position": "R3_C1"
+        },
+        {
+          "name": "凯尔",
+          "isCore": true,
+          "position": "R4_C1"
+        },
+        {
+          "name": "卡尔萨斯",
+          "isCore": false,
+          "position": "R4_C4"
+        },
+        {
+          "name": "纳尔",
+          "isCore": false,
+          "position": "R4_C7"
+        }
+      ],
+      "traits": [
+        {
+          "key": "DA_Pentakill19",
+          "style": 3,
+          "numUnits": 7
+        },
+        {
+          "key": "DA_Juggernaut19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Swiftstriker19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_DemonVision19",
+          "style": 0,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Choreographer19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Mosher19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Arcanist19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Trickshot19",
+          "style": 0,
+          "numUnits": 1
+        }
+      ],
+      "tips": "中期过渡阵容"
+    },
+    "level9": {
+      "champions": [
+        {
+          "name": "约里克",
+          "isCore": true,
+          "position": "R1_C2"
+        },
+        {
+          "name": "洛克",
+          "isCore": false,
+          "position": "R1_C3"
+        },
+        {
+          "name": "佛耶戈",
+          "isCore": false,
+          "position": "R1_C4"
+        },
+        {
+          "name": "斯维因",
+          "isCore": false,
+          "position": "R1_C5"
+        },
+        {
+          "name": "奥拉夫",
+          "isCore": false,
+          "position": "R1_C6"
+        },
+        {
+          "name": "莫德凯撒",
+          "isCore": true,
+          "position": "R3_C1"
+        },
+        {
+          "name": "凯尔",
+          "isCore": true,
+          "position": "R4_C1"
+        },
+        {
+          "name": "卡尔萨斯",
+          "isCore": false,
+          "position": "R4_C4"
+        },
+        {
+          "name": "纳尔",
+          "isCore": false,
+          "position": "R4_C7"
+        }
+      ],
+      "traits": [
+        {
+          "key": "DA_Pentakill19",
+          "style": 3,
+          "numUnits": 7
+        },
+        {
+          "key": "DA_DemonVision19",
+          "style": 1,
+          "numUnits": 3
+        },
+        {
+          "key": "DA_Juggernaut19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Swiftstriker19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Arcanist19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Choreographer19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Mosher19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Frontman19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Trickshot19",
+          "style": 0,
+          "numUnits": 1
+        }
+      ]
+    }
+  }
+}

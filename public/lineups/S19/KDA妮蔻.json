@@ -1,0 +1,483 @@
+{
+  "id": "14836eb2bf6041c90d18427ffffb40ab",
+  "name": "KDA妮蔻",
+  "season": "S19",
+  "finalComp": {
+    "champions": [
+      {
+        "name": "古拉加斯",
+        "isCore": true,
+        "items": [
+          "振奋盔甲",
+          "狂徒铠甲",
+          "石像鬼石板甲"
+        ],
+        "position": "R1_C3",
+        "starTarget": 3
+      },
+      {
+        "name": "莉莉娅",
+        "isCore": false,
+        "position": "R1_C4",
+        "starTarget": 2
+      },
+      {
+        "name": "艾克",
+        "isCore": false,
+        "position": "R1_C5",
+        "starTarget": 2
+      },
+      {
+        "name": "蕾欧娜",
+        "isCore": false,
+        "position": "R1_C6",
+        "starTarget": 1
+      },
+      {
+        "name": "盖伦",
+        "isCore": false,
+        "position": "R1_C7",
+        "starTarget": 1
+      },
+      {
+        "name": "阿卡丽",
+        "isCore": true,
+        "items": [
+          "夜之锋刃",
+          "正义之手",
+          "无尽之刃"
+        ],
+        "position": "R3_C1",
+        "starTarget": 2
+      },
+      {
+        "name": "妮蔻",
+        "isCore": true,
+        "items": [
+          "朔极之矛",
+          "珠光护手",
+          "虚空之杖"
+        ],
+        "position": "R4_C1",
+        "starTarget": 3
+      },
+      {
+        "name": "阿狸",
+        "isCore": false,
+        "position": "R4_C6",
+        "starTarget": 1
+      },
+      {
+        "name": "萨勒芬妮",
+        "isCore": false,
+        "position": "R4_C7",
+        "starTarget": 2
+      }
+    ],
+    "traits": [
+      {
+        "key": "DA_KDA19",
+        "style": 2,
+        "numUnits": 6
+      },
+      {
+        "key": "DA_Juggernaut19",
+        "style": 1,
+        "numUnits": 2
+      },
+      {
+        "key": "DA_Bodyguard19",
+        "style": 1,
+        "numUnits": 2
+      },
+      {
+        "key": "DA_Prodigy19",
+        "style": 1,
+        "numUnits": 2
+      },
+      {
+        "key": "DA_Choreographer19",
+        "style": 1,
+        "numUnits": 2
+      },
+      {
+        "key": "DA_Garen19_UniqueTrait",
+        "style": 1,
+        "numUnits": 1
+      },
+      {
+        "key": "DA_Seraphine19_IndieTrait",
+        "style": 1,
+        "numUnits": 1
+      },
+      {
+        "key": "DA_TrueDamage19",
+        "style": 0,
+        "numUnits": 1
+      },
+      {
+        "key": "DA_Manager19",
+        "style": 0,
+        "numUnits": 1
+      },
+      {
+        "key": "DA_Encore19",
+        "style": 0,
+        "numUnits": 1
+      }
+    ]
+  },
+  "stages": {
+    "level5": {
+      "champions": [
+        {
+          "name": "古拉加斯",
+          "isCore": true,
+          "position": "R1_C3"
+        },
+        {
+          "name": "莉莉娅",
+          "isCore": false,
+          "position": "R1_C4"
+        },
+        {
+          "name": "艾克",
+          "isCore": false,
+          "position": "R1_C5"
+        },
+        {
+          "name": "妮蔻",
+          "isCore": true,
+          "position": "R4_C1"
+        },
+        {
+          "name": "萨勒芬妮",
+          "isCore": false,
+          "position": "R4_C2"
+        }
+      ],
+      "traits": [
+        {
+          "key": "DA_KDA19",
+          "style": 1,
+          "numUnits": 3
+        },
+        {
+          "key": "DA_Juggernaut19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Prodigy19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Seraphine19_IndieTrait",
+          "style": 1,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Bodyguard19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_TrueDamage19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Encore19",
+          "style": 0,
+          "numUnits": 1
+        }
+      ],
+      "tips": "前期过渡阵容"
+    },
+    "level7": {
+      "champions": [
+        {
+          "name": "古拉加斯",
+          "isCore": true,
+          "position": "R1_C3"
+        },
+        {
+          "name": "莉莉娅",
+          "isCore": false,
+          "position": "R1_C4"
+        },
+        {
+          "name": "艾克",
+          "isCore": false,
+          "position": "R1_C5"
+        },
+        {
+          "name": "蕾欧娜",
+          "isCore": false,
+          "position": "R1_C6"
+        },
+        {
+          "name": "阿卡丽",
+          "isCore": true,
+          "position": "R3_C1"
+        },
+        {
+          "name": "妮蔻",
+          "isCore": true,
+          "position": "R4_C1"
+        },
+        {
+          "name": "萨勒芬妮",
+          "isCore": false,
+          "position": "R4_C7"
+        }
+      ],
+      "traits": [
+        {
+          "key": "DA_KDA19",
+          "style": 2,
+          "numUnits": 5
+        },
+        {
+          "key": "DA_Juggernaut19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Bodyguard19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Prodigy19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Seraphine19_IndieTrait",
+          "style": 1,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_TrueDamage19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Manager19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Encore19",
+          "style": 0,
+          "numUnits": 1
+        }
+      ],
+      "tips": "中期过渡阵容"
+    },
+    "level9": {
+      "champions": [
+        {
+          "name": "古拉加斯",
+          "isCore": true,
+          "position": "R1_C3"
+        },
+        {
+          "name": "莉莉娅",
+          "isCore": false,
+          "position": "R1_C4"
+        },
+        {
+          "name": "艾克",
+          "isCore": false,
+          "position": "R1_C5"
+        },
+        {
+          "name": "蕾欧娜",
+          "isCore": false,
+          "position": "R1_C6"
+        },
+        {
+          "name": "盖伦",
+          "isCore": false,
+          "position": "R1_C7"
+        },
+        {
+          "name": "阿卡丽",
+          "isCore": true,
+          "position": "R3_C1"
+        },
+        {
+          "name": "妮蔻",
+          "isCore": true,
+          "position": "R4_C1"
+        },
+        {
+          "name": "阿狸",
+          "isCore": false,
+          "position": "R4_C6"
+        },
+        {
+          "name": "萨勒芬妮",
+          "isCore": false,
+          "position": "R4_C7"
+        }
+      ],
+      "traits": [
+        {
+          "key": "DA_KDA19",
+          "style": 2,
+          "numUnits": 6
+        },
+        {
+          "key": "DA_Juggernaut19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Bodyguard19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Prodigy19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Choreographer19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Garen19_UniqueTrait",
+          "style": 1,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Seraphine19_IndieTrait",
+          "style": 1,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_TrueDamage19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Manager19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Encore19",
+          "style": 0,
+          "numUnits": 1
+        }
+      ]
+    },
+    "level8": {
+      "champions": [
+        {
+          "name": "古拉加斯",
+          "isCore": true,
+          "position": "R1_C3"
+        },
+        {
+          "name": "莉莉娅",
+          "isCore": false,
+          "position": "R1_C4"
+        },
+        {
+          "name": "艾克",
+          "isCore": false,
+          "position": "R1_C5"
+        },
+        {
+          "name": "蕾欧娜",
+          "isCore": false,
+          "position": "R1_C6"
+        },
+        {
+          "name": "盖伦",
+          "isCore": false,
+          "position": "R1_C7"
+        },
+        {
+          "name": "阿卡丽",
+          "isCore": true,
+          "position": "R3_C1"
+        },
+        {
+          "name": "妮蔻",
+          "isCore": true,
+          "position": "R4_C1"
+        },
+        {
+          "name": "阿狸",
+          "isCore": false,
+          "position": "R4_C6"
+        },
+        {
+          "name": "萨勒芬妮",
+          "isCore": false,
+          "position": "R4_C7"
+        }
+      ],
+      "traits": [
+        {
+          "key": "DA_KDA19",
+          "style": 2,
+          "numUnits": 6
+        },
+        {
+          "key": "DA_Juggernaut19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Bodyguard19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Prodigy19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Choreographer19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Garen19_UniqueTrait",
+          "style": 1,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Seraphine19_IndieTrait",
+          "style": 1,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_TrueDamage19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Manager19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Encore19",
+          "style": 0,
+          "numUnits": 1
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,272 @@
+{
+  "id": "ae0ce8d25e9ed0b62beacdf4afc4eb67",
+  "name": "花射德莱文",
+  "season": "S19",
+  "finalComp": {
+    "champions": [
+      {
+        "name": "布隆",
+        "isCore": true,
+        "items": [
+          "振奋盔甲",
+          "冕卫",
+          "石像鬼石板甲"
+        ],
+        "position": "R1_C5",
+        "starTarget": 2
+      },
+      {
+        "name": "莉莉娅",
+        "isCore": false,
+        "position": "R2_C2",
+        "starTarget": 2
+      },
+      {
+        "name": "古拉加斯",
+        "isCore": false,
+        "position": "R2_C3",
+        "starTarget": 2
+      },
+      {
+        "name": "蕾欧娜",
+        "isCore": false,
+        "position": "R2_C4",
+        "starTarget": 1
+      },
+      {
+        "name": "莎弥拉",
+        "isCore": false,
+        "position": "R4_C1",
+        "starTarget": 2
+      },
+      {
+        "name": "卡莎",
+        "isCore": true,
+        "items": [
+          "鬼索的狂暴之刃",
+          "海妖之怒",
+          "最后的轻语"
+        ],
+        "position": "R4_C5",
+        "starTarget": 2
+      },
+      {
+        "name": "德莱文",
+        "isCore": true,
+        "items": [
+          "朔极之矛",
+          "无尽之刃",
+          "强袭者的链枷"
+        ],
+        "position": "R4_C7",
+        "starTarget": 2
+      }
+    ],
+    "traits": [
+      {
+        "key": "DA_Trickshot19",
+        "style": 2,
+        "numUnits": 3
+      },
+      {
+        "key": "DA_KDA19",
+        "style": 1,
+        "numUnits": 4
+      },
+      {
+        "key": "DA_Illbeats19",
+        "style": 1,
+        "numUnits": 2
+      },
+      {
+        "key": "DA_Juggernaut19",
+        "style": 1,
+        "numUnits": 2
+      },
+      {
+        "key": "DA_Bodyguard19",
+        "style": 1,
+        "numUnits": 2
+      },
+      {
+        "key": "DA_Manager19",
+        "style": 0,
+        "numUnits": 1
+      },
+      {
+        "key": "DA_Virtuosos19",
+        "style": 0,
+        "numUnits": 1
+      },
+      {
+        "key": "DA_Renegade19",
+        "style": 0,
+        "numUnits": 1
+      }
+    ]
+  },
+  "stages": {
+    "level7": {
+      "champions": [
+        {
+          "name": "布隆",
+          "isCore": true,
+          "position": "R1_C5"
+        },
+        {
+          "name": "莉莉娅",
+          "isCore": false,
+          "position": "R2_C2"
+        },
+        {
+          "name": "古拉加斯",
+          "isCore": false,
+          "position": "R2_C3"
+        },
+        {
+          "name": "蕾欧娜",
+          "isCore": false,
+          "position": "R2_C4"
+        },
+        {
+          "name": "莎弥拉",
+          "isCore": false,
+          "position": "R4_C1"
+        },
+        {
+          "name": "卡莎",
+          "isCore": true,
+          "position": "R4_C5"
+        },
+        {
+          "name": "德莱文",
+          "isCore": true,
+          "position": "R4_C7"
+        }
+      ],
+      "traits": [
+        {
+          "key": "DA_Trickshot19",
+          "style": 2,
+          "numUnits": 3
+        },
+        {
+          "key": "DA_KDA19",
+          "style": 1,
+          "numUnits": 4
+        },
+        {
+          "key": "DA_Illbeats19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Juggernaut19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Bodyguard19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Manager19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Virtuosos19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Renegade19",
+          "style": 0,
+          "numUnits": 1
+        }
+      ]
+    },
+    "level8": {
+      "champions": [
+        {
+          "name": "布隆",
+          "isCore": true,
+          "position": "R1_C5"
+        },
+        {
+          "name": "莉莉娅",
+          "isCore": false,
+          "position": "R2_C2"
+        },
+        {
+          "name": "古拉加斯",
+          "isCore": false,
+          "position": "R2_C3"
+        },
+        {
+          "name": "蕾欧娜",
+          "isCore": false,
+          "position": "R2_C4"
+        },
+        {
+          "name": "莎弥拉",
+          "isCore": false,
+          "position": "R4_C1"
+        },
+        {
+          "name": "卡莎",
+          "isCore": true,
+          "position": "R4_C5"
+        },
+        {
+          "name": "德莱文",
+          "isCore": true,
+          "position": "R4_C7"
+        }
+      ],
+      "traits": [
+        {
+          "key": "DA_Trickshot19",
+          "style": 2,
+          "numUnits": 3
+        },
+        {
+          "key": "DA_KDA19",
+          "style": 1,
+          "numUnits": 4
+        },
+        {
+          "key": "DA_Illbeats19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Juggernaut19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Bodyguard19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Manager19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Virtuosos19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Renegade19",
+          "style": 0,
+          "numUnits": 1
+        }
+      ]
+    }
+  }
+}

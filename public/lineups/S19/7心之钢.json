@@ -1,0 +1,372 @@
+{
+  "id": "5400431c15a8f37656a028de5cd117ae",
+  "name": "7心之钢",
+  "season": "S19",
+  "finalComp": {
+    "champions": [
+      {
+        "name": "凯隐",
+        "isCore": false,
+        "position": "R1_C1",
+        "starTarget": 2
+      },
+      {
+        "name": "奎桑提",
+        "isCore": false,
+        "position": "R1_C2",
+        "starTarget": 2
+      },
+      {
+        "name": "瑟提",
+        "isCore": false,
+        "position": "R1_C3",
+        "starTarget": 2
+      },
+      {
+        "name": "蕾欧娜",
+        "isCore": false,
+        "position": "R1_C4",
+        "starTarget": 1
+      },
+      {
+        "name": "蒙多医生",
+        "isCore": true,
+        "items": [
+          "振奋盔甲",
+          "狂徒铠甲",
+          "石像鬼石板甲"
+        ],
+        "position": "R1_C5",
+        "starTarget": 2
+      },
+      {
+        "name": "伊泽瑞尔",
+        "isCore": false,
+        "position": "R4_C1",
+        "starTarget": 2
+      },
+      {
+        "name": "永恩",
+        "isCore": false,
+        "position": "R4_C5",
+        "starTarget": 1
+      },
+      {
+        "name": "拉露恩",
+        "isCore": true,
+        "items": [
+          "蓝霸符",
+          "莫雷洛秘典",
+          "虚空之杖"
+        ],
+        "position": "R4_C6",
+        "starTarget": 3
+      },
+      {
+        "name": "厄斐琉斯",
+        "isCore": true,
+        "items": [
+          "鬼索的狂暴之刃",
+          "最后的轻语",
+          "海妖之怒"
+        ],
+        "position": "R4_C7",
+        "starTarget": 2
+      }
+    ],
+    "traits": [
+      {
+        "key": "DA_Heartsteel19",
+        "style": 4,
+        "numUnits": 7
+      },
+      {
+        "key": "DA_Manager19",
+        "style": 2,
+        "numUnits": 3
+      },
+      {
+        "key": "DA_Mosher19",
+        "style": 1,
+        "numUnits": 2
+      },
+      {
+        "key": "DA_Bodyguard19",
+        "style": 1,
+        "numUnits": 2
+      },
+      {
+        "key": "DA_DrMundo19_UniqueTrait",
+        "style": 1,
+        "numUnits": 1
+      },
+      {
+        "key": "DA_Frontman19",
+        "style": 0,
+        "numUnits": 1
+      },
+      {
+        "key": "DA_KDA19",
+        "style": 0,
+        "numUnits": 1
+      },
+      {
+        "key": "DA_Encore19",
+        "style": 0,
+        "numUnits": 1
+      },
+      {
+        "key": "DA_Prodigy19",
+        "style": 0,
+        "numUnits": 1
+      }
+    ]
+  },
+  "stages": {
+    "level5": {
+      "champions": [
+        {
+          "name": "凯隐",
+          "isCore": false,
+          "position": "R1_C2"
+        },
+        {
+          "name": "瑟提",
+          "isCore": false,
+          "position": "R1_C3"
+        },
+        {
+          "name": "卡特琳娜",
+          "isCore": false,
+          "position": "R2_C1"
+        },
+        {
+          "name": "伊莉丝",
+          "isCore": false,
+          "position": "R3_C3"
+        },
+        {
+          "name": "伊泽瑞尔",
+          "isCore": false,
+          "position": "R4_C1"
+        }
+      ],
+      "traits": [
+        {
+          "key": "DA_Heartsteel19",
+          "style": 2,
+          "numUnits": 3
+        },
+        {
+          "key": "DA_Mosher19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Frontman19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Virtuosos19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_IonicSpark19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Encore19",
+          "style": 0,
+          "numUnits": 1
+        }
+      ],
+      "tips": "前期过渡阵容"
+    },
+    "level8": {
+      "champions": [
+        {
+          "name": "奎桑提",
+          "isCore": false,
+          "position": "R1_C2"
+        },
+        {
+          "name": "凯隐",
+          "isCore": false,
+          "position": "R1_C3"
+        },
+        {
+          "name": "瑟提",
+          "isCore": false,
+          "position": "R1_C4"
+        },
+        {
+          "name": "蕾欧娜",
+          "isCore": false,
+          "position": "R1_C5"
+        },
+        {
+          "name": "伊泽瑞尔",
+          "isCore": false,
+          "position": "R4_C1"
+        },
+        {
+          "name": "永恩",
+          "isCore": false,
+          "position": "R4_C5"
+        },
+        {
+          "name": "拉露恩",
+          "isCore": true,
+          "position": "R4_C6"
+        },
+        {
+          "name": "厄斐琉斯",
+          "isCore": true,
+          "position": "R4_C7"
+        }
+      ],
+      "traits": [
+        {
+          "key": "DA_Heartsteel19",
+          "style": 4,
+          "numUnits": 7
+        },
+        {
+          "key": "DA_Bodyguard19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Mosher19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Manager19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Frontman19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_KDA19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Encore19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Prodigy19",
+          "style": 0,
+          "numUnits": 1
+        }
+      ],
+      "tips": "中期过渡阵容"
+    },
+    "level9": {
+      "champions": [
+        {
+          "name": "凯隐",
+          "isCore": false,
+          "position": "R1_C1"
+        },
+        {
+          "name": "奎桑提",
+          "isCore": false,
+          "position": "R1_C2"
+        },
+        {
+          "name": "瑟提",
+          "isCore": false,
+          "position": "R1_C3"
+        },
+        {
+          "name": "蕾欧娜",
+          "isCore": false,
+          "position": "R1_C4"
+        },
+        {
+          "name": "蒙多医生",
+          "isCore": true,
+          "position": "R1_C5"
+        },
+        {
+          "name": "伊泽瑞尔",
+          "isCore": false,
+          "position": "R4_C1"
+        },
+        {
+          "name": "永恩",
+          "isCore": false,
+          "position": "R4_C5"
+        },
+        {
+          "name": "拉露恩",
+          "isCore": true,
+          "position": "R4_C6"
+        },
+        {
+          "name": "厄斐琉斯",
+          "isCore": true,
+          "position": "R4_C7"
+        }
+      ],
+      "traits": [
+        {
+          "key": "DA_Heartsteel19",
+          "style": 4,
+          "numUnits": 7
+        },
+        {
+          "key": "DA_Manager19",
+          "style": 2,
+          "numUnits": 3
+        },
+        {
+          "key": "DA_Mosher19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Bodyguard19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_DrMundo19_UniqueTrait",
+          "style": 1,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Frontman19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_KDA19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Encore19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Prodigy19",
+          "style": 0,
+          "numUnits": 1
+        }
+      ]
+    }
+  }
+}
