@@ -410,3 +410,120 @@ export const TFT_18_TRAIT_DATA: Record<string, TraitData> = {
     "主宰": { id: "10412", name: "主宰", type: "classes", levels: [2, 4, 6] },
 };
 // </generated:S18-trait>
+
+// <generated:S19-trait>
+// =====================================================================================
+// S19: 棱彩音乐盛典，由 scripts/generate_s19_chess_data.cjs 生成，请勿手改
+// 来源: https://game.gtimg.cn/images/lol/act/img/tft/js/{race,job}.js（season=2026.S19 version=16.23）
+// =====================================================================================
+export enum UnitOrigin_S19 {
+    AkaliTrueDamageUniqueTrait = "说唱女王",    // 10513 DA_Akali_TrueDamage19_UniqueTrait
+    AlistarUniqueTrait = "乡村音乐",            // 10514 DA_Alistar19_UniqueTrait
+    AmumuUniqueTrait = "EMO",               // 10515 DA_Amumu19_UniqueTrait
+    BaronNashorUniqueTrait = "一只怪乐团",       // 10517 DA_BaronNashor19_UniqueTrait
+    DemonVision = "摇滚恶魔",                   // 10521 DA_DemonVision19
+    DrMundoUniqueTrait = "唱片大亨",            // 10522 DA_DrMundo19_UniqueTrait
+    EDM = "电子舞曲",                           // 10523 DA_EDM19
+    GarenUniqueTrait = "合成器浪潮",             // 10526 DA_Garen19_UniqueTrait
+    GlitterBomb = "高能流行",                   // 10527 DA_GlitterBomb19
+    GwenUniqueTrait = "灵罗吉他",               // 10528 DA_Gwen19_UniqueTrait
+    Heartsteel = "心之钢",                     // 10529 DA_Heartsteel19
+    Heavenscale = "国风",                     // 10530 DA_Heavenscale19
+    Illbeats = "大触打击乐",                     // 10531 DA_Illbeats19
+    IonicSpark = "离子火花",                    // 10532 DA_IonicSpark19
+    JannaUniqueTrait = "乐风仙子",              // 10533 DA_Janna19_UniqueTrait
+    Jazz = "爵士乐",                           // 10534 DA_Jazz19
+    KDA = "K/DA",                           // 10536 DA_KDA19
+    MalzaharUniqueTrait = "作曲家",            // 10537 DA_Malzahar19_UniqueTrait
+    MissFortuneUniqueTrait = "8比特音乐",       // 10539 DA_MissFortune19_UniqueTrait
+    NidaleeUniqueTrait = "马里亚奇",            // 10542 DA_Nidalee19_UniqueTrait
+    NunuUniqueTrait = "迪斯科",                // 10543 DA_Nunu19_UniqueTrait
+    OceanSong = "海之歌",                      // 10544 DA_OceanSong19
+    Pentakill = "五杀乐队",                     // 10545 DA_Pentakill19
+    RakanUniqueTrait = "幻翎BOYS",            // 10547 DA_Rakan19_UniqueTrait
+    RellUniqueTrait = "节奏大师",               // 10548 DA_Rell19_UniqueTrait
+    RnB = "R&B",                            // 10550 DA_RnB19
+    SeraphineIndieTrait = "独立音乐人",          // 10551 DA_Seraphine19_IndieTrait
+    SeraphineRisingStarTrait = "明日新星",      // 10552 DA_Seraphine19_RisingStarTrait
+    SeraphineSuperstarTrait = "超级巨星",       // 10553 DA_Seraphine19_SuperstarTrait
+    SonaUniqueTrait = "音乐总监",               // 10554 DA_Sona19_UniqueTrait
+    TeemoUniqueTrait = "气氛大王",              // 10556 DA_Teemo19_UniqueTrait
+    TrueDamage = "真实伤害",                    // 10558 DA_TrueDamage19
+    TwistedFateUniqueTrait = "探戈",          // 10559 DA_TwistedFate19_UniqueTrait
+    Virtuosos = "古典乐",                      // 10560 DA_Virtuosos19
+    ZeriUniqueTrait = "哥特",                 // 10561 DA_Zeri19_UniqueTrait
+}
+
+export enum UnitClass_S19 {
+    Arcanist = "法师",                        // 10516 DA_Arcanist19
+    Bodyguard = "护卫",                       // 10518 DA_Bodyguard19
+    Choreographer = "编舞师",                  // 10519 DA_Choreographer19
+    Collab = "合奏",                          // 10520 DA_Collab19
+    Frontman = "主唱",                        // 10525 DA_Frontman19
+    Juggernaut = "主宰",                      // 10535 DA_Juggernaut19
+    Manager = "经纪人",                        // 10538 DA_Manager19
+    Mosher = "舞者",                          // 10540 DA_Mosher19
+    Prodigy = "天才",                         // 10546 DA_Prodigy19
+    Renegade = "非主流",                       // 10549 DA_Renegade19
+    Swiftstriker = "迅击鼓手",                  // 10555 DA_Swiftstriker19
+    Trickshot = "花式射手",                     // 10557 DA_Trickshot19
+    Hitmaker = "音乐制作人",                     // 10562 DA_Hitmaker19
+    Encore = "安可",                          // 10564 DA_Encore19
+}
+
+/**
+ * S19 羁绊详细数据 Map（key 为中文名）
+ * @description 只有 1 个激活节点的多是单个棋子专属的羁绊（如"说唱女王"）
+ */
+export const TFT_19_TRAIT_DATA: Record<string, TraitData> = {
+    "说唱女王": { id: "10513", name: "说唱女王", type: "origins", levels: [1] },
+    "乡村音乐": { id: "10514", name: "乡村音乐", type: "origins", levels: [1] },
+    "EMO": { id: "10515", name: "EMO", type: "origins", levels: [1] },
+    "一只怪乐团": { id: "10517", name: "一只怪乐团", type: "origins", levels: [1] },
+    "摇滚恶魔": { id: "10521", name: "摇滚恶魔", type: "origins", levels: [3, 4, 5, 7] },
+    "唱片大亨": { id: "10522", name: "唱片大亨", type: "origins", levels: [1] },
+    "电子舞曲": { id: "10523", name: "电子舞曲", type: "origins", levels: [2] },
+    "合成器浪潮": { id: "10526", name: "合成器浪潮", type: "origins", levels: [1] },
+    "高能流行": { id: "10527", name: "高能流行", type: "origins", levels: [2, 3, 4, 5] },
+    "灵罗吉他": { id: "10528", name: "灵罗吉他", type: "origins", levels: [1] },
+    "心之钢": { id: "10529", name: "心之钢", type: "origins", levels: [1, 3, 5, 7] },
+    "国风": { id: "10530", name: "国风", type: "origins", levels: [2, 3, 4] },
+    "大触打击乐": { id: "10531", name: "大触打击乐", type: "origins", levels: [2, 3, 4] },
+    "离子火花": { id: "10532", name: "离子火花", type: "origins", levels: [3, 5, 7, 10] },
+    "乐风仙子": { id: "10533", name: "乐风仙子", type: "origins", levels: [1] },
+    "爵士乐": { id: "10534", name: "爵士乐", type: "origins", levels: [2, 3, 4] },
+    "K/DA": { id: "10536", name: "K/DA", type: "origins", levels: [3, 5, 7, 10, 13, 15, 21] },
+    "作曲家": { id: "10537", name: "作曲家", type: "origins", levels: [1] },
+    "8比特音乐": { id: "10539", name: "8比特音乐", type: "origins", levels: [1] },
+    "马里亚奇": { id: "10542", name: "马里亚奇", type: "origins", levels: [1] },
+    "迪斯科": { id: "10543", name: "迪斯科", type: "origins", levels: [1] },
+    "海之歌": { id: "10544", name: "海之歌", type: "origins", levels: [3, 5, 7] },
+    "五杀乐队": { id: "10545", name: "五杀乐队", type: "origins", levels: [3, 5, 7] },
+    "幻翎BOYS": { id: "10547", name: "幻翎BOYS", type: "origins", levels: [1] },
+    "节奏大师": { id: "10548", name: "节奏大师", type: "origins", levels: [1] },
+    "R&B": { id: "10550", name: "R&B", type: "origins", levels: [1, 2] },
+    "独立音乐人": { id: "10551", name: "独立音乐人", type: "origins", levels: [1] },
+    "明日新星": { id: "10552", name: "明日新星", type: "origins", levels: [1] },
+    "超级巨星": { id: "10553", name: "超级巨星", type: "origins", levels: [1] },
+    "音乐总监": { id: "10554", name: "音乐总监", type: "origins", levels: [1] },
+    "气氛大王": { id: "10556", name: "气氛大王", type: "origins", levels: [1] },
+    "真实伤害": { id: "10558", name: "真实伤害", type: "origins", levels: [3, 5] },
+    "探戈": { id: "10559", name: "探戈", type: "origins", levels: [1] },
+    "古典乐": { id: "10560", name: "古典乐", type: "origins", levels: [2, 4, 6] },
+    "哥特": { id: "10561", name: "哥特", type: "origins", levels: [1] },
+    "法师": { id: "10516", name: "法师", type: "classes", levels: [2, 4, 6] },
+    "护卫": { id: "10518", name: "护卫", type: "classes", levels: [2, 4, 6] },
+    "编舞师": { id: "10519", name: "编舞师", type: "classes", levels: [2, 3, 4, 5] },
+    "合奏": { id: "10520", name: "合奏", type: "classes", levels: [3, 5] },
+    "主唱": { id: "10525", name: "主唱", type: "classes", levels: [2, 4, 6] },
+    "主宰": { id: "10535", name: "主宰", type: "classes", levels: [2, 4, 6] },
+    "经纪人": { id: "10538", name: "经纪人", type: "classes", levels: [2, 3, 4] },
+    "舞者": { id: "10540", name: "舞者", type: "classes", levels: [2, 4, 6] },
+    "天才": { id: "10546", name: "天才", type: "classes", levels: [2, 3, 4, 5] },
+    "非主流": { id: "10549", name: "非主流", type: "classes", levels: [2, 3, 4, 5] },
+    "迅击鼓手": { id: "10555", name: "迅击鼓手", type: "classes", levels: [2, 3, 4, 5] },
+    "花式射手": { id: "10557", name: "花式射手", type: "classes", levels: [2, 3, 4] },
+    "音乐制作人": { id: "10562", name: "音乐制作人", type: "classes", levels: [2, 4] },
+    "安可": { id: "10564", name: "安可", type: "classes", levels: [2, 4] },
+};
+// </generated:S19-trait>

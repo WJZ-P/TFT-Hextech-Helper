@@ -1,4 +1,4 @@
-import {UnitClass_S16, UnitOrigin_S16, UnitClass_S4_5, UnitOrigin_S4_5, UnitClass_S17, UnitOrigin_S17, UnitClass_S18, UnitOrigin_S18} from "./trait.ts";
+import {UnitClass_S16, UnitOrigin_S16, UnitClass_S4_5, UnitOrigin_S4_5, UnitClass_S17, UnitOrigin_S17, UnitClass_S18, UnitOrigin_S18, UnitClass_S19, UnitOrigin_S19} from "./trait.ts";
 import {TFTUnit} from "../TFTProtocol.ts";
 
 export const TFT_SPECIAL_CHESS = {
@@ -2844,3 +2844,887 @@ export const _TFT_18_CHESS_DATA = {
     },
 } satisfies Record<string, TFTUnit>;
 // </generated:S18-chess>
+
+// <generated:S19-chess>
+/**
+ * 云顶十九赛季（棱彩音乐盛典）的棋子数据
+ * @description 由 scripts/generate_s19_chess_data.cjs 生成，请勿手改（重跑会整段替换）。
+ *              来源：https://game.gtimg.cn/images/lol/act/img/tft/js/chess.js（season=2026.S19 version=16.23）
+ *              englishId 为 S19 资源名。两个"阿卡丽"里真实伤害的那个记为"真实伤害阿卡丽"，商店里两个都显示"阿卡丽"，
+ *              目前识别到的"阿卡丽"一律当作 K/DA 的。
+ */
+export const _TFT_19_CHESS_DATA = {
+    //  特殊棋子（魔像、锻造器、训练假人等）跨赛季共用
+    ...TFT_SPECIAL_CHESS,
+
+    // ====================================================================
+    // 1 费棋子 (共 15 个)
+    // ====================================================================
+    "伊莉丝": {
+        displayName: "伊莉丝",
+        englishId: "DA_Elise19",
+        price: 1,
+        traits: [UnitOrigin_S19.IonicSpark, UnitClass_S19.Frontman],
+        origins: [UnitOrigin_S19.IonicSpark],
+        classes: [UnitClass_S19.Frontman],
+        attackRange: 1
+    },
+    "纳尔": {
+        displayName: "纳尔",
+        englishId: "DA_Gnar19",
+        price: 1,
+        traits: [UnitOrigin_S19.Pentakill, UnitClass_S19.Trickshot],
+        origins: [UnitOrigin_S19.Pentakill],
+        classes: [UnitClass_S19.Trickshot],
+        attackRange: 4
+    },
+    "卡特琳娜": {
+        displayName: "卡特琳娜",
+        englishId: "DA_Katarina19",
+        price: 1,
+        traits: [UnitOrigin_S19.Virtuosos, UnitClass_S19.Mosher],
+        origins: [UnitOrigin_S19.Virtuosos],
+        classes: [UnitClass_S19.Mosher],
+        attackRange: 1
+    },
+    "凯隐": {
+        displayName: "凯隐",
+        englishId: "DA_Kayn19",
+        price: 1,
+        traits: [UnitOrigin_S19.Heartsteel, UnitClass_S19.Mosher],
+        origins: [UnitOrigin_S19.Heartsteel],
+        classes: [UnitClass_S19.Mosher],
+        attackRange: 1
+    },
+    "凯南": {
+        displayName: "凯南",
+        englishId: "DA_Kennen19",
+        price: 1,
+        traits: [UnitOrigin_S19.TrueDamage, UnitClass_S19.Bodyguard],
+        origins: [UnitOrigin_S19.TrueDamage],
+        classes: [UnitClass_S19.Bodyguard],
+        attackRange: 1
+    },
+    "可酷伯": {
+        displayName: "可酷伯",
+        englishId: "DA_Kobuko19",
+        price: 1,
+        traits: [UnitOrigin_S19.GlitterBomb, UnitClass_S19.Frontman],
+        origins: [UnitOrigin_S19.GlitterBomb],
+        classes: [UnitClass_S19.Frontman],
+        attackRange: 1
+    },
+    "莉莉娅": {
+        displayName: "莉莉娅",
+        englishId: "DA_Lillia19",
+        price: 1,
+        traits: [UnitOrigin_S19.KDA, UnitClass_S19.Bodyguard],
+        origins: [UnitOrigin_S19.KDA],
+        classes: [UnitClass_S19.Bodyguard],
+        attackRange: 1
+    },
+    "妮蔻": {
+        displayName: "妮蔻",
+        englishId: "DA_Neeko19",
+        price: 1,
+        traits: [UnitOrigin_S19.KDA, UnitClass_S19.Encore, UnitClass_S19.Prodigy],
+        origins: [UnitOrigin_S19.KDA],
+        classes: [UnitClass_S19.Encore, UnitClass_S19.Prodigy],
+        attackRange: 4
+    },
+    "奥拉夫": {
+        displayName: "奥拉夫",
+        englishId: "DA_Olaf19",
+        price: 1,
+        traits: [UnitOrigin_S19.Pentakill, UnitOrigin_S19.DemonVision, UnitClass_S19.Juggernaut],
+        origins: [UnitOrigin_S19.Pentakill, UnitOrigin_S19.DemonVision],
+        classes: [UnitClass_S19.Juggernaut],
+        attackRange: 1
+    },
+    "瑟提": {
+        displayName: "瑟提",
+        englishId: "DA_Sett19",
+        price: 1,
+        traits: [UnitOrigin_S19.Heartsteel, UnitClass_S19.Frontman],
+        origins: [UnitOrigin_S19.Heartsteel],
+        classes: [UnitClass_S19.Frontman],
+        attackRange: 1
+    },
+    "塔里克": {
+        displayName: "塔里克",
+        englishId: "DA_Taric19",
+        price: 1,
+        traits: [UnitOrigin_S19.OceanSong, UnitClass_S19.Juggernaut],
+        origins: [UnitOrigin_S19.OceanSong],
+        classes: [UnitClass_S19.Juggernaut],
+        attackRange: 1
+    },
+    "韦鲁斯": {
+        displayName: "韦鲁斯",
+        englishId: "DA_Varus19",
+        price: 1,
+        traits: [UnitOrigin_S19.DemonVision, UnitClass_S19.Encore],
+        origins: [UnitOrigin_S19.DemonVision],
+        classes: [UnitClass_S19.Encore],
+        attackRange: 4
+    },
+    "芸阿娜": {
+        displayName: "芸阿娜",
+        englishId: "DA_Yunara19",
+        price: 1,
+        traits: [UnitOrigin_S19.IonicSpark, UnitClass_S19.Swiftstriker],
+        origins: [UnitOrigin_S19.IonicSpark],
+        classes: [UnitClass_S19.Swiftstriker],
+        attackRange: 4
+    },
+    "吉格斯": {
+        displayName: "吉格斯",
+        englishId: "DA_Ziggs19",
+        price: 1,
+        traits: [UnitOrigin_S19.GlitterBomb, UnitClass_S19.Arcanist, UnitClass_S19.Swiftstriker],
+        origins: [UnitOrigin_S19.GlitterBomb],
+        classes: [UnitClass_S19.Arcanist, UnitClass_S19.Swiftstriker],
+        attackRange: 4
+    },
+    "佐伊": {
+        displayName: "佐伊",
+        englishId: "DA_Zoe19",
+        price: 1,
+        traits: [UnitOrigin_S19.OceanSong, UnitClass_S19.Arcanist],
+        origins: [UnitOrigin_S19.OceanSong],
+        classes: [UnitClass_S19.Arcanist],
+        attackRange: 4
+    },
+
+    // ====================================================================
+    // 2 费棋子 (共 18 个)
+    // ====================================================================
+    "安妮": {
+        displayName: "安妮",
+        englishId: "DA_Annie19",
+        price: 2,
+        traits: [UnitOrigin_S19.IonicSpark, UnitClass_S19.Arcanist, UnitClass_S19.Juggernaut],
+        origins: [UnitOrigin_S19.IonicSpark],
+        classes: [UnitClass_S19.Arcanist, UnitClass_S19.Juggernaut],
+        attackRange: 1
+    },
+    "艾希": {
+        displayName: "艾希",
+        englishId: "DA_Ashe19",
+        price: 2,
+        traits: [UnitOrigin_S19.OceanSong, UnitClass_S19.Swiftstriker],
+        origins: [UnitOrigin_S19.OceanSong],
+        classes: [UnitClass_S19.Swiftstriker],
+        attackRange: 5
+    },
+    "卡蜜尔": {
+        displayName: "卡蜜尔",
+        englishId: "DA_Camille19",
+        price: 2,
+        traits: [UnitOrigin_S19.DemonVision, UnitClass_S19.Mosher],
+        origins: [UnitOrigin_S19.DemonVision],
+        classes: [UnitClass_S19.Mosher],
+        attackRange: 1
+    },
+    "伊泽瑞尔": {
+        displayName: "伊泽瑞尔",
+        englishId: "DA_Ezreal19",
+        price: 2,
+        traits: [UnitOrigin_S19.Heartsteel, UnitClass_S19.Encore],
+        origins: [UnitOrigin_S19.Heartsteel],
+        classes: [UnitClass_S19.Encore],
+        attackRange: 4
+    },
+    "古拉加斯": {
+        displayName: "古拉加斯",
+        englishId: "DA_Gragas19",
+        price: 2,
+        traits: [UnitOrigin_S19.KDA, UnitClass_S19.Juggernaut],
+        origins: [UnitOrigin_S19.KDA],
+        classes: [UnitClass_S19.Juggernaut],
+        attackRange: 1
+    },
+    "俄洛伊": {
+        displayName: "俄洛伊",
+        englishId: "DA_Illaoi19",
+        price: 2,
+        traits: [UnitOrigin_S19.Illbeats, UnitClass_S19.Frontman],
+        origins: [UnitOrigin_S19.Illbeats],
+        classes: [UnitClass_S19.Frontman],
+        attackRange: 1
+    },
+    "贾克斯": {
+        displayName: "贾克斯",
+        englishId: "DA_Jax19",
+        price: 2,
+        traits: [UnitOrigin_S19.EDM, UnitClass_S19.Bodyguard, UnitClass_S19.Swiftstriker],
+        origins: [UnitOrigin_S19.EDM],
+        classes: [UnitClass_S19.Bodyguard, UnitClass_S19.Swiftstriker],
+        attackRange: 1
+    },
+    "卡尔萨斯": {
+        displayName: "卡尔萨斯",
+        englishId: "DA_Karthus19",
+        price: 2,
+        traits: [UnitOrigin_S19.Pentakill, UnitClass_S19.Arcanist],
+        origins: [UnitOrigin_S19.Pentakill],
+        classes: [UnitClass_S19.Arcanist],
+        attackRange: 4
+    },
+    "卢锡安": {
+        displayName: "卢锡安",
+        englishId: "DA_Lucian19",
+        price: 2,
+        traits: [UnitOrigin_S19.Jazz, UnitClass_S19.Hitmaker, UnitClass_S19.Encore],
+        origins: [UnitOrigin_S19.Jazz],
+        classes: [UnitClass_S19.Hitmaker, UnitClass_S19.Encore],
+        attackRange: 4
+    },
+    "璐璐": {
+        displayName: "璐璐",
+        englishId: "DA_Lulu19",
+        price: 2,
+        traits: [UnitOrigin_S19.GlitterBomb, UnitClass_S19.Choreographer],
+        origins: [UnitOrigin_S19.GlitterBomb],
+        classes: [UnitClass_S19.Choreographer],
+        attackRange: 4
+    },
+    "拉克丝": {
+        displayName: "拉克丝",
+        englishId: "DA_Lux19",
+        price: 2,
+        traits: [UnitOrigin_S19.IonicSpark, UnitClass_S19.Prodigy],
+        origins: [UnitOrigin_S19.IonicSpark],
+        classes: [UnitClass_S19.Prodigy],
+        attackRange: 4
+    },
+    "内瑟斯": {
+        displayName: "内瑟斯",
+        englishId: "DA_Nasus19",
+        price: 2,
+        traits: [UnitOrigin_S19.Virtuosos, UnitClass_S19.Bodyguard],
+        origins: [UnitOrigin_S19.Virtuosos],
+        classes: [UnitClass_S19.Bodyguard],
+        attackRange: 1
+    },
+    "奇亚娜": {
+        displayName: "奇亚娜",
+        englishId: "DA_Qiyana19",
+        price: 2,
+        traits: [UnitOrigin_S19.TrueDamage, UnitClass_S19.Renegade],
+        origins: [UnitOrigin_S19.TrueDamage],
+        classes: [UnitClass_S19.Renegade],
+        attackRange: 1
+    },
+    "烈娜塔·戈拉斯克": {
+        displayName: "烈娜塔·戈拉斯克",
+        englishId: "DA_RenataGlasc19",
+        price: 2,
+        traits: [UnitOrigin_S19.Virtuosos, UnitClass_S19.Choreographer],
+        origins: [UnitOrigin_S19.Virtuosos],
+        classes: [UnitClass_S19.Choreographer],
+        attackRange: 4
+    },
+    "雷克顿": {
+        displayName: "雷克顿",
+        englishId: "DA_Renekton19",
+        price: 2,
+        traits: [UnitOrigin_S19.OceanSong, UnitClass_S19.Frontman],
+        origins: [UnitOrigin_S19.OceanSong],
+        classes: [UnitClass_S19.Frontman],
+        attackRange: 1
+    },
+    "莎弥拉": {
+        displayName: "莎弥拉",
+        englishId: "DA_Samira19",
+        price: 2,
+        traits: [UnitOrigin_S19.Virtuosos, UnitClass_S19.Renegade, UnitClass_S19.Trickshot],
+        origins: [UnitOrigin_S19.Virtuosos],
+        classes: [UnitClass_S19.Renegade, UnitClass_S19.Trickshot],
+        attackRange: 4
+    },
+    "萨勒芬妮": {
+        displayName: "萨勒芬妮",
+        englishId: "DA_Seraphine19_Indie",
+        price: 2,
+        traits: [UnitOrigin_S19.SeraphineIndieTrait],
+        origins: [UnitOrigin_S19.SeraphineIndieTrait],
+        classes: [],
+        attackRange: 4
+    },
+    "崔丝塔娜": {
+        displayName: "崔丝塔娜",
+        englishId: "DA_Tristana19",
+        price: 2,
+        traits: [UnitOrigin_S19.GlitterBomb, UnitClass_S19.Hitmaker],
+        origins: [UnitOrigin_S19.GlitterBomb],
+        classes: [UnitClass_S19.Hitmaker],
+        attackRange: 4
+    },
+
+    // ====================================================================
+    // 3 费棋子 (共 16 个)
+    // ====================================================================
+    "阿木木": {
+        displayName: "阿木木",
+        englishId: "DA_Amumu19",
+        price: 3,
+        traits: [UnitOrigin_S19.AmumuUniqueTrait],
+        origins: [UnitOrigin_S19.AmumuUniqueTrait],
+        classes: [],
+        attackRange: 1
+    },
+    "巴德": {
+        displayName: "巴德",
+        englishId: "DA_Bard19",
+        price: 3,
+        traits: [UnitOrigin_S19.Jazz, UnitClass_S19.Swiftstriker],
+        origins: [UnitOrigin_S19.Jazz],
+        classes: [UnitClass_S19.Swiftstriker],
+        attackRange: 4
+    },
+    "布隆": {
+        displayName: "布隆",
+        englishId: "DA_Braum19",
+        price: 3,
+        traits: [UnitOrigin_S19.Illbeats, UnitClass_S19.Juggernaut],
+        origins: [UnitOrigin_S19.Illbeats],
+        classes: [UnitClass_S19.Juggernaut],
+        attackRange: 1
+    },
+    "贝蕾亚": {
+        displayName: "贝蕾亚",
+        englishId: "DA_Briar19",
+        price: 3,
+        traits: [UnitOrigin_S19.IonicSpark, UnitClass_S19.Mosher],
+        origins: [UnitOrigin_S19.IonicSpark],
+        classes: [UnitClass_S19.Mosher],
+        attackRange: 1
+    },
+    "德莱文": {
+        displayName: "德莱文",
+        englishId: "DA_Draven19",
+        price: 3,
+        traits: [UnitOrigin_S19.Illbeats, UnitClass_S19.Trickshot],
+        origins: [UnitOrigin_S19.Illbeats],
+        classes: [UnitClass_S19.Trickshot],
+        attackRange: 4
+    },
+    "艾克": {
+        displayName: "艾克",
+        englishId: "DA_Ekko19",
+        price: 3,
+        traits: [UnitOrigin_S19.TrueDamage, UnitClass_S19.Juggernaut, UnitClass_S19.Prodigy],
+        origins: [UnitOrigin_S19.TrueDamage],
+        classes: [UnitClass_S19.Juggernaut, UnitClass_S19.Prodigy],
+        attackRange: 1
+    },
+    "伊芙琳": {
+        displayName: "伊芙琳",
+        englishId: "DA_Evelynn19",
+        price: 3,
+        traits: [UnitOrigin_S19.KDA, UnitClass_S19.Renegade],
+        origins: [UnitOrigin_S19.KDA],
+        classes: [UnitClass_S19.Renegade],
+        attackRange: 1
+    },
+    "加里奥": {
+        displayName: "加里奥",
+        englishId: "DA_Galio19",
+        price: 3,
+        traits: [UnitOrigin_S19.Jazz, UnitClass_S19.Frontman],
+        origins: [UnitOrigin_S19.Jazz],
+        classes: [UnitClass_S19.Frontman],
+        attackRange: 1
+    },
+    "卡莎": {
+        displayName: "卡莎",
+        englishId: "DA_Kaisa19",
+        price: 3,
+        traits: [UnitOrigin_S19.KDA, UnitClass_S19.Trickshot],
+        origins: [UnitOrigin_S19.KDA],
+        classes: [UnitClass_S19.Trickshot],
+        attackRange: 5
+    },
+    "奎桑提": {
+        displayName: "奎桑提",
+        englishId: "DA_KSante19",
+        price: 3,
+        traits: [UnitOrigin_S19.Heartsteel, UnitClass_S19.Bodyguard],
+        origins: [UnitOrigin_S19.Heartsteel],
+        classes: [UnitClass_S19.Bodyguard],
+        attackRange: 1
+    },
+    "玛尔扎哈": {
+        displayName: "玛尔扎哈",
+        englishId: "DA_Malzahar19",
+        price: 3,
+        traits: [UnitOrigin_S19.MalzaharUniqueTrait, UnitClass_S19.Prodigy],
+        origins: [UnitOrigin_S19.MalzaharUniqueTrait],
+        classes: [UnitClass_S19.Prodigy],
+        attackRange: 4
+    },
+    "赛娜": {
+        displayName: "赛娜",
+        englishId: "DA_Senna19",
+        price: 3,
+        traits: [UnitOrigin_S19.TrueDamage, UnitClass_S19.Hitmaker],
+        origins: [UnitOrigin_S19.TrueDamage],
+        classes: [UnitClass_S19.Hitmaker],
+        attackRange: 4
+    },
+    "斯维因": {
+        displayName: "斯维因",
+        englishId: "DA_Swain19",
+        price: 3,
+        traits: [UnitOrigin_S19.DemonVision, UnitClass_S19.Arcanist, UnitClass_S19.Frontman],
+        origins: [UnitOrigin_S19.DemonVision],
+        classes: [UnitClass_S19.Arcanist, UnitClass_S19.Frontman],
+        attackRange: 1
+    },
+    "辛德拉": {
+        displayName: "辛德拉",
+        englishId: "DA_Syndra19",
+        price: 3,
+        traits: [UnitOrigin_S19.OceanSong, UnitClass_S19.Choreographer],
+        origins: [UnitOrigin_S19.OceanSong],
+        classes: [UnitClass_S19.Choreographer],
+        attackRange: 4
+    },
+    "提伯斯": {
+        displayName: "提伯斯",
+        englishId: "DA_Tibbers19",
+        price: 3,
+        traits: [UnitOrigin_S19.IonicSpark, UnitClass_S19.Bodyguard],
+        origins: [UnitOrigin_S19.IonicSpark],
+        classes: [UnitClass_S19.Bodyguard],
+        attackRange: 1
+    },
+    "佛耶戈": {
+        displayName: "佛耶戈",
+        englishId: "DA_Viego19",
+        price: 3,
+        traits: [UnitOrigin_S19.Pentakill, UnitClass_S19.Choreographer, UnitClass_S19.Mosher],
+        origins: [UnitOrigin_S19.Pentakill],
+        classes: [UnitClass_S19.Choreographer, UnitClass_S19.Mosher],
+        attackRange: 1
+    },
+
+    // ====================================================================
+    // 4 费棋子 (共 22 个)
+    // ====================================================================
+    "阿狸": {
+        displayName: "阿狸",
+        englishId: "DA_19_Ahri",
+        price: 4,
+        traits: [UnitOrigin_S19.KDA, UnitClass_S19.Choreographer],
+        origins: [UnitOrigin_S19.KDA],
+        classes: [UnitClass_S19.Choreographer],
+        attackRange: 4
+    },
+    "阿利斯塔": {
+        displayName: "阿利斯塔",
+        englishId: "DA_Alistar19",
+        price: 4,
+        traits: [UnitOrigin_S19.AlistarUniqueTrait],
+        origins: [UnitOrigin_S19.AlistarUniqueTrait],
+        classes: [],
+        attackRange: 1
+    },
+    "拉露恩": {
+        displayName: "拉露恩",
+        englishId: "DA_Alune19",
+        price: 4,
+        traits: [UnitOrigin_S19.Heartsteel, UnitClass_S19.Manager, UnitClass_S19.Prodigy],
+        origins: [UnitOrigin_S19.Heartsteel],
+        classes: [UnitClass_S19.Manager, UnitClass_S19.Prodigy],
+        attackRange: 4
+    },
+    "阿萝拉": {
+        displayName: "阿萝拉",
+        englishId: "DA_Aurora19",
+        price: 4,
+        traits: [UnitOrigin_S19.IonicSpark, UnitClass_S19.Renegade],
+        origins: [UnitOrigin_S19.IonicSpark],
+        classes: [UnitClass_S19.Renegade],
+        attackRange: 4
+    },
+    "盖伦": {
+        displayName: "盖伦",
+        englishId: "DA_Garen19",
+        price: 4,
+        traits: [UnitOrigin_S19.GarenUniqueTrait, UnitClass_S19.Choreographer],
+        origins: [UnitOrigin_S19.GarenUniqueTrait],
+        classes: [UnitClass_S19.Choreographer],
+        attackRange: 1
+    },
+    "格雷福斯": {
+        displayName: "格雷福斯",
+        englishId: "DA_Graves19",
+        price: 4,
+        traits: [UnitOrigin_S19.OceanSong, UnitClass_S19.Renegade],
+        origins: [UnitOrigin_S19.OceanSong],
+        classes: [UnitClass_S19.Renegade],
+        attackRange: 2
+    },
+    "烬": {
+        displayName: "烬",
+        englishId: "DA_Jhin19",
+        price: 4,
+        traits: [UnitOrigin_S19.Virtuosos, UnitClass_S19.Encore],
+        origins: [UnitOrigin_S19.Virtuosos],
+        classes: [UnitClass_S19.Encore],
+        attackRange: 5
+    },
+    "金克丝": {
+        displayName: "金克丝",
+        englishId: "DA_Jinx19",
+        price: 4,
+        traits: [UnitOrigin_S19.IonicSpark, UnitClass_S19.Hitmaker],
+        origins: [UnitOrigin_S19.IonicSpark],
+        classes: [UnitClass_S19.Hitmaker],
+        attackRange: 4
+    },
+    "凯尔": {
+        displayName: "凯尔",
+        englishId: "DA_Kayle19",
+        price: 4,
+        traits: [UnitOrigin_S19.Pentakill, UnitClass_S19.Swiftstriker],
+        origins: [UnitOrigin_S19.Pentakill],
+        classes: [UnitClass_S19.Swiftstriker],
+        attackRange: 4
+    },
+    "蕾欧娜": {
+        displayName: "蕾欧娜",
+        englishId: "DA_Leona19",
+        price: 4,
+        traits: [UnitOrigin_S19.KDA, UnitClass_S19.Bodyguard, UnitClass_S19.Manager],
+        origins: [UnitOrigin_S19.KDA],
+        classes: [UnitClass_S19.Bodyguard, UnitClass_S19.Manager],
+        attackRange: 1
+    },
+    "洛克": {
+        displayName: "洛克",
+        englishId: "DA_Locke19",
+        price: 4,
+        traits: [UnitOrigin_S19.DemonVision, UnitClass_S19.Swiftstriker],
+        origins: [UnitOrigin_S19.DemonVision],
+        classes: [UnitClass_S19.Swiftstriker],
+        attackRange: 1
+    },
+    "梅尔": {
+        displayName: "梅尔",
+        englishId: "DA_Mel19",
+        price: 4,
+        traits: [UnitOrigin_S19.RnB, UnitClass_S19.Arcanist],
+        origins: [UnitOrigin_S19.RnB],
+        classes: [UnitClass_S19.Arcanist],
+        attackRange: 4
+    },
+    "希瓦娜": {
+        displayName: "希瓦娜",
+        englishId: "DA_Shyvana19",
+        price: 4,
+        traits: [UnitOrigin_S19.IonicSpark, UnitClass_S19.Frontman],
+        origins: [UnitOrigin_S19.IonicSpark],
+        classes: [UnitClass_S19.Frontman],
+        attackRange: 1
+    },
+    "锤石": {
+        displayName: "锤石",
+        englishId: "DA_Thresh19",
+        price: 4,
+        traits: [UnitOrigin_S19.Virtuosos, UnitClass_S19.Frontman],
+        origins: [UnitOrigin_S19.Virtuosos],
+        classes: [UnitClass_S19.Frontman],
+        attackRange: 1
+    },
+    "薇恩": {
+        displayName: "薇恩",
+        englishId: "DA_Vayne19",
+        price: 4,
+        traits: [UnitOrigin_S19.DemonVision, UnitClass_S19.Trickshot],
+        origins: [UnitOrigin_S19.DemonVision],
+        classes: [UnitClass_S19.Trickshot],
+        attackRange: 5
+    },
+    "孙悟空": {
+        displayName: "孙悟空",
+        englishId: "DA_Wukong19",
+        price: 4,
+        traits: [UnitOrigin_S19.Heavenscale],
+        origins: [UnitOrigin_S19.Heavenscale],
+        classes: [],
+        attackRange: 1
+    },
+    "霞": {
+        displayName: "霞",
+        englishId: "DA_Xayah19",
+        price: 4,
+        traits: [UnitOrigin_S19.Heavenscale, UnitClass_S19.Hitmaker],
+        origins: [UnitOrigin_S19.Heavenscale],
+        classes: [UnitClass_S19.Hitmaker],
+        attackRange: 4
+    },
+    "亚索": {
+        displayName: "亚索",
+        englishId: "DA_Yasuo19",
+        price: 4,
+        traits: [UnitOrigin_S19.TrueDamage, UnitClass_S19.Mosher],
+        origins: [UnitOrigin_S19.TrueDamage],
+        classes: [UnitClass_S19.Mosher],
+        attackRange: 1
+    },
+    "永恩": {
+        displayName: "永恩",
+        englishId: "DA_Yone19",
+        price: 4,
+        traits: [UnitOrigin_S19.Heartsteel, UnitClass_S19.Mosher],
+        origins: [UnitOrigin_S19.Heartsteel],
+        classes: [UnitClass_S19.Mosher],
+        attackRange: 1
+    },
+    "约里克": {
+        displayName: "约里克",
+        englishId: "DA_Yorick19",
+        price: 4,
+        traits: [UnitOrigin_S19.Pentakill, UnitClass_S19.Juggernaut],
+        origins: [UnitOrigin_S19.Pentakill],
+        classes: [UnitClass_S19.Juggernaut],
+        attackRange: 1
+    },
+    "悠米": {
+        displayName: "悠米",
+        englishId: "DA_Yuumi19",
+        price: 4,
+        traits: [UnitOrigin_S19.Illbeats, UnitClass_S19.Encore],
+        origins: [UnitOrigin_S19.Illbeats],
+        classes: [UnitClass_S19.Encore],
+        attackRange: 4
+    },
+    "扎克": {
+        displayName: "扎克",
+        englishId: "DA_Zac19",
+        price: 4,
+        traits: [UnitOrigin_S19.OceanSong, UnitClass_S19.Juggernaut],
+        origins: [UnitOrigin_S19.OceanSong],
+        classes: [UnitClass_S19.Juggernaut],
+        attackRange: 1
+    },
+
+    // ====================================================================
+    // 5 费棋子 (共 19 个)
+    // ====================================================================
+    "阿卡丽": {
+        displayName: "阿卡丽",
+        englishId: "DA_AkaliKDA19",
+        price: 5,
+        traits: [UnitOrigin_S19.KDA],
+        origins: [UnitOrigin_S19.KDA],
+        classes: [],
+        attackRange: 1
+    },
+    "真实伤害阿卡丽": {
+        displayName: "真实伤害阿卡丽",
+        englishId: "DA_Akali_TrueDamage19",
+        price: 5,
+        traits: [UnitOrigin_S19.TrueDamage, UnitOrigin_S19.AkaliTrueDamageUniqueTrait],
+        origins: [UnitOrigin_S19.TrueDamage, UnitOrigin_S19.AkaliTrueDamageUniqueTrait],
+        classes: [],
+        attackRange: 1
+    },
+    "厄斐琉斯": {
+        displayName: "厄斐琉斯",
+        englishId: "DA_Aphelios19",
+        price: 5,
+        traits: [UnitOrigin_S19.Heartsteel],
+        origins: [UnitOrigin_S19.Heartsteel],
+        classes: [],
+        attackRange: 5
+    },
+    "蒙多医生": {
+        displayName: "蒙多医生",
+        englishId: "DA_DrMundo19",
+        price: 5,
+        traits: [UnitOrigin_S19.DrMundoUniqueTrait, UnitClass_S19.Manager],
+        origins: [UnitOrigin_S19.DrMundoUniqueTrait],
+        classes: [UnitClass_S19.Manager],
+        attackRange: 1
+    },
+    "格温": {
+        displayName: "格温",
+        englishId: "DA_Gwen19",
+        price: 5,
+        traits: [UnitOrigin_S19.IonicSpark, UnitOrigin_S19.GwenUniqueTrait],
+        origins: [UnitOrigin_S19.IonicSpark, UnitOrigin_S19.GwenUniqueTrait],
+        classes: [],
+        attackRange: 2
+    },
+    "迦娜": {
+        displayName: "迦娜",
+        englishId: "DA_Janna19",
+        price: 5,
+        traits: [UnitOrigin_S19.JannaUniqueTrait, UnitOrigin_S19.Heavenscale, UnitClass_S19.Prodigy],
+        origins: [UnitOrigin_S19.JannaUniqueTrait, UnitOrigin_S19.Heavenscale],
+        classes: [UnitClass_S19.Prodigy],
+        attackRange: 4
+    },
+    "李青": {
+        displayName: "李青",
+        englishId: "DA_LeeSin19",
+        price: 5,
+        traits: [UnitOrigin_S19.Heavenscale],
+        origins: [UnitOrigin_S19.Heavenscale],
+        classes: [],
+        attackRange: 1
+    },
+    "厄运小姐": {
+        displayName: "厄运小姐",
+        englishId: "DA_MissFortune19",
+        price: 5,
+        traits: [UnitOrigin_S19.MissFortuneUniqueTrait, UnitClass_S19.Hitmaker],
+        origins: [UnitOrigin_S19.MissFortuneUniqueTrait],
+        classes: [UnitClass_S19.Hitmaker],
+        attackRange: 4
+    },
+    "莫德凯撒": {
+        displayName: "莫德凯撒",
+        englishId: "DA_Mordekaiser19",
+        price: 5,
+        traits: [UnitOrigin_S19.Pentakill],
+        origins: [UnitOrigin_S19.Pentakill],
+        classes: [],
+        attackRange: 1
+    },
+    "奈德丽": {
+        displayName: "奈德丽",
+        englishId: "DA_Nidalee19",
+        price: 5,
+        traits: [UnitOrigin_S19.NidaleeUniqueTrait, UnitClass_S19.Choreographer],
+        origins: [UnitOrigin_S19.NidaleeUniqueTrait],
+        classes: [UnitClass_S19.Choreographer],
+        attackRange: 6
+    },
+    "努努和威朗普": {
+        displayName: "努努和威朗普",
+        englishId: "DA_Nunu19",
+        price: 5,
+        traits: [UnitOrigin_S19.NunuUniqueTrait, UnitClass_S19.Frontman],
+        origins: [UnitOrigin_S19.NunuUniqueTrait],
+        classes: [UnitClass_S19.Frontman],
+        attackRange: 1
+    },
+    "派克": {
+        displayName: "派克",
+        englishId: "DA_Pyke19",
+        price: 5,
+        traits: [UnitOrigin_S19.DemonVision, UnitClass_S19.Renegade],
+        origins: [UnitOrigin_S19.DemonVision],
+        classes: [UnitClass_S19.Renegade],
+        attackRange: 1
+    },
+    "芮尔": {
+        displayName: "芮尔",
+        englishId: "DA_Rell19",
+        price: 5,
+        traits: [UnitOrigin_S19.RnB, UnitOrigin_S19.RellUniqueTrait],
+        origins: [UnitOrigin_S19.RnB, UnitOrigin_S19.RellUniqueTrait],
+        classes: [],
+        attackRange: 1
+    },
+    "塔莉垭": {
+        displayName: "塔莉垭",
+        englishId: "DA_Taliyah19",
+        price: 5,
+        traits: [UnitOrigin_S19.OceanSong, UnitClass_S19.Encore],
+        origins: [UnitOrigin_S19.OceanSong],
+        classes: [UnitClass_S19.Encore],
+        attackRange: 4
+    },
+    "提莫": {
+        displayName: "提莫",
+        englishId: "DA_Teemo19",
+        price: 5,
+        traits: [UnitOrigin_S19.GlitterBomb, UnitOrigin_S19.TeemoUniqueTrait],
+        origins: [UnitOrigin_S19.GlitterBomb, UnitOrigin_S19.TeemoUniqueTrait],
+        classes: [],
+        attackRange: 4
+    },
+    "崔斯特": {
+        displayName: "崔斯特",
+        englishId: "DA_TwistedFate19",
+        price: 5,
+        traits: [UnitOrigin_S19.TwistedFateUniqueTrait, UnitClass_S19.Trickshot],
+        origins: [UnitOrigin_S19.TwistedFateUniqueTrait],
+        classes: [UnitClass_S19.Trickshot],
+        attackRange: 4
+    },
+    "蔚": {
+        displayName: "蔚",
+        englishId: "DA_Vi19",
+        price: 5,
+        traits: [UnitOrigin_S19.EDM, UnitClass_S19.Juggernaut],
+        origins: [UnitOrigin_S19.EDM],
+        classes: [UnitClass_S19.Juggernaut],
+        attackRange: 1
+    },
+    "弗拉基米尔": {
+        displayName: "弗拉基米尔",
+        englishId: "DA_Vladimir19",
+        price: 5,
+        traits: [UnitOrigin_S19.Virtuosos, UnitClass_S19.Arcanist],
+        origins: [UnitOrigin_S19.Virtuosos],
+        classes: [UnitClass_S19.Arcanist],
+        attackRange: 2
+    },
+    "泽丽": {
+        displayName: "泽丽",
+        englishId: "DA_Zeri19",
+        price: 5,
+        traits: [UnitOrigin_S19.ZeriUniqueTrait, UnitClass_S19.Swiftstriker],
+        origins: [UnitOrigin_S19.ZeriUniqueTrait],
+        classes: [UnitClass_S19.Swiftstriker],
+        attackRange: 4
+    },
+
+    // ====================================================================
+    // 7 费棋子 (共 4 个)
+    // ====================================================================
+    "纳什男爵": {
+        displayName: "纳什男爵",
+        englishId: "DA_BaronNashor19",
+        price: 7,
+        traits: [UnitOrigin_S19.BaronNashorUniqueTrait],
+        origins: [UnitOrigin_S19.BaronNashorUniqueTrait],
+        classes: [],
+        attackRange: 2
+    },
+    "洛": {
+        displayName: "洛",
+        englishId: "DA_Rakan19",
+        price: 7,
+        traits: [UnitOrigin_S19.RakanUniqueTrait, UnitClass_S19.Choreographer],
+        origins: [UnitOrigin_S19.RakanUniqueTrait],
+        classes: [UnitClass_S19.Choreographer],
+        attackRange: 2
+    },
+    "史密奇": {
+        displayName: "史密奇",
+        englishId: "DA_Smeech19",
+        price: 7,
+        traits: [UnitOrigin_S19.Jazz, UnitClass_S19.Mosher],
+        origins: [UnitOrigin_S19.Jazz],
+        classes: [UnitClass_S19.Mosher],
+        attackRange: 1
+    },
+    "娑娜": {
+        displayName: "娑娜",
+        englishId: "DA_Sona19",
+        price: 7,
+        traits: [UnitOrigin_S19.SonaUniqueTrait, UnitClass_S19.Collab],
+        origins: [UnitOrigin_S19.SonaUniqueTrait],
+        classes: [UnitClass_S19.Collab],
+        attackRange: 10
+    },
+} satisfies Record<string, TFTUnit>;
+// </generated:S19-chess>

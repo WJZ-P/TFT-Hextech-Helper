@@ -4785,3 +4785,1023 @@ export const _TFT_18_EQUIP_DATA: Record<string, TFTEquip> = {
     },
 } satisfies Record<string, TFTEquip>
 // </generated:S18-equip>
+
+// <generated:S19-equip>
+/**
+ * 云顶十九赛季（棱彩音乐盛典）的装备数据
+ * @description 由 scripts/generate_s19_equip_data.cjs 生成，请勿手改（重跑脚本会整段替换）。
+ *              来源：https://game.gtimg.cn/images/lol/act/img/tft/js/equip.js（season=2026.S19 version=16.23）
+ *              englishName 是装备图标模板的文件名：和老赛季同图的装备直接复用老图（注释里标了 S19 资源名），
+ *              S19 新增的装备以 S19 资源名（DA_xxx）命名。formula 是两个散件的 equipId。
+ *              羁绊专属道具和"棱彩任务"（type 4）不是装备，只保留在原始数据 public/TFTInfo/S19/equip.ts 里。
+ */
+export const _TFT_19_EQUIP_DATA: Record<string, TFTEquip> = {
+    // ==========================================
+    // Type 1: 基础散件 (Base Items) (共 10 个)
+    // ==========================================
+    "暴风大剑": {   // S19 资源名 DA_Component_BFSword
+        name: "暴风大剑",
+        englishName: "TFT_Item_BFSword",
+        equipId: "93728",
+        formula: ""
+    },
+    "锁子甲": {   // S19 资源名 DA_Component_ChainVest
+        name: "锁子甲",
+        englishName: "TFT_Item_ChainVest",
+        equipId: "93729",
+        formula: ""
+    },
+    "金锅锅": {   // S19 资源名 DA_Component_FryingPan
+        name: "金锅锅",
+        englishName: "TFT_Item_Frying_pan",
+        equipId: "93730",
+        formula: ""
+    },
+    "巨人腰带": {   // S19 资源名 DA_Component_GiantsBelt
+        name: "巨人腰带",
+        englishName: "TFT_Item_GiantsBelt",
+        equipId: "93731",
+        formula: ""
+    },
+    "无用大棒": {   // S19 资源名 DA_Component_NeedlesslyLargeRod
+        name: "无用大棒",
+        englishName: "TFT_Item_NeedlesslyLargeRod",
+        equipId: "93732",
+        formula: ""
+    },
+    "负极斗篷": {   // S19 资源名 DA_Component_NegatronCloak
+        name: "负极斗篷",
+        englishName: "TFT_Item_NegatronCloak",
+        equipId: "93733",
+        formula: ""
+    },
+    "反曲之弓": {   // S19 资源名 DA_Component_RecurveBow
+        name: "反曲之弓",
+        englishName: "TFT_Item_RecurveBow",
+        equipId: "93734",
+        formula: ""
+    },
+    "拳套": {   // S19 资源名 DA_Component_SparringGloves
+        name: "拳套",
+        englishName: "TFT_Item_SparringGloves",
+        equipId: "93735",
+        formula: ""
+    },
+    "金铲铲": {   // S19 资源名 DA_Component_Spatula
+        name: "金铲铲",
+        englishName: "TFT_Item_Spatula",
+        equipId: "93736",
+        formula: ""
+    },
+    "女神之泪": {   // S19 资源名 DA_Component_TearOfTheGoddess
+        name: "女神之泪",
+        englishName: "TFT_Item_TearOfTheGoddess",
+        equipId: "93737",
+        formula: ""
+    },
+
+    // ==========================================
+    // Type 2: 标准合成装备 (Standard Completed Items) (共 39 个)
+    // ==========================================
+    "适应性头盔": {   // S19 资源名 DA_AdaptiveHelm
+        name: "适应性头盔",
+        englishName: "TFT_Item_AdaptiveHelm",
+        equipId: "93686",
+        formula: "93737,93733"
+    },
+    "大天使之杖": {   // S19 资源名 DA_ArchangelsStaff
+        name: "大天使之杖",
+        englishName: "TFT_Item_ArchangelsStaff",
+        equipId: "93688",
+        formula: "93732,93737"
+    },
+    "饮血剑": {   // S19 资源名 DA_Bloodthirster
+        name: "饮血剑",
+        englishName: "TFT_Item_Bloodthirster",
+        equipId: "93722",
+        formula: "93728,93733"
+    },
+    "蓝霸符": {   // S19 资源名 DA_BlueBuff
+        name: "蓝霸符",
+        englishName: "TFT_Item_BlueBuff",
+        equipId: "93724",
+        formula: "93737,93737"
+    },
+    "棘刺背心": {   // S19 资源名 DA_BrambleVest
+        name: "棘刺背心",
+        englishName: "TFT_Item_BrambleVest",
+        equipId: "93726",
+        formula: "93729,93729"
+    },
+    "冕卫": {   // S19 资源名 DA_Crownguard
+        name: "冕卫",
+        englishName: "TFT_Item_Crownguard",
+        equipId: "93743",
+        formula: "93732,93729"
+    },
+    "死亡之刃": {   // S19 资源名 DA_Deathblade
+        name: "死亡之刃",
+        englishName: "TFT_Item_Deathblade",
+        equipId: "93745",
+        formula: "93728,93728"
+    },
+    "巨龙之爪": {   // S19 资源名 DA_DragonsClaw
+        name: "巨龙之爪",
+        englishName: "TFT_Item_DragonsClaw",
+        equipId: "93747",
+        formula: "93733,93733"
+    },
+    "夜之锋刃": {   // S19 资源名 DA_EdgeOfNight
+        name: "夜之锋刃",
+        englishName: "TFT_Item_GuardianAngel",
+        equipId: "93749",
+        formula: "93728,93729"
+    },
+    "薄暮法袍": {   // S19 资源名 DA_Evenshroud
+        name: "薄暮法袍",
+        englishName: "TFT_Item_SpectralGauntlet",
+        equipId: "93751",
+        formula: "93733,93731"
+    },
+    "石像鬼石板甲": {   // S19 资源名 DA_GargoyleStoneplate
+        name: "石像鬼石板甲",
+        englishName: "TFT_Item_GargoyleStoneplate",
+        equipId: "93753",
+        formula: "93729,93733"
+    },
+    "巨人杀手": {   // S19 资源名 DA_GiantSlayer
+        name: "巨人杀手",
+        englishName: "TFT_Item_MadredsBloodrazor",
+        equipId: "93755",
+        formula: "93734,93728"
+    },
+    "鬼索的狂暴之刃": {   // S19 资源名 DA_GuinsoosRageblade
+        name: "鬼索的狂暴之刃",
+        englishName: "TFT_Item_GuinsoosRageblade",
+        equipId: "93757",
+        formula: "93734,93732"
+    },
+    "正义之手": {   // S19 资源名 DA_HandOfJustice
+        name: "正义之手",
+        englishName: "TFT_Item_UnstableConcoction",
+        equipId: "93759",
+        formula: "93737,93735"
+    },
+    "海克斯科技枪刃": {   // S19 资源名 DA_HextechGunblade
+        name: "海克斯科技枪刃",
+        englishName: "TFT_Item_HextechGunblade",
+        equipId: "93761",
+        formula: "93728,93732"
+    },
+    "无尽之刃": {   // S19 资源名 DA_InfinityEdge
+        name: "无尽之刃",
+        englishName: "TFT_Item_InfinityEdge",
+        equipId: "93763",
+        formula: "93728,93735"
+    },
+    "离子火花": {   // S19 资源名 DA_IonicSpark
+        name: "离子火花",
+        englishName: "TFT_Item_IonicSpark",
+        equipId: "93765",
+        formula: "93732,93733"
+    },
+    "珠光护手": {   // S19 资源名 DA_JeweledGauntlet
+        name: "珠光护手",
+        englishName: "TFT_Item_JeweledGauntlet",
+        equipId: "93767",
+        formula: "93735,93732"
+    },
+    "海妖之怒": {   // S19 资源名 DA_KrakensFury
+        name: "海妖之怒",
+        englishName: "TFT_Item_RunaansHurricane",
+        equipId: "93769",
+        formula: "93734,93733"
+    },
+    "最后的轻语": {   // S19 资源名 DA_LastWhisper
+        name: "最后的轻语",
+        englishName: "TFT_Item_LastWhisper",
+        equipId: "93771",
+        formula: "93734,93735"
+    },
+    "莫雷洛秘典": {   // S19 资源名 DA_Morellonomicon
+        name: "莫雷洛秘典",
+        englishName: "TFT_Item_Morellonomicon",
+        equipId: "93776",
+        formula: "93731,93732"
+    },
+    "纳什之牙": {   // S19 资源名 DA_NashorsTooth
+        name: "纳什之牙",
+        englishName: "TFT_Item_Leviathan",
+        equipId: "93778",
+        formula: "93734,93731"
+    },
+    "圣盾使的誓约": {   // S19 资源名 DA_ProtectorsVow
+        name: "圣盾使的誓约",
+        englishName: "TFT_Item_FrozenHeart",
+        equipId: "93780",
+        formula: "93729,93737"
+    },
+    "水银": {   // S19 资源名 DA_Quicksilver
+        name: "水银",
+        englishName: "TFT_Item_Quicksilver",
+        equipId: "93782",
+        formula: "93733,93735"
+    },
+    "灭世者的死亡之帽": {   // S19 资源名 DA_RabadonsDeathcap
+        name: "灭世者的死亡之帽",
+        englishName: "TFT_Item_RabadonsDeathcap",
+        equipId: "93784",
+        formula: "93732,93732"
+    },
+    "红霸符": {   // S19 资源名 DA_RedBuff
+        name: "红霸符",
+        englishName: "TFT_Item_RapidFireCannon",
+        equipId: "93786",
+        formula: "93734,93734"
+    },
+    "朔极之矛": {   // S19 资源名 DA_SpearOfShojin
+        name: "朔极之矛",
+        englishName: "TFT_Item_SpearOfShojin",
+        equipId: "93790",
+        formula: "93737,93728"
+    },
+    "振奋盔甲": {   // S19 资源名 DA_SpiritVisage
+        name: "振奋盔甲",
+        englishName: "TFT_Item_Redemption",
+        equipId: "93792",
+        formula: "93731,93737"
+    },
+    "坚定之心": {   // S19 资源名 DA_SteadfastHeart
+        name: "坚定之心",
+        englishName: "TFT_Item_NightHarvester",
+        equipId: "93794",
+        formula: "93729,93735"
+    },
+    "斯特拉克的挑战护手": {   // S19 资源名 DA_SteraksGage
+        name: "斯特拉克的挑战护手",
+        englishName: "TFT_Item_SteraksGage",
+        equipId: "93796",
+        formula: "93728,93731"
+    },
+    "强袭者的链枷": {   // S19 资源名 DA_StrikersFlail
+        name: "强袭者的链枷",
+        englishName: "TFT_Item_PowerGauntlet",
+        equipId: "93798",
+        formula: "93731,93735"
+    },
+    "日炎斗篷": {   // S19 资源名 DA_SunfireCape
+        name: "日炎斗篷",
+        englishName: "TFT_Item_RedBuff",
+        equipId: "93800",
+        formula: "93729,93731"
+    },
+    "金锅铲冠冕": {   // S19 资源名 DA_TacticiansCape
+        name: "金锅铲冠冕",
+        englishName: "TFT_Item_TacticiansRing",
+        equipId: "93802",
+        formula: "93736,93730"
+    },
+    "金铲铲冠冕": {   // S19 资源名 DA_TacticiansCrown
+        name: "金铲铲冠冕",
+        englishName: "TFT_Item_ForceOfNature",
+        equipId: "93803",
+        formula: "93736,93736"
+    },
+    "金锅锅冠冕": {   // S19 资源名 DA_TacticiansShield
+        name: "金锅锅冠冕",
+        englishName: "TFT_Item_TacticiansScepter",
+        equipId: "93804",
+        formula: "93730,93730"
+    },
+    "窃贼手套": {   // S19 资源名 DA_ThiefsGloves
+        name: "窃贼手套",
+        englishName: "TFT_Item_ThiefsGloves",
+        equipId: "93805",
+        formula: "93735,93735"
+    },
+    "泰坦的坚决": {   // S19 资源名 DA_TitansResolve
+        name: "泰坦的坚决",
+        englishName: "TFT_Item_TitansResolve",
+        equipId: "93807",
+        formula: "93734,93729"
+    },
+    "虚空之杖": {
+        name: "虚空之杖",
+        englishName: "DA_VoidStaff",
+        equipId: "93809",
+        formula: "93734,93737"
+    },
+    "狂徒铠甲": {   // S19 资源名 DA_WarmogsArmor
+        name: "狂徒铠甲",
+        englishName: "TFT_Item_WarmogsArmor",
+        equipId: "93811",
+        formula: "93731,93731"
+    },
+
+    // ==========================================
+    // Type 2 / 5: 羁绊纹章 (Emblems) (共 22 个)
+    // ==========================================
+    "法师纹章": {
+        name: "法师纹章",
+        englishName: "DA_Arcanist19_Emblem",
+        equipId: "93814",
+        formula: "93730,93732"
+    },
+    "护卫纹章": {
+        name: "护卫纹章",
+        englishName: "DA_Bodyguard19_Emblem",
+        equipId: "93815",
+        formula: "93730,93729"
+    },
+    "编舞师纹章": {
+        name: "编舞师纹章",
+        englishName: "DA_Choreographer19_Emblem",
+        equipId: "93816",
+        formula: ""
+    },
+    "摇滚恶魔纹章": {
+        name: "摇滚恶魔纹章",
+        englishName: "DA_DemonVision19_Emblem",
+        equipId: "93817",
+        formula: "93736,93735"
+    },
+    "主唱纹章": {
+        name: "主唱纹章",
+        englishName: "DA_Frontman19_Emblem",
+        equipId: "93818",
+        formula: "93730,93731"
+    },
+    "高能流行纹章": {
+        name: "高能流行纹章",
+        englishName: "DA_GlitterBomb19_Emblem",
+        equipId: "93819",
+        formula: ""
+    },
+    "心之钢纹章": {
+        name: "心之钢纹章",
+        englishName: "DA_Heartsteel19_Emblem",
+        equipId: "93820",
+        formula: "93736,93729"
+    },
+    "音乐制作人纹章": {
+        name: "音乐制作人纹章",
+        englishName: "DA_Hitmaker19_Emblem",
+        equipId: "93824",
+        formula: "93730,93728"
+    },
+    "大触打击乐纹章": {
+        name: "大触打击乐纹章",
+        englishName: "DA_IllBeats19_Emblem",
+        equipId: "93825",
+        formula: "93736,93731"
+    },
+    "离子火花纹章": {
+        name: "离子火花纹章",
+        englishName: "DA_IonicSpark19_Emblem",
+        equipId: "93826",
+        formula: "93736,93733"
+    },
+    "爵士乐纹章": {
+        name: "爵士乐纹章",
+        englishName: "DA_Jazz19_Emblem",
+        equipId: "93839",
+        formula: ""
+    },
+    "主宰纹章": {   // S19 资源名 DA_Juggernaut19_Emblem
+        name: "主宰纹章",
+        englishName: "DA_18_EmblemJuggernaut",
+        equipId: "93840",
+        formula: ""
+    },
+    "K/DA纹章": {
+        name: "K/DA纹章",
+        englishName: "DA_KDA19_Emblem",
+        equipId: "93841",
+        formula: "93736,93732"
+    },
+    "经纪人纹章": {
+        name: "经纪人纹章",
+        englishName: "DA_Manager19_Emblem",
+        equipId: "93843",
+        formula: ""
+    },
+    "舞者纹章": {
+        name: "舞者纹章",
+        englishName: "DA_Mosher19_Emblem",
+        equipId: "93844",
+        formula: "93730,93733"
+    },
+    "海之歌纹章": {
+        name: "海之歌纹章",
+        englishName: "DA_Oceansong19_Emblem",
+        equipId: "93845",
+        formula: "93736,93737"
+    },
+    "五杀乐队纹章": {
+        name: "五杀乐队纹章",
+        englishName: "DA_Pentakill19_Emblem",
+        equipId: "93846",
+        formula: "93736,93728"
+    },
+    "天才纹章": {
+        name: "天才纹章",
+        englishName: "DA_Prodigy19_Emblem",
+        equipId: "93848",
+        formula: "93730,93737"
+    },
+    "非主流纹章": {
+        name: "非主流纹章",
+        englishName: "DA_Renegade19_Emblem",
+        equipId: "93849",
+        formula: "93730,93735"
+    },
+    "迅击鼓手纹章": {
+        name: "迅击鼓手纹章",
+        englishName: "DA_Swiftstriker19_Emblem",
+        equipId: "93850",
+        formula: "93730,93734"
+    },
+    "真实伤害纹章": {
+        name: "真实伤害纹章",
+        englishName: "DA_TrueDamage19_Emblem",
+        equipId: "93851",
+        formula: ""
+    },
+    "古典乐纹章": {
+        name: "古典乐纹章",
+        englishName: "DA_Virtuosos19_Emblem",
+        equipId: "93853",
+        formula: "93736,93734"
+    },
+
+    // ==========================================
+    // Type 3: 光明装备 (Radiant Items) (共 37 个)
+    // ==========================================
+    "光明版适应性头盔": {
+        name: "光明版适应性头盔",
+        englishName: "DA_AdaptiveHelm_Radiant",
+        equipId: "93687",
+        formula: ""
+    },
+    "光明版大天使之杖": {
+        name: "光明版大天使之杖",
+        englishName: "DA_ArchangelsStaffRadiant",
+        equipId: "93689",
+        formula: ""
+    },
+    "光明版饮血剑": {
+        name: "光明版饮血剑",
+        englishName: "DA_BloodthirsterRadiant",
+        equipId: "93723",
+        formula: ""
+    },
+    "光明版蓝霸符": {
+        name: "光明版蓝霸符",
+        englishName: "DA_BlueBuffRadiant",
+        equipId: "93725",
+        formula: ""
+    },
+    "光明版棘刺背心": {
+        name: "光明版棘刺背心",
+        englishName: "DA_BrambleVestRadiant",
+        equipId: "93727",
+        formula: ""
+    },
+    "棱彩版冕卫": {
+        name: "棱彩版冕卫",
+        englishName: "DA_CrownguardRadiant",
+        equipId: "93744",
+        formula: ""
+    },
+    "光明版死亡之刃": {
+        name: "光明版死亡之刃",
+        englishName: "DA_DeathbladeRadiant",
+        equipId: "93746",
+        formula: ""
+    },
+    "光明版巨龙之爪": {
+        name: "光明版巨龙之爪",
+        englishName: "DA_DragonsClawRadiant",
+        equipId: "93748",
+        formula: ""
+    },
+    "光明版夜之锋刃": {
+        name: "光明版夜之锋刃",
+        englishName: "DA_EdgeOfNightRadiant",
+        equipId: "93750",
+        formula: ""
+    },
+    "光明版薄暮法袍": {
+        name: "光明版薄暮法袍",
+        englishName: "DA_EvenshroudRadiant",
+        equipId: "93752",
+        formula: ""
+    },
+    "光明版石像鬼石板甲": {
+        name: "光明版石像鬼石板甲",
+        englishName: "DA_GargoyleStoneplate_Radiant",
+        equipId: "93754",
+        formula: ""
+    },
+    "光明版巨人杀手": {
+        name: "光明版巨人杀手",
+        englishName: "DA_GiantSlayer_Radiant",
+        equipId: "93756",
+        formula: ""
+    },
+    "光明版鬼索的狂暴之刃": {
+        name: "光明版鬼索的狂暴之刃",
+        englishName: "DA_GuinsoosRagebladeRadiant",
+        equipId: "93758",
+        formula: ""
+    },
+    "光明版正义之手": {
+        name: "光明版正义之手",
+        englishName: "DA_HandOfJusticeRadiant",
+        equipId: "93760",
+        formula: ""
+    },
+    "光明版海克斯科技枪刃": {
+        name: "光明版海克斯科技枪刃",
+        englishName: "DA_HextechGunbladeRadiant",
+        equipId: "93762",
+        formula: ""
+    },
+    "光明版无尽之刃": {
+        name: "光明版无尽之刃",
+        englishName: "DA_InfinityEdgeRadiant",
+        equipId: "93764",
+        formula: ""
+    },
+    "光明版离子火花": {
+        name: "光明版离子火花",
+        englishName: "DA_IonicSparkRadiant",
+        equipId: "93766",
+        formula: ""
+    },
+    "光明版珠光护手": {
+        name: "光明版珠光护手",
+        englishName: "DA_JeweledGauntletRadiant",
+        equipId: "93768",
+        formula: ""
+    },
+    "光明版海妖之怒": {
+        name: "光明版海妖之怒",
+        englishName: "DA_KrakensFury_Radiant",
+        equipId: "93770",
+        formula: ""
+    },
+    "光明版最后的轻语": {
+        name: "光明版最后的轻语",
+        englishName: "DA_LastWhisperRadiant",
+        equipId: "93772",
+        formula: ""
+    },
+    "光明版幸运装备宝箱": {   // S19 资源名 DA_RadiantLuckyItemChest
+        name: "光明版幸运装备宝箱",
+        englishName: "DA_RadiantLuckyItemChest_S19",
+        equipId: "93774",
+        formula: ""
+    },
+    "光明版莫雷洛秘典": {
+        name: "光明版莫雷洛秘典",
+        englishName: "DA_MorellonomiconRadiant",
+        equipId: "93777",
+        formula: ""
+    },
+    "光明版纳什之牙": {
+        name: "光明版纳什之牙",
+        englishName: "DA_NashorsToothRadiant",
+        equipId: "93779",
+        formula: ""
+    },
+    "光明版圣盾使的誓约": {
+        name: "光明版圣盾使的誓约",
+        englishName: "DA_ProtectorsVowRadiant",
+        equipId: "93781",
+        formula: ""
+    },
+    "光明版水银": {
+        name: "光明版水银",
+        englishName: "DA_QuicksilverRadiant",
+        equipId: "93783",
+        formula: ""
+    },
+    "光明版灭世者的死亡之帽": {
+        name: "光明版灭世者的死亡之帽",
+        englishName: "DA_RabadonsDeathcap_Radiant",
+        equipId: "93785",
+        formula: ""
+    },
+    "光明版红霸符": {
+        name: "光明版红霸符",
+        englishName: "DA_RedBuffRadiant",
+        equipId: "93787",
+        formula: ""
+    },
+    "光明版朔极之矛": {
+        name: "光明版朔极之矛",
+        englishName: "DA_SpearOfShojinRadiant",
+        equipId: "93791",
+        formula: ""
+    },
+    "光明版振奋盔甲": {
+        name: "光明版振奋盔甲",
+        englishName: "DA_SpiritVisage_Radiant",
+        equipId: "93793",
+        formula: ""
+    },
+    "光明版坚定之心": {
+        name: "光明版坚定之心",
+        englishName: "DA_SteadfastHeartRadiant",
+        equipId: "93795",
+        formula: ""
+    },
+    "光明版斯特拉克的挑战护手": {
+        name: "光明版斯特拉克的挑战护手",
+        englishName: "DA_SteraksGageRadiant",
+        equipId: "93797",
+        formula: ""
+    },
+    "光明版强袭者的链枷": {
+        name: "光明版强袭者的链枷",
+        englishName: "DA_StrikersFlailRadiant",
+        equipId: "93799",
+        formula: ""
+    },
+    "光明版日炎斗篷": {
+        name: "光明版日炎斗篷",
+        englishName: "DA_SunfireCape_Radiant",
+        equipId: "93801",
+        formula: ""
+    },
+    "光明版窃贼手套": {
+        name: "光明版窃贼手套",
+        englishName: "DA_ThiefsGlovesRadiant",
+        equipId: "93806",
+        formula: ""
+    },
+    "光明版泰坦的坚决": {
+        name: "光明版泰坦的坚决",
+        englishName: "DA_TitansResolve_Radiant",
+        equipId: "93808",
+        formula: ""
+    },
+    "光明版虚空之杖": {   // S19 资源名 DA_VoidStaffRadiant
+        name: "光明版虚空之杖",
+        englishName: "DA_VoidStaffRadiant_S19",
+        equipId: "93810",
+        formula: ""
+    },
+    "光明版狂徒铠甲": {
+        name: "光明版狂徒铠甲",
+        englishName: "DA_WarmogsArmorRadiant",
+        equipId: "93812",
+        formula: ""
+    },
+
+    // ==========================================
+    // Type 6 / 7: 奥恩神器 / 金鳞龙装备 (Artifacts) (共 32 个)
+    // ==========================================
+    "黎明圣盾": {   // S19 资源名 DA_Artifact_AegisOfDawn
+        name: "黎明圣盾",
+        englishName: "DA_Artifact_AegisOfDawn_S19",
+        equipId: "93690",
+        formula: ""
+    },
+    "黄昏圣盾": {   // S19 资源名 DA_Artifact_AegisOfDusk
+        name: "黄昏圣盾",
+        englishName: "DA_Artifact_AegisOfDusk_S19",
+        equipId: "93691",
+        formula: ""
+    },
+    "枯萎珠宝": {
+        name: "枯萎珠宝",
+        englishName: "DA_Artifact_BlightingJewel",
+        equipId: "93692",
+        formula: ""
+    },
+    "帽子饮品": {
+        name: "帽子饮品",
+        englishName: "DA_Artifact_CappaJuice",
+        equipId: "93693",
+        formula: ""
+    },
+    "黎明核心": {
+        name: "黎明核心",
+        englishName: "DA_Artifact_Dawncore",
+        equipId: "93694",
+        formula: ""
+    },
+    "死亡蔑视": {
+        name: "死亡蔑视",
+        englishName: "DA_Artifact_DeathsDefiance",
+        equipId: "93695",
+        formula: ""
+    },
+    "永恒契约": {   // S19 资源名 DA_Artifact_EternalPact
+        name: "永恒契约",
+        englishName: "DA_Artifact_EternalPact_S19",
+        equipId: "93696",
+        formula: ""
+    },
+    "鱼骨头": {
+        name: "鱼骨头",
+        englishName: "DA_Artifact_Fishbones",
+        equipId: "93697",
+        formula: ""
+    },
+    "禁忌雕像": {   // S19 资源名 DA_Artifact_ForbiddenIdol
+        name: "禁忌雕像",
+        englishName: "DA_Artifact_ForbiddenIdol_S19",
+        equipId: "93698",
+        formula: ""
+    },
+    "投机者之刃": {
+        name: "投机者之刃",
+        englishName: "DA_Artifact_GamblersBlade",
+        equipId: "93699",
+        formula: ""
+    },
+    "金币收集者": {
+        name: "金币收集者",
+        englishName: "DA_Artifact_GoldCollector",
+        equipId: "93700",
+        formula: ""
+    },
+    "恶火小斧": {   // S19 资源名 DA_Artifact_HellfireHatchet
+        name: "恶火小斧",
+        englishName: "DA_Artifact_HellfireHatchet_S19",
+        equipId: "93701",
+        formula: ""
+    },
+    "视界专注": {
+        name: "视界专注",
+        englishName: "DA_Artifact_HorizonFocus",
+        equipId: "93702",
+        formula: ""
+    },
+    "碎舰者": {
+        name: "碎舰者",
+        englishName: "DA_Artifact_Hullcrusher",
+        equipId: "93703",
+        formula: ""
+    },
+    "三相之力": {
+        name: "三相之力",
+        englishName: "DA_Artifact_InfinityForce",
+        equipId: "93704",
+        formula: ""
+    },
+    "巫妖之祸": {
+        name: "巫妖之祸",
+        englishName: "DA_Artifact_LichBane",
+        equipId: "93705",
+        formula: ""
+    },
+    "光盾徽章": {
+        name: "光盾徽章",
+        englishName: "DA_Artifact_LightshieldCrest",
+        equipId: "93706",
+        formula: ""
+    },
+    "卢登的激荡": {   // S19 资源名 DA_Artifact_LudensTempest
+        name: "卢登的激荡",
+        englishName: "DA_Artifact_LudensTempest_S19",
+        equipId: "93707",
+        formula: ""
+    },
+    "魔蕴": {
+        name: "魔蕴",
+        englishName: "DA_Artifact_Manazane",
+        equipId: "93708",
+        formula: ""
+    },
+    "连指手套": {
+        name: "连指手套",
+        englishName: "DA_Artifact_Mittens",
+        equipId: "93709",
+        formula: ""
+    },
+    "大亨之铠": {
+        name: "大亨之铠",
+        englishName: "DA_Artifact_MogulsMail",
+        equipId: "93710",
+        formula: ""
+    },
+    "纳沃利烁刃": {
+        name: "纳沃利烁刃",
+        englishName: "DA_Artifact_NavoriFlickerblade",
+        equipId: "93711",
+        formula: ""
+    },
+    "疾射火炮": {
+        name: "疾射火炮",
+        englishName: "DA_Artifact_RapidFireCannon",
+        equipId: "93712",
+        formula: ""
+    },
+    "探索者的护臂": {
+        name: "探索者的护臂",
+        englishName: "DA_Artifact_SeekersArmguard",
+        equipId: "93713",
+        formula: ""
+    },
+    "密银黎明": {
+        name: "密银黎明",
+        englishName: "DA_Artifact_SilvermereDawn",
+        equipId: "93714",
+        formula: ""
+    },
+    "斯塔缇克电刃": {
+        name: "斯塔缇克电刃",
+        englishName: "DA_Artifact_StatikkShiv",
+        equipId: "93715",
+        formula: ""
+    },
+    "飞升护符": {
+        name: "飞升护符",
+        englishName: "DA_Item_Artifact_TalismanOfAscension",
+        equipId: "93716",
+        formula: ""
+    },
+    "顽强不屈": {
+        name: "顽强不屈",
+        englishName: "DA_Artifact_TheIndomitable",
+        equipId: "93717",
+        formula: ""
+    },
+    "巨型九头蛇": {
+        name: "巨型九头蛇",
+        englishName: "DA_Artifact_TitanicHydra",
+        equipId: "93718",
+        formula: ""
+    },
+    "虚空护手": {   // S19 资源名 DA_Artifact_VoidGauntlet
+        name: "虚空护手",
+        englishName: "DA_Artifact_VoidGauntlet_S19",
+        equipId: "93719",
+        formula: ""
+    },
+    "智慧末刃": {
+        name: "智慧末刃",
+        englishName: "DA_Artifact_WitsEnd",
+        equipId: "93720",
+        formula: ""
+    },
+    "中娅悖论": {
+        name: "中娅悖论",
+        englishName: "DA_Artifact_ZhonyasParadox",
+        equipId: "93721",
+        formula: ""
+    },
+
+    // ==========================================
+    // Type 9: 特殊道具 (拆卸器 / 复制器 / 护符等消耗品、辅助神器，equipId 记为 -1) (共 24 个)
+    // ==========================================
+    "能量圣杯": {   // 真实 equipId 93682
+        name: "能量圣杯",
+        englishName: "DA_ChaliceOfPower",
+        equipId: "-1",
+        formula: ""
+    },
+    "兰顿之兆": {   // 真实 equipId 93683
+        name: "兰顿之兆",
+        englishName: "DA_RanduinsOmen",
+        equipId: "-1",
+        formula: ""
+    },
+    "基克的先驱": {   // 真实 equipId 93684
+        name: "基克的先驱",
+        englishName: "DA_ZekesHerald",
+        equipId: "-1",
+        formula: ""
+    },
+    "兹若特传送门": {   // 真实 equipId 93685
+        name: "兹若特传送门",
+        englishName: "DA_ZZRotPortal",
+        equipId: "-1",
+        formula: ""
+    },
+    "英雄复制器": {   // 真实 equipId 93738
+        name: "英雄复制器",
+        englishName: "DA_Consumable_ChampionDuplicator",
+        equipId: "-1",
+        formula: ""
+    },
+    "次级英雄复制器": {   // 真实 equipId 93739
+        name: "次级英雄复制器",
+        englishName: "DA_Consumable_LesserChampionDuplicator",
+        equipId: "-1",
+        formula: ""
+    },
+    "微型英雄复制器": {   // 真实 equipId 93740
+        name: "微型英雄复制器",
+        englishName: "DA_Consumable_TinyChampionDuplicator",
+        equipId: "-1",
+        formula: ""
+    },
+    "装备拆卸器": {   // 真实 equipId 93741
+        name: "装备拆卸器",
+        englishName: "DA_Consumable_ItemRemover",
+        equipId: "-1",
+        formula: ""
+    },
+    "金制装备拆卸器": {   // S19 资源名 DA_Consumable_GoldenItemRemover，真实 equipId 93742
+        name: "金制装备拆卸器",
+        englishName: "TFT_Item_GoldenItemRemover",
+        equipId: "-1",
+        formula: ""
+    },
+    "幸运装备宝箱": {   // 真实 equipId 93773
+        name: "幸运装备宝箱",
+        englishName: "DA_LuckyItemChest",
+        equipId: "-1",
+        formula: ""
+    },
+    "杰作升级": {   // 真实 equipId 93775
+        name: "杰作升级",
+        englishName: "DA_MasterworkUpgrade",
+        equipId: "-1",
+        formula: ""
+    },
+    "装备重铸器": {   // S19 资源名 DA_Reforger，真实 equipId 93788
+        name: "装备重铸器",
+        englishName: "TFT_Item_Reforger",
+        equipId: "-1",
+        formula: ""
+    },
+    "打捞术": {   // 真实 equipId 93789
+        name: "打捞术",
+        englishName: "DA_ScissorSalvager",
+        equipId: "-1",
+        formula: ""
+    },
+    "无畏护符": {   // 真实 equipId 93827
+        name: "无畏护符",
+        englishName: "DA_IonicSpark19_SmallADConsumable",
+        equipId: "-1",
+        formula: ""
+    },
+    "大型海克斯组合": {   // 真实 equipId 93828
+        name: "大型海克斯组合",
+        englishName: "DA_IonicSpark19_LargeAPConsumable",
+        equipId: "-1",
+        formula: ""
+    },
+    "热情护符": {   // S19 资源名 DA_IonicSpark19_SmallAPConsumable，真实 equipId 93829
+        name: "热情护符",
+        englishName: "DA_IonicSpark19_LargeAPConsumable",
+        equipId: "-1",
+        formula: ""
+    },
+    "大型鲨鱼薯片": {   // 真实 equipId 93830
+        name: "大型鲨鱼薯片",
+        englishName: "DA_IonicSpark19_LargeASConsumable",
+        equipId: "-1",
+        formula: ""
+    },
+    "元气护符": {   // S19 资源名 DA_IonicSpark19_SmallASConsumable，真实 equipId 93831
+        name: "元气护符",
+        englishName: "DA_IonicSpark19_LargeASConsumable",
+        equipId: "-1",
+        formula: ""
+    },
+    "大型猫咪卷包": {   // S19 资源名 DA_IonicSpark19_LargeCritConsumable，真实 equipId 93832
+        name: "大型猫咪卷包",
+        englishName: "DA_IonicSpark19_SmallADConsumable",
+        equipId: "-1",
+        formula: ""
+    },
+    "幸运护符": {   // S19 资源名 DA_IonicSpark19_SmallCritConsumable，真实 equipId 93833
+        name: "幸运护符",
+        englishName: "DA_IonicSpark19_SmallADConsumable",
+        equipId: "-1",
+        formula: ""
+    },
+    "安可": {   // 真实 equipId 93834
+        name: "安可",
+        englishName: "DA_IonicSpark19_GreaterEncore",
+        equipId: "-1",
+        formula: ""
+    },
+    "小型安可应援": {   // 真实 equipId 93835
+        name: "小型安可应援",
+        englishName: "DA_IonicSpark19_LesserEncore",
+        equipId: "-1",
+        formula: ""
+    },
+    "大型芹菜碎粒": {   // 真实 equipId 93836
+        name: "大型芹菜碎粒",
+        englishName: "DA_IonicSpark19_LargeHPConsumable",
+        equipId: "-1",
+        formula: ""
+    },
+    "喜悦护符": {   // S19 资源名 DA_IonicSpark19_SmallHPConsumable，真实 equipId 93837
+        name: "喜悦护符",
+        englishName: "DA_IonicSpark19_LargeHPConsumable",
+        equipId: "-1",
+        formula: ""
+    },
+} satisfies Record<string, TFTEquip>
+// </generated:S19-equip>
