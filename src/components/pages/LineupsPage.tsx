@@ -9,15 +9,16 @@ import {ThemeType} from '../../styles/theme';
 import {hextechPanel, hextechPanelSeeThrough, hextechSectionTitle, hextechButtonGhost, hextechButtonPrimary, hextechButtonDanger} from "../../styles/hextech.ts";
 import {TFTEquip, TraitData, TFTUnit, UNPURCHASABLE_CHESS} from "../../../src-backend/TFTProtocol";
 // 赛季数据统一从 SeasonRegistry 取，不再直接用 TFTProtocol 的 switch 函数（已删除）
-import {getChessDataBySeasonId, getEquipDataBySeasonId, type SeasonId} from "../../../src-backend/TFTInfo/SeasonRegistry";
+import {getChessDataBySeasonId, getEquipDataBySeasonId, CURRENT_SEASON, CURRENT_SEASON_DISPLAY_NAME, type SeasonId} from "../../../src-backend/TFTInfo/SeasonRegistry";
 // public 目录下的 chess.ts 仅用于获取 chessId（数字 ID）→ 用于腾讯 CDN 图片 URL
 // 注意：S16 的变量名已改成 TEST_TFT_S16_CHESS，S17 的是 TEST_TFT_S17_CHESS，S18 的是 TEST_TFT_S18_CHESS
+import {TEST_TFT_S19_CHESS} from "../../../public/TFTInfo/S19/chess";
 import {TEST_TFT_S18_CHESS} from "../../../public/TFTInfo/S18/chess";
 import {TEST_TFT_S17_CHESS} from "../../../public/TFTInfo/S17/chess";
 import {TEST_TFT_S16_CHESS} from "../../../public/TFTInfo/S16/chess";
 import {TFT_4_CHESS} from "../../../public/TFTInfo/S4/chess";
 // 羁绊数据：S18 主赛季 + S17 / S16 / S4.5（用于历史阵容兼容）
-import {TFT_16_TRAIT_DATA, TFT_17_TRAIT_DATA, TFT_18_TRAIT_DATA, TFT_4_TRAIT_DATA} from "../../../src-backend/TFTInfo/trait.ts";
+import {TFT_16_TRAIT_DATA, TFT_17_TRAIT_DATA, TFT_18_TRAIT_DATA, TFT_19_TRAIT_DATA, TFT_4_TRAIT_DATA} from "../../../src-backend/TFTInfo/trait.ts";
 import {toast} from "../toast/toast-core.ts";
 
 // ==================== 类型定义 ====================
@@ -82,16 +83,16 @@ interface LineupConfig {
 
 /** 赛季选项卡类型 */
 // 阵容页面支持的赛季 Tab
-// - S18 自然之力：当前主赛季（默认选中）
-// - S17 星神：保留用于加载老阵容
+// - S19 棱彩音乐盛典：当前主赛季（默认选中）
+// - S18 自然之力 / S17 星神：保留用于加载老阵容
 // - S16：保留用于加载老阵容（HomePage 的赛季 Tab 已下线，但数据和查表仍保留）
 // - S4 瑞兽闹新春：已从 HomePage 下线，这里也对应不显示 Tab
 // 直接复用 SeasonRegistry 的 SeasonId 类型，避免两套字面量不一致
 type SeasonTab = SeasonId;
 
-/** 赛季 Tab 配置：目前只展示当前主赛季 S18 自然之力（和 HomePage 的模式选择保持一致） */
+/** 赛季 Tab 配置：目前只展示当前主赛季（和 HomePage 的模式选择保持一致） */
 const SEASON_TABS: { key: SeasonTab; label: string }[] = [
-    { key: 'S18', label: 'S18 自然之力' },
+    { key: CURRENT_SEASON, label: CURRENT_SEASON_DISPLAY_NAME },
 ];
 
 /**
@@ -120,6 +121,8 @@ const TRAIT_ICON_BASE = 'https://game.gtimg.cn/images/lol/act/img/tft';
 // S18 在 tftstore 下没有原画（s18/624x318 返回 404），原画打包在本地，见 S18_SPLASH_ART；
 // 这里的头像地址只在本地缺图时兜底
 const SPLASH_ART_BASE_S18 = AVATAR_URL_BASE;
+// S19 在 tftstore 下同样没有原画，本地原画也还没有生成，先用头像
+const SPLASH_ART_BASE_S19 = AVATAR_URL_BASE;
 
 /**
  * S18 英雄原画（key 为 chessId）
@@ -148,6 +151,8 @@ const SPLASH_ART_BASE_S4 = 'https://game.gtimg.cn/images/lol/tftstore/s4/624x318
  */
 const getPublicChessList = (season: SeasonTab): Array<{ chessId: string; displayName: string; [key: string]: any }> => {
     switch (season) {
+        case 'S19':
+            return TEST_TFT_S19_CHESS;
         case 'S18':
             return TEST_TFT_S18_CHESS;
         case 'S17':
@@ -166,6 +171,8 @@ const getPublicChessList = (season: SeasonTab): Array<{ chessId: string; display
  */
 const getSplashArtBase = (season: SeasonTab): string => {
     switch (season) {
+        case 'S19':
+            return SPLASH_ART_BASE_S19;
         case 'S18':
             return SPLASH_ART_BASE_S18;
         case 'S17':
@@ -182,6 +189,8 @@ const getSplashArtBase = (season: SeasonTab): string => {
  */
 const getTraitData = (season: SeasonTab): Record<string, TraitData> => {
     switch (season) {
+        case 'S19':
+            return TFT_19_TRAIT_DATA;
         case 'S18':
             return TFT_18_TRAIT_DATA;
         case 'S17':
@@ -1510,14 +1519,24 @@ interface ChampionAvatarProps {
 }
 
 /**
+ * 在 public/TFTInfo 的完整棋子数据里找到某个棋子
+ * @description 优先按资源名找：棋子表里的名字不一定和官方数据的 displayName 一样
+ *              （S19 有两个"阿卡丽"，其中一个在棋子表里叫"真实伤害阿卡丽"），找不到再按中文名找
+ */
+const findPublicChess = (cnName: string, season: SeasonTab) => {
+    const chessList = getPublicChessList(season);
+    const englishId = (getChessDataBySeasonId(season) as Record<string, TFTUnit>)[cnName]?.englishId;
+    return (englishId && chessList.find((chess: any) => chess.hero_EN_name === englishId))
+        || chessList.find((chess: any) => chess.displayName === cnName);
+};
+
+/**
  * 根据中文名和赛季获取英雄的 chessId（数字ID）
  * chessId 存储在 public/TFTInfo 的完整棋子数据中（如 "100170"）
  * 用于构造腾讯 CDN 的图片 URL
  */
 const getChessId = (cnName: string, season: SeasonTab): string => {
-    const chessList = getPublicChessList(season);
-    const chessItem = chessList.find((chess: any) => chess.displayName === cnName);
-    return chessItem?.chessId || '';
+    return findPublicChess(cnName, season)?.chessId || '';
 };
 
 /**
@@ -1555,8 +1574,7 @@ const getAvatarUrl = (cnName: string, season: SeasonTab): string => {
  */
 const getSplashArtUrl = (cnName: string, season: SeasonTab): string => {
     // 根据赛季选择对应的公开 chess 数据（包含 chessId）
-    const chessList = getPublicChessList(season);
-    const chessItem = chessList.find((chess: any) => chess.displayName === cnName);
+    const chessItem = findPublicChess(cnName, season);
     if (!chessItem) {
         console.warn(`未找到英雄 "${cnName}" 的原画数据 (${season})`);
         return '';
@@ -1868,7 +1886,7 @@ const LineupsPage: React.FC = () => {
     // 加载状态
     const [loading, setLoading] = useState(true);
     // 当前选中的赛季 Tab —— 默认 S18 自然之力（当前主赛季）
-    const [activeTab, setActiveTab] = useState<SeasonTab>('S18');
+    const [activeTab, setActiveTab] = useState<SeasonTab>(CURRENT_SEASON);
     // 展开状态：记录每个阵容的展开状态，key 是阵容 id
     const [expandedIds, setExpandedIds] = useState<Set<string>>(new Set());
     // 已选中的阵容 ID 集合（所有赛季统一存储）

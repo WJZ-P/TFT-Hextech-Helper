@@ -20,6 +20,7 @@ import {toast} from "../toast/toast-core.ts";
 import {showQueueTip} from "../toast/queueTip.ts";
 import {SummonerInfo} from "../../../src-backend/lcu/utils/LCUProtocols.ts";
 import {TFTMode} from "../../../src-backend/TFTProtocol.ts";
+import {CURRENT_SEASON, CURRENT_SEASON_DISPLAY_NAME} from "../../../src-backend/TFTInfo/SeasonRegistry";
 import {settingsStore, GameStatistics} from "../../stores/settingsStore.ts";
 
 // 导入 APP 图标（让 Vite 正确处理资源路径）
@@ -472,7 +473,7 @@ const ModeIconGlyph = styled.span<{ $src: string }>`
   mask: url(${props => props.$src}) center / contain no-repeat;
 `;
 
-/** 模式名的系列前缀（如"自然之力"），小字单独一行，避免长名字在窄卡片里断行 */
+/** 模式名的系列前缀（如"棱彩音乐盛典"），小字单独一行，避免长名字在窄卡片里断行 */
 const ModeSeries = styled.div`
   font-size: 0.72rem;
   letter-spacing: 2px;
@@ -655,16 +656,17 @@ interface ModeOption {
 
 /**
  * 模式列表，和云顶之弈（虚幻客户端）当前开放的队列一一对应：
- *   自然之力 匹配 1090 / 排位 1100 / 恭喜发财 6080 / 双人作战 1160、发条鸟的试炼 1220
+ *   棱彩音乐盛典 匹配 1090 / 排位 1100 / 恭喜发财 6080 / 双人作战 1160、发条鸟的试炼 1220
+ *   队列号沿用 S18 的，S19 上线后还没有在客户端里核对过（恭喜发财、发条鸟这类限时模式可能已经下线）。
  *
- * 目前开放了自然之力 匹配、排位和发条鸟的试炼，其他模式是"适配中"状态，点击无效。
+ * 目前开放了棱彩音乐盛典 匹配、排位和发条鸟的试炼，其他模式是"适配中"状态，点击无效。
  * 以后适配了某个模式，把它的 enabled 改成 true（没有 mode 的还要先在后端加 TFTMode）即可。
  */
 const MODE_OPTIONS: ModeOption[] = [
-    { key: 'NATURE_NORMAL', name: '自然之力 匹配', queueId: 1090, mode: TFTMode.NORMAL, art: modeArtNormal, iconUrl: modeIconNormal, accent: '#2F8BFF', enabled: true },
-    { key: 'NATURE_RANK', name: '自然之力 排位', queueId: 1100, mode: TFTMode.RANK, art: modeArtRanked, iconUrl: modeIconRanked, accent: '#C8AA6E', enabled: true },
-    { key: 'NATURE_TREASURE', name: '自然之力 恭喜发财', queueId: 6080, mode: null, art: modeArtTreasure, iconUrl: modeIconTreasure, accent: '#E8A33D', enabled: false },
-    { key: 'NATURE_DOUBLE', name: '自然之力 双人作战', queueId: 1160, mode: null, art: modeArtDoubleUp, iconUrl: modeIconDoubleUp, accent: '#B57BFF', enabled: false },
+    { key: 'NATURE_NORMAL', name: '棱彩音乐盛典 匹配', queueId: 1090, mode: TFTMode.NORMAL, art: modeArtNormal, iconUrl: modeIconNormal, accent: '#2F8BFF', enabled: true },
+    { key: 'NATURE_RANK', name: '棱彩音乐盛典 排位', queueId: 1100, mode: TFTMode.RANK, art: modeArtRanked, iconUrl: modeIconRanked, accent: '#C8AA6E', enabled: true },
+    { key: 'NATURE_TREASURE', name: '棱彩音乐盛典 恭喜发财', queueId: 6080, mode: null, art: modeArtTreasure, iconUrl: modeIconTreasure, accent: '#E8A33D', enabled: false },
+    { key: 'NATURE_DOUBLE', name: '棱彩音乐盛典 双人作战', queueId: 1160, mode: null, art: modeArtDoubleUp, iconUrl: modeIconDoubleUp, accent: '#B57BFF', enabled: false },
     { key: 'CLOCKWORK', name: '发条鸟的试炼', queueId: 1220, mode: TFTMode.CLOCKWORK_TRAILS, art: modeArtClockwork, iconUrl: modeIconClockwork, accent: '#0AC8B9', enabled: true },
 ];
 
@@ -715,9 +717,9 @@ export const HomePage = () => {
     const checkHasSelectedLineup = async (mode: TFTMode) => {
         try {
             // 根据模式确定赛季字符串
-            // NORMAL / RANK / CLOCKWORK_TRAILS → 当前主赛季（S18 自然之力）
+            // NORMAL / RANK / CLOCKWORK_TRAILS → 当前主赛季
             // S4_RUISHOU → S4 回归赛季
-            const season = (mode === TFTMode.S4_RUISHOU) ? 'S4' : 'S18';
+            const season = (mode === TFTMode.S4_RUISHOU) ? 'S4' : CURRENT_SEASON;
 
             // 并行获取该赛季的阵容列表和已选中的 ID
             const [seasonLineups, selectedIds] = await Promise.all([
@@ -1016,8 +1018,8 @@ export const HomePage = () => {
             // 检查后如果仍然没有选中阵容，阻止操作
             // 注意：这里用最新的 state 值无法直接获取（因为 setState 是异步的）
             // 所以我们直接再做一次内联检查
-            // 赛季字符串与 checkHasSelectedLineup 保持一致：非 S4 模式走当前主赛季 S18
-            const season = (tftMode === TFTMode.S4_RUISHOU) ? 'S4' : 'S18';
+            // 赛季字符串与 checkHasSelectedLineup 保持一致：非 S4 模式走当前主赛季
+            const season = (tftMode === TFTMode.S4_RUISHOU) ? 'S4' : CURRENT_SEASON;
             const [seasonLineups, selectedIds] = await Promise.all([
                 window.lineup.getAll(season),
                 window.lineup.getSelectedIds(),
@@ -1026,7 +1028,7 @@ export const HomePage = () => {
             const hasSelection = (selectedIds || []).some((id: string) => seasonIds.has(id));
 
             if (!hasSelection) {
-                const seasonName = tftMode === TFTMode.S4_RUISHOU ? '瑞兽闹新春' : 'S18 自然之力';
+                const seasonName = tftMode === TFTMode.S4_RUISHOU ? '瑞兽闹新春' : CURRENT_SEASON_DISPLAY_NAME;
                 toast.error(`请先在阵容页面选择至少一个【${seasonName}】阵容！`);
                 setHasSelectedLineup(false);
                 return;
@@ -1219,7 +1221,7 @@ export const HomePage = () => {
             <ModeSection>
                 <ModeGrid>
                     {MODE_OPTIONS.map(option => {
-                        // "自然之力 恭喜发财" 拆成系列名 + 模式名两行显示
+                        // "棱彩音乐盛典 恭喜发财" 拆成系列名 + 模式名两行显示
                         const [series, title] = option.name.includes(' ')
                             ? option.name.split(' ', 2)
                             : [null, option.name];

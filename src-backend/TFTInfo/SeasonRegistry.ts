@@ -26,10 +26,12 @@ import {
     TFT_16_CHESS_DATA,
     TFT_17_CHESS_DATA,
     TFT_18_CHESS_DATA,
+    TFT_19_CHESS_DATA,
     TFT_4_EQUIP_DATA,
     TFT_16_EQUIP_DATA,
     TFT_17_EQUIP_DATA,
     TFT_18_EQUIP_DATA,
+    TFT_19_EQUIP_DATA,
     TFTUnit,
     ChampionKey,
 } from "../TFTProtocol.ts";
@@ -40,12 +42,14 @@ import {
     _TFT_16_CHESS_DATA,
     _TFT_17_CHESS_DATA,
     _TFT_18_CHESS_DATA,
+    _TFT_19_CHESS_DATA,
 } from "./chess.ts";
 import {
     TFT_4_TRAIT_DATA,
     TFT_16_TRAIT_DATA,
     TFT_17_TRAIT_DATA,
     TFT_18_TRAIT_DATA,
+    TFT_19_TRAIT_DATA,
 } from "./trait.ts";
 import { TFTMode } from "../TFTProtocol.ts";
 
@@ -60,25 +64,25 @@ import { TFTMode } from "../TFTProtocol.ts";
  *   - 每个 ID 对应 chess.ts / equip.ts / trait.ts 里的一组 _TFT_xx_XXX_DATA 常量
  *   - 也对应 public/resources/assets/images/champion/sxx 下的模板目录
  */
-export type SeasonId = 'S4' | 'S16' | 'S17' | 'S18';
+export type SeasonId = 'S4' | 'S16' | 'S17' | 'S18' | 'S19';
 
 /**
  * 🌟 当前主赛季标识
  *
  * 这是整个项目的"单一数据源"——换赛季时只改这一行：
- *   - S18（自然之力，虚幻客户端）起为当前主赛季
+ *   - S19（棱彩音乐盛典）起为当前主赛季
  *   - 所有 getCurrentXxx() 会自动跟随
  *
- * 用 `as const` 让 TS 把类型收窄成字面量 'S18' 而不是宽泛的 SeasonId，
+ * 用 `as const` 让 TS 把类型收窄成字面量 'S19' 而不是宽泛的 SeasonId，
  * 这样后续 switch(CURRENT_SEASON) 才能被 TS 认为是"已知分支"。
  */
-export const CURRENT_SEASON = 'S18' as const satisfies SeasonId;
+export const CURRENT_SEASON = 'S19' as const satisfies SeasonId;
 
 /**
  * 当前主赛季的人类可读名称
  * 用于 Toast / 日志 / 浮窗文案显示
  */
-export const CURRENT_SEASON_DISPLAY_NAME = 'S18 自然之力';
+export const CURRENT_SEASON_DISPLAY_NAME = 'S19 棱彩音乐盛典';
 
 // =====================================================================================
 //  ② 游戏模式 → 赛季的映射
@@ -125,6 +129,16 @@ export function getSeasonTemplateDirById(season: SeasonId): string {
 }
 
 /**
+ * 截图模板（星级、战利品球、空槽位）所在的子目录名
+ * @description 这些模板截自客户端界面，跟客户端走，不跟赛季走：
+ *              S19 和 S18 是同一个虚幻客户端，还没有 S19 自己的截图，沿用 s18 目录
+ * @param seasonDir 赛季子目录名，如 "s19"
+ */
+export function getScreenshotTemplateDir(seasonDir: string): string {
+    return seasonDir === 's19' ? 's18' : seasonDir;
+}
+
+/**
  * 按游戏模式获取模板子目录名（便利函数）
  */
 export function getSeasonTemplateDirByMode(mode: TFTMode): string {
@@ -139,6 +153,11 @@ export function getSeasonTemplateDirByMode(mode: TFTMode): string {
 //        TS 会把精确的 "烬" | "亚托克斯" 等 key 信息擦除，
 //        使用方就拿不到"当前赛季有哪些棋子"的类型提示。
 // =====================================================================================
+
+/** 获取 S19 棱彩音乐盛典赛季的棋子数据（字面量类型精确） */
+export function getChessDataS19() {
+    return TFT_19_CHESS_DATA;
+}
 
 /** 获取 S18 自然之力赛季的棋子数据（字面量类型精确） */
 export function getChessDataS18() {
@@ -165,6 +184,11 @@ export function getEquipDataS17() {
     return TFT_17_EQUIP_DATA;
 }
 
+/** 获取 S19 装备数据（字面量类型精确） */
+export function getEquipDataS19() {
+    return TFT_19_EQUIP_DATA;
+}
+
 /** 获取 S18 装备数据（字面量类型精确） */
 export function getEquipDataS18() {
     return TFT_18_EQUIP_DATA;
@@ -178,6 +202,11 @@ export function getEquipDataS16() {
 /** 获取 S4 装备数据 */
 export function getEquipDataS4() {
     return TFT_4_EQUIP_DATA;
+}
+
+/** 获取 S19 羁绊数据（字面量类型精确） */
+export function getTraitDataS19() {
+    return TFT_19_TRAIT_DATA;
 }
 
 /** 获取 S18 羁绊数据（字面量类型精确） */
@@ -219,13 +248,13 @@ export function getTraitDataS4() {
  *   const unit = chess["烬"];   // TS 能精确知道 "烬" 是合法 key
  */
 export function getCurrentChessData() {
-    // 之所以写 switch 而不直接 return getChessDataS18()，
+    // 之所以写 switch 而不直接 return getChessDataS19()，
     // 是因为 switch + CURRENT_SEASON as const 能让 TS 的穷尽性检查生效：
     // 如果未来换了赛季但忘了在这里改 case，TS 会报错
     switch (CURRENT_SEASON) {
-        case 'S18':
-            return getChessDataS18();
-        // S17 / S16 / S4 不再是"当前主赛季"（它们只通过 getChessDataByMode / BySeasonId 访问）
+        case 'S19':
+            return getChessDataS19();
+        // S18 / S17 / S16 / S4 不再是"当前主赛季"（它们只通过 getChessDataByMode / BySeasonId 访问）
     }
 }
 
@@ -234,8 +263,8 @@ export function getCurrentChessData() {
  */
 export function getCurrentEquipData() {
     switch (CURRENT_SEASON) {
-        case 'S18':
-            return getEquipDataS18();
+        case 'S19':
+            return getEquipDataS19();
     }
 }
 
@@ -244,14 +273,14 @@ export function getCurrentEquipData() {
  */
 export function getCurrentTraitData() {
     switch (CURRENT_SEASON) {
-        case 'S18':
-            return getTraitDataS18();
+        case 'S19':
+            return getTraitDataS19();
     }
 }
 
 /**
  * 🌟 获取当前主赛季对应的模板子目录名
- * @example getCurrentTemplateDir() → 's18'
+ * @example getCurrentTemplateDir() → 's19'
  */
 export function getCurrentTemplateDir(): string {
     return getSeasonTemplateDirById(CURRENT_SEASON);
@@ -275,6 +304,8 @@ export function getCurrentTemplateDir(): string {
 export function getChessDataByMode(mode: TFTMode) {
     const season = getSeasonIdByMode(mode);
     switch (season) {
+        case 'S19':
+            return getChessDataS19();
         case 'S18':
             return getChessDataS18();
         case 'S17':
@@ -293,6 +324,8 @@ export function getChessDataByMode(mode: TFTMode) {
 export function getEquipDataByMode(mode: TFTMode) {
     const season = getSeasonIdByMode(mode);
     switch (season) {
+        case 'S19':
+            return getEquipDataS19();
         case 'S18':
             return getEquipDataS18();
         case 'S17':
@@ -314,6 +347,8 @@ export function getEquipDataByMode(mode: TFTMode) {
 export function getTraitDataByMode(mode: TFTMode) {
     const season = getSeasonIdByMode(mode);
     switch (season) {
+        case 'S19':
+            return getTraitDataS19();
         case 'S18':
             return getTraitDataS18();
         case 'S17':
@@ -338,6 +373,8 @@ export function getTraitDataByMode(mode: TFTMode) {
  */
 export function getChessDataBySeasonId(season: SeasonId = CURRENT_SEASON) {
     switch (season) {
+        case 'S19':
+            return getChessDataS19();
         case 'S18':
             return getChessDataS18();
         case 'S17':
@@ -354,6 +391,8 @@ export function getChessDataBySeasonId(season: SeasonId = CURRENT_SEASON) {
  */
 export function getEquipDataBySeasonId(season: SeasonId = CURRENT_SEASON) {
     switch (season) {
+        case 'S19':
+            return getEquipDataS19();
         case 'S18':
             return getEquipDataS18();
         case 'S17':
@@ -387,6 +426,7 @@ export type CurrentEquipName = keyof CurrentEquipData;
 /** 跨赛季的英雄名联合类型（包含所有赛季，用于历史阵容兼容） */
 export type AnyChampionName =
     | keyof typeof TFT_18_CHESS_DATA
+    | keyof typeof TFT_19_CHESS_DATA
     | keyof typeof TFT_17_CHESS_DATA
     | keyof typeof TFT_16_CHESS_DATA
     | keyof typeof TFT_4_CHESS_DATA;
@@ -394,6 +434,7 @@ export type AnyChampionName =
 /** 跨赛季的英雄英文 ID 联合类型（用于 OP.GG 等外部数据解析） */
 export type AnyChampionEnglishId =
     | typeof _TFT_18_CHESS_DATA[keyof typeof _TFT_18_CHESS_DATA]['englishId']
+    | typeof _TFT_19_CHESS_DATA[keyof typeof _TFT_19_CHESS_DATA]['englishId']
     | typeof _TFT_17_CHESS_DATA[keyof typeof _TFT_17_CHESS_DATA]['englishId']
     | typeof _TFT_16_CHESS_DATA[keyof typeof _TFT_16_CHESS_DATA]['englishId']
     | typeof _TFT_4_CHESS_DATA[keyof typeof _TFT_4_CHESS_DATA]['englishId'];
@@ -401,6 +442,7 @@ export type AnyChampionEnglishId =
 /** 跨赛季的装备名联合类型 */
 export type AnyEquipName =
     | keyof typeof TFT_18_EQUIP_DATA
+    | keyof typeof TFT_19_EQUIP_DATA
     | keyof typeof TFT_17_EQUIP_DATA
     | keyof typeof TFT_16_EQUIP_DATA
     | keyof typeof TFT_4_EQUIP_DATA;

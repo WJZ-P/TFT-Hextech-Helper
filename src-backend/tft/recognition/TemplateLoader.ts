@@ -10,7 +10,7 @@ import sharp from "sharp";
 import cv from "@techstark/opencv-js";
 import { logger } from "../../utils/Logger";
 import { EQUIP_CATEGORY_PRIORITY, EquipCategory, LootOrbType } from "../types";
-import { getCurrentTemplateDir, getCurrentEquipData } from "../../TFTInfo/SeasonRegistry";
+import { getCurrentTemplateDir, getCurrentEquipData, getScreenshotTemplateDir } from "../../TFTInfo/SeasonRegistry";
 
 /** 支持的图片扩展名 */
 const VALID_IMAGE_EXTENSIONS = [".png", ".webp", ".jpg", ".jpeg"];
@@ -454,7 +454,7 @@ export class TemplateLoader {
      * 当前赛季有专属目录（如 benchSlot/s18/）时用专属目录，否则用通用目录
      */
     private getSeasonTemplateDir(baseDir: string): string {
-        const seasonDir = path.join(baseDir, this.currentSeasonDir);
+        const seasonDir = path.join(baseDir, getScreenshotTemplateDir(this.currentSeasonDir));
         return fs.existsSync(seasonDir) ? seasonDir : baseDir;
     }
 
@@ -572,7 +572,7 @@ export class TemplateLoader {
             return;
         }
 
-        const seasonTemplatePath = path.join(this.lootOrbTemplatePath, this.currentSeasonDir);
+        const seasonTemplatePath = path.join(this.lootOrbTemplatePath, getScreenshotTemplateDir(this.currentSeasonDir));
         const hasSeasonTemplates = fs.existsSync(seasonTemplatePath);
         const templateDir = hasSeasonTemplates ? seasonTemplatePath : this.lootOrbTemplatePath;
         if (hasSeasonTemplates) {

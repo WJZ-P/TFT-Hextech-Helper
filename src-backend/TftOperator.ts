@@ -90,7 +90,7 @@ import {
     SHOP_FAIRY_COLOR,
 } from "./TFTProtocolS18";
 // 赛季数据通过统一管理接口访问
-import { getCurrentChessData, getChessDataByMode, getSeasonTemplateDirByMode } from "./TFTInfo/SeasonRegistry";
+import { getCurrentChessData, getChessDataByMode, getSeasonTemplateDirByMode, getScreenshotTemplateDir } from "./TFTInfo/SeasonRegistry";
 
 
 
@@ -328,9 +328,9 @@ class TftOperator {
         return path.join(process.env.VITE_PUBLIC || ".", "resources/assets/images/starLevel");
     }
 
-    /** 当前模式对应的赛季模板目录名（如 s18），空槽位模板按赛季存放 */
+    /** 当前模式的空槽位模板目录名（如 s18），和 TemplateLoader 读取的目录一致 */
     private get seasonTemplateDir(): string {
-        return getSeasonTemplateDirByMode(this.activeMode);
+        return getScreenshotTemplateDir(getSeasonTemplateDirByMode(this.activeMode));
     }
 
     private get benchSlotSnapshotPath(): string {

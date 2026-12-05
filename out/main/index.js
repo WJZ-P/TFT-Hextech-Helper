@@ -10882,6 +10882,1092 @@ const _TFT_18_EQUIP_DATA = {
     formula: ""
   }
 };
+const _TFT_19_EQUIP_DATA = {
+  // ==========================================
+  // Type 1: 基础散件 (Base Items) (共 10 个)
+  // ==========================================
+  "暴风大剑": {
+    // S19 资源名 DA_Component_BFSword
+    name: "暴风大剑",
+    englishName: "TFT_Item_BFSword",
+    equipId: "93728",
+    formula: ""
+  },
+  "锁子甲": {
+    // S19 资源名 DA_Component_ChainVest
+    name: "锁子甲",
+    englishName: "TFT_Item_ChainVest",
+    equipId: "93729",
+    formula: ""
+  },
+  "金锅锅": {
+    // S19 资源名 DA_Component_FryingPan
+    name: "金锅锅",
+    englishName: "TFT_Item_Frying_pan",
+    equipId: "93730",
+    formula: ""
+  },
+  "巨人腰带": {
+    // S19 资源名 DA_Component_GiantsBelt
+    name: "巨人腰带",
+    englishName: "TFT_Item_GiantsBelt",
+    equipId: "93731",
+    formula: ""
+  },
+  "无用大棒": {
+    // S19 资源名 DA_Component_NeedlesslyLargeRod
+    name: "无用大棒",
+    englishName: "TFT_Item_NeedlesslyLargeRod",
+    equipId: "93732",
+    formula: ""
+  },
+  "负极斗篷": {
+    // S19 资源名 DA_Component_NegatronCloak
+    name: "负极斗篷",
+    englishName: "TFT_Item_NegatronCloak",
+    equipId: "93733",
+    formula: ""
+  },
+  "反曲之弓": {
+    // S19 资源名 DA_Component_RecurveBow
+    name: "反曲之弓",
+    englishName: "TFT_Item_RecurveBow",
+    equipId: "93734",
+    formula: ""
+  },
+  "拳套": {
+    // S19 资源名 DA_Component_SparringGloves
+    name: "拳套",
+    englishName: "TFT_Item_SparringGloves",
+    equipId: "93735",
+    formula: ""
+  },
+  "金铲铲": {
+    // S19 资源名 DA_Component_Spatula
+    name: "金铲铲",
+    englishName: "TFT_Item_Spatula",
+    equipId: "93736",
+    formula: ""
+  },
+  "女神之泪": {
+    // S19 资源名 DA_Component_TearOfTheGoddess
+    name: "女神之泪",
+    englishName: "TFT_Item_TearOfTheGoddess",
+    equipId: "93737",
+    formula: ""
+  },
+  // ==========================================
+  // Type 2: 标准合成装备 (Standard Completed Items) (共 39 个)
+  // ==========================================
+  "适应性头盔": {
+    // S19 资源名 DA_AdaptiveHelm
+    name: "适应性头盔",
+    englishName: "TFT_Item_AdaptiveHelm",
+    equipId: "93686",
+    formula: "93737,93733"
+  },
+  "大天使之杖": {
+    // S19 资源名 DA_ArchangelsStaff
+    name: "大天使之杖",
+    englishName: "TFT_Item_ArchangelsStaff",
+    equipId: "93688",
+    formula: "93732,93737"
+  },
+  "饮血剑": {
+    // S19 资源名 DA_Bloodthirster
+    name: "饮血剑",
+    englishName: "TFT_Item_Bloodthirster",
+    equipId: "93722",
+    formula: "93728,93733"
+  },
+  "蓝霸符": {
+    // S19 资源名 DA_BlueBuff
+    name: "蓝霸符",
+    englishName: "TFT_Item_BlueBuff",
+    equipId: "93724",
+    formula: "93737,93737"
+  },
+  "棘刺背心": {
+    // S19 资源名 DA_BrambleVest
+    name: "棘刺背心",
+    englishName: "TFT_Item_BrambleVest",
+    equipId: "93726",
+    formula: "93729,93729"
+  },
+  "冕卫": {
+    // S19 资源名 DA_Crownguard
+    name: "冕卫",
+    englishName: "TFT_Item_Crownguard",
+    equipId: "93743",
+    formula: "93732,93729"
+  },
+  "死亡之刃": {
+    // S19 资源名 DA_Deathblade
+    name: "死亡之刃",
+    englishName: "TFT_Item_Deathblade",
+    equipId: "93745",
+    formula: "93728,93728"
+  },
+  "巨龙之爪": {
+    // S19 资源名 DA_DragonsClaw
+    name: "巨龙之爪",
+    englishName: "TFT_Item_DragonsClaw",
+    equipId: "93747",
+    formula: "93733,93733"
+  },
+  "夜之锋刃": {
+    // S19 资源名 DA_EdgeOfNight
+    name: "夜之锋刃",
+    englishName: "TFT_Item_GuardianAngel",
+    equipId: "93749",
+    formula: "93728,93729"
+  },
+  "薄暮法袍": {
+    // S19 资源名 DA_Evenshroud
+    name: "薄暮法袍",
+    englishName: "TFT_Item_SpectralGauntlet",
+    equipId: "93751",
+    formula: "93733,93731"
+  },
+  "石像鬼石板甲": {
+    // S19 资源名 DA_GargoyleStoneplate
+    name: "石像鬼石板甲",
+    englishName: "TFT_Item_GargoyleStoneplate",
+    equipId: "93753",
+    formula: "93729,93733"
+  },
+  "巨人杀手": {
+    // S19 资源名 DA_GiantSlayer
+    name: "巨人杀手",
+    englishName: "TFT_Item_MadredsBloodrazor",
+    equipId: "93755",
+    formula: "93734,93728"
+  },
+  "鬼索的狂暴之刃": {
+    // S19 资源名 DA_GuinsoosRageblade
+    name: "鬼索的狂暴之刃",
+    englishName: "TFT_Item_GuinsoosRageblade",
+    equipId: "93757",
+    formula: "93734,93732"
+  },
+  "正义之手": {
+    // S19 资源名 DA_HandOfJustice
+    name: "正义之手",
+    englishName: "TFT_Item_UnstableConcoction",
+    equipId: "93759",
+    formula: "93737,93735"
+  },
+  "海克斯科技枪刃": {
+    // S19 资源名 DA_HextechGunblade
+    name: "海克斯科技枪刃",
+    englishName: "TFT_Item_HextechGunblade",
+    equipId: "93761",
+    formula: "93728,93732"
+  },
+  "无尽之刃": {
+    // S19 资源名 DA_InfinityEdge
+    name: "无尽之刃",
+    englishName: "TFT_Item_InfinityEdge",
+    equipId: "93763",
+    formula: "93728,93735"
+  },
+  "离子火花": {
+    // S19 资源名 DA_IonicSpark
+    name: "离子火花",
+    englishName: "TFT_Item_IonicSpark",
+    equipId: "93765",
+    formula: "93732,93733"
+  },
+  "珠光护手": {
+    // S19 资源名 DA_JeweledGauntlet
+    name: "珠光护手",
+    englishName: "TFT_Item_JeweledGauntlet",
+    equipId: "93767",
+    formula: "93735,93732"
+  },
+  "海妖之怒": {
+    // S19 资源名 DA_KrakensFury
+    name: "海妖之怒",
+    englishName: "TFT_Item_RunaansHurricane",
+    equipId: "93769",
+    formula: "93734,93733"
+  },
+  "最后的轻语": {
+    // S19 资源名 DA_LastWhisper
+    name: "最后的轻语",
+    englishName: "TFT_Item_LastWhisper",
+    equipId: "93771",
+    formula: "93734,93735"
+  },
+  "莫雷洛秘典": {
+    // S19 资源名 DA_Morellonomicon
+    name: "莫雷洛秘典",
+    englishName: "TFT_Item_Morellonomicon",
+    equipId: "93776",
+    formula: "93731,93732"
+  },
+  "纳什之牙": {
+    // S19 资源名 DA_NashorsTooth
+    name: "纳什之牙",
+    englishName: "TFT_Item_Leviathan",
+    equipId: "93778",
+    formula: "93734,93731"
+  },
+  "圣盾使的誓约": {
+    // S19 资源名 DA_ProtectorsVow
+    name: "圣盾使的誓约",
+    englishName: "TFT_Item_FrozenHeart",
+    equipId: "93780",
+    formula: "93729,93737"
+  },
+  "水银": {
+    // S19 资源名 DA_Quicksilver
+    name: "水银",
+    englishName: "TFT_Item_Quicksilver",
+    equipId: "93782",
+    formula: "93733,93735"
+  },
+  "灭世者的死亡之帽": {
+    // S19 资源名 DA_RabadonsDeathcap
+    name: "灭世者的死亡之帽",
+    englishName: "TFT_Item_RabadonsDeathcap",
+    equipId: "93784",
+    formula: "93732,93732"
+  },
+  "红霸符": {
+    // S19 资源名 DA_RedBuff
+    name: "红霸符",
+    englishName: "TFT_Item_RapidFireCannon",
+    equipId: "93786",
+    formula: "93734,93734"
+  },
+  "朔极之矛": {
+    // S19 资源名 DA_SpearOfShojin
+    name: "朔极之矛",
+    englishName: "TFT_Item_SpearOfShojin",
+    equipId: "93790",
+    formula: "93737,93728"
+  },
+  "振奋盔甲": {
+    // S19 资源名 DA_SpiritVisage
+    name: "振奋盔甲",
+    englishName: "TFT_Item_Redemption",
+    equipId: "93792",
+    formula: "93731,93737"
+  },
+  "坚定之心": {
+    // S19 资源名 DA_SteadfastHeart
+    name: "坚定之心",
+    englishName: "TFT_Item_NightHarvester",
+    equipId: "93794",
+    formula: "93729,93735"
+  },
+  "斯特拉克的挑战护手": {
+    // S19 资源名 DA_SteraksGage
+    name: "斯特拉克的挑战护手",
+    englishName: "TFT_Item_SteraksGage",
+    equipId: "93796",
+    formula: "93728,93731"
+  },
+  "强袭者的链枷": {
+    // S19 资源名 DA_StrikersFlail
+    name: "强袭者的链枷",
+    englishName: "TFT_Item_PowerGauntlet",
+    equipId: "93798",
+    formula: "93731,93735"
+  },
+  "日炎斗篷": {
+    // S19 资源名 DA_SunfireCape
+    name: "日炎斗篷",
+    englishName: "TFT_Item_RedBuff",
+    equipId: "93800",
+    formula: "93729,93731"
+  },
+  "金锅铲冠冕": {
+    // S19 资源名 DA_TacticiansCape
+    name: "金锅铲冠冕",
+    englishName: "TFT_Item_TacticiansRing",
+    equipId: "93802",
+    formula: "93736,93730"
+  },
+  "金铲铲冠冕": {
+    // S19 资源名 DA_TacticiansCrown
+    name: "金铲铲冠冕",
+    englishName: "TFT_Item_ForceOfNature",
+    equipId: "93803",
+    formula: "93736,93736"
+  },
+  "金锅锅冠冕": {
+    // S19 资源名 DA_TacticiansShield
+    name: "金锅锅冠冕",
+    englishName: "TFT_Item_TacticiansScepter",
+    equipId: "93804",
+    formula: "93730,93730"
+  },
+  "窃贼手套": {
+    // S19 资源名 DA_ThiefsGloves
+    name: "窃贼手套",
+    englishName: "TFT_Item_ThiefsGloves",
+    equipId: "93805",
+    formula: "93735,93735"
+  },
+  "泰坦的坚决": {
+    // S19 资源名 DA_TitansResolve
+    name: "泰坦的坚决",
+    englishName: "TFT_Item_TitansResolve",
+    equipId: "93807",
+    formula: "93734,93729"
+  },
+  "虚空之杖": {
+    name: "虚空之杖",
+    englishName: "DA_VoidStaff",
+    equipId: "93809",
+    formula: "93734,93737"
+  },
+  "狂徒铠甲": {
+    // S19 资源名 DA_WarmogsArmor
+    name: "狂徒铠甲",
+    englishName: "TFT_Item_WarmogsArmor",
+    equipId: "93811",
+    formula: "93731,93731"
+  },
+  // ==========================================
+  // Type 2 / 5: 羁绊纹章 (Emblems) (共 22 个)
+  // ==========================================
+  "法师纹章": {
+    name: "法师纹章",
+    englishName: "DA_Arcanist19_Emblem",
+    equipId: "93814",
+    formula: "93730,93732"
+  },
+  "护卫纹章": {
+    name: "护卫纹章",
+    englishName: "DA_Bodyguard19_Emblem",
+    equipId: "93815",
+    formula: "93730,93729"
+  },
+  "编舞师纹章": {
+    name: "编舞师纹章",
+    englishName: "DA_Choreographer19_Emblem",
+    equipId: "93816",
+    formula: ""
+  },
+  "摇滚恶魔纹章": {
+    name: "摇滚恶魔纹章",
+    englishName: "DA_DemonVision19_Emblem",
+    equipId: "93817",
+    formula: "93736,93735"
+  },
+  "主唱纹章": {
+    name: "主唱纹章",
+    englishName: "DA_Frontman19_Emblem",
+    equipId: "93818",
+    formula: "93730,93731"
+  },
+  "高能流行纹章": {
+    name: "高能流行纹章",
+    englishName: "DA_GlitterBomb19_Emblem",
+    equipId: "93819",
+    formula: ""
+  },
+  "心之钢纹章": {
+    name: "心之钢纹章",
+    englishName: "DA_Heartsteel19_Emblem",
+    equipId: "93820",
+    formula: "93736,93729"
+  },
+  "音乐制作人纹章": {
+    name: "音乐制作人纹章",
+    englishName: "DA_Hitmaker19_Emblem",
+    equipId: "93824",
+    formula: "93730,93728"
+  },
+  "大触打击乐纹章": {
+    name: "大触打击乐纹章",
+    englishName: "DA_IllBeats19_Emblem",
+    equipId: "93825",
+    formula: "93736,93731"
+  },
+  "离子火花纹章": {
+    name: "离子火花纹章",
+    englishName: "DA_IonicSpark19_Emblem",
+    equipId: "93826",
+    formula: "93736,93733"
+  },
+  "爵士乐纹章": {
+    name: "爵士乐纹章",
+    englishName: "DA_Jazz19_Emblem",
+    equipId: "93839",
+    formula: ""
+  },
+  "主宰纹章": {
+    // S19 资源名 DA_Juggernaut19_Emblem
+    name: "主宰纹章",
+    englishName: "DA_18_EmblemJuggernaut",
+    equipId: "93840",
+    formula: ""
+  },
+  "K/DA纹章": {
+    name: "K/DA纹章",
+    englishName: "DA_KDA19_Emblem",
+    equipId: "93841",
+    formula: "93736,93732"
+  },
+  "经纪人纹章": {
+    name: "经纪人纹章",
+    englishName: "DA_Manager19_Emblem",
+    equipId: "93843",
+    formula: ""
+  },
+  "舞者纹章": {
+    name: "舞者纹章",
+    englishName: "DA_Mosher19_Emblem",
+    equipId: "93844",
+    formula: "93730,93733"
+  },
+  "海之歌纹章": {
+    name: "海之歌纹章",
+    englishName: "DA_Oceansong19_Emblem",
+    equipId: "93845",
+    formula: "93736,93737"
+  },
+  "五杀乐队纹章": {
+    name: "五杀乐队纹章",
+    englishName: "DA_Pentakill19_Emblem",
+    equipId: "93846",
+    formula: "93736,93728"
+  },
+  "天才纹章": {
+    name: "天才纹章",
+    englishName: "DA_Prodigy19_Emblem",
+    equipId: "93848",
+    formula: "93730,93737"
+  },
+  "非主流纹章": {
+    name: "非主流纹章",
+    englishName: "DA_Renegade19_Emblem",
+    equipId: "93849",
+    formula: "93730,93735"
+  },
+  "迅击鼓手纹章": {
+    name: "迅击鼓手纹章",
+    englishName: "DA_Swiftstriker19_Emblem",
+    equipId: "93850",
+    formula: "93730,93734"
+  },
+  "真实伤害纹章": {
+    name: "真实伤害纹章",
+    englishName: "DA_TrueDamage19_Emblem",
+    equipId: "93851",
+    formula: ""
+  },
+  "古典乐纹章": {
+    name: "古典乐纹章",
+    englishName: "DA_Virtuosos19_Emblem",
+    equipId: "93853",
+    formula: "93736,93734"
+  },
+  // ==========================================
+  // Type 3: 光明装备 (Radiant Items) (共 37 个)
+  // ==========================================
+  "光明版适应性头盔": {
+    name: "光明版适应性头盔",
+    englishName: "DA_AdaptiveHelm_Radiant",
+    equipId: "93687",
+    formula: ""
+  },
+  "光明版大天使之杖": {
+    name: "光明版大天使之杖",
+    englishName: "DA_ArchangelsStaffRadiant",
+    equipId: "93689",
+    formula: ""
+  },
+  "光明版饮血剑": {
+    name: "光明版饮血剑",
+    englishName: "DA_BloodthirsterRadiant",
+    equipId: "93723",
+    formula: ""
+  },
+  "光明版蓝霸符": {
+    name: "光明版蓝霸符",
+    englishName: "DA_BlueBuffRadiant",
+    equipId: "93725",
+    formula: ""
+  },
+  "光明版棘刺背心": {
+    name: "光明版棘刺背心",
+    englishName: "DA_BrambleVestRadiant",
+    equipId: "93727",
+    formula: ""
+  },
+  "棱彩版冕卫": {
+    name: "棱彩版冕卫",
+    englishName: "DA_CrownguardRadiant",
+    equipId: "93744",
+    formula: ""
+  },
+  "光明版死亡之刃": {
+    name: "光明版死亡之刃",
+    englishName: "DA_DeathbladeRadiant",
+    equipId: "93746",
+    formula: ""
+  },
+  "光明版巨龙之爪": {
+    name: "光明版巨龙之爪",
+    englishName: "DA_DragonsClawRadiant",
+    equipId: "93748",
+    formula: ""
+  },
+  "光明版夜之锋刃": {
+    name: "光明版夜之锋刃",
+    englishName: "DA_EdgeOfNightRadiant",
+    equipId: "93750",
+    formula: ""
+  },
+  "光明版薄暮法袍": {
+    name: "光明版薄暮法袍",
+    englishName: "DA_EvenshroudRadiant",
+    equipId: "93752",
+    formula: ""
+  },
+  "光明版石像鬼石板甲": {
+    name: "光明版石像鬼石板甲",
+    englishName: "DA_GargoyleStoneplate_Radiant",
+    equipId: "93754",
+    formula: ""
+  },
+  "光明版巨人杀手": {
+    name: "光明版巨人杀手",
+    englishName: "DA_GiantSlayer_Radiant",
+    equipId: "93756",
+    formula: ""
+  },
+  "光明版鬼索的狂暴之刃": {
+    name: "光明版鬼索的狂暴之刃",
+    englishName: "DA_GuinsoosRagebladeRadiant",
+    equipId: "93758",
+    formula: ""
+  },
+  "光明版正义之手": {
+    name: "光明版正义之手",
+    englishName: "DA_HandOfJusticeRadiant",
+    equipId: "93760",
+    formula: ""
+  },
+  "光明版海克斯科技枪刃": {
+    name: "光明版海克斯科技枪刃",
+    englishName: "DA_HextechGunbladeRadiant",
+    equipId: "93762",
+    formula: ""
+  },
+  "光明版无尽之刃": {
+    name: "光明版无尽之刃",
+    englishName: "DA_InfinityEdgeRadiant",
+    equipId: "93764",
+    formula: ""
+  },
+  "光明版离子火花": {
+    name: "光明版离子火花",
+    englishName: "DA_IonicSparkRadiant",
+    equipId: "93766",
+    formula: ""
+  },
+  "光明版珠光护手": {
+    name: "光明版珠光护手",
+    englishName: "DA_JeweledGauntletRadiant",
+    equipId: "93768",
+    formula: ""
+  },
+  "光明版海妖之怒": {
+    name: "光明版海妖之怒",
+    englishName: "DA_KrakensFury_Radiant",
+    equipId: "93770",
+    formula: ""
+  },
+  "光明版最后的轻语": {
+    name: "光明版最后的轻语",
+    englishName: "DA_LastWhisperRadiant",
+    equipId: "93772",
+    formula: ""
+  },
+  "光明版幸运装备宝箱": {
+    // S19 资源名 DA_RadiantLuckyItemChest
+    name: "光明版幸运装备宝箱",
+    englishName: "DA_RadiantLuckyItemChest_S19",
+    equipId: "93774",
+    formula: ""
+  },
+  "光明版莫雷洛秘典": {
+    name: "光明版莫雷洛秘典",
+    englishName: "DA_MorellonomiconRadiant",
+    equipId: "93777",
+    formula: ""
+  },
+  "光明版纳什之牙": {
+    name: "光明版纳什之牙",
+    englishName: "DA_NashorsToothRadiant",
+    equipId: "93779",
+    formula: ""
+  },
+  "光明版圣盾使的誓约": {
+    name: "光明版圣盾使的誓约",
+    englishName: "DA_ProtectorsVowRadiant",
+    equipId: "93781",
+    formula: ""
+  },
+  "光明版水银": {
+    name: "光明版水银",
+    englishName: "DA_QuicksilverRadiant",
+    equipId: "93783",
+    formula: ""
+  },
+  "光明版灭世者的死亡之帽": {
+    name: "光明版灭世者的死亡之帽",
+    englishName: "DA_RabadonsDeathcap_Radiant",
+    equipId: "93785",
+    formula: ""
+  },
+  "光明版红霸符": {
+    name: "光明版红霸符",
+    englishName: "DA_RedBuffRadiant",
+    equipId: "93787",
+    formula: ""
+  },
+  "光明版朔极之矛": {
+    name: "光明版朔极之矛",
+    englishName: "DA_SpearOfShojinRadiant",
+    equipId: "93791",
+    formula: ""
+  },
+  "光明版振奋盔甲": {
+    name: "光明版振奋盔甲",
+    englishName: "DA_SpiritVisage_Radiant",
+    equipId: "93793",
+    formula: ""
+  },
+  "光明版坚定之心": {
+    name: "光明版坚定之心",
+    englishName: "DA_SteadfastHeartRadiant",
+    equipId: "93795",
+    formula: ""
+  },
+  "光明版斯特拉克的挑战护手": {
+    name: "光明版斯特拉克的挑战护手",
+    englishName: "DA_SteraksGageRadiant",
+    equipId: "93797",
+    formula: ""
+  },
+  "光明版强袭者的链枷": {
+    name: "光明版强袭者的链枷",
+    englishName: "DA_StrikersFlailRadiant",
+    equipId: "93799",
+    formula: ""
+  },
+  "光明版日炎斗篷": {
+    name: "光明版日炎斗篷",
+    englishName: "DA_SunfireCape_Radiant",
+    equipId: "93801",
+    formula: ""
+  },
+  "光明版窃贼手套": {
+    name: "光明版窃贼手套",
+    englishName: "DA_ThiefsGlovesRadiant",
+    equipId: "93806",
+    formula: ""
+  },
+  "光明版泰坦的坚决": {
+    name: "光明版泰坦的坚决",
+    englishName: "DA_TitansResolve_Radiant",
+    equipId: "93808",
+    formula: ""
+  },
+  "光明版虚空之杖": {
+    // S19 资源名 DA_VoidStaffRadiant
+    name: "光明版虚空之杖",
+    englishName: "DA_VoidStaffRadiant_S19",
+    equipId: "93810",
+    formula: ""
+  },
+  "光明版狂徒铠甲": {
+    name: "光明版狂徒铠甲",
+    englishName: "DA_WarmogsArmorRadiant",
+    equipId: "93812",
+    formula: ""
+  },
+  // ==========================================
+  // Type 6 / 7: 奥恩神器 / 金鳞龙装备 (Artifacts) (共 32 个)
+  // ==========================================
+  "黎明圣盾": {
+    // S19 资源名 DA_Artifact_AegisOfDawn
+    name: "黎明圣盾",
+    englishName: "DA_Artifact_AegisOfDawn_S19",
+    equipId: "93690",
+    formula: ""
+  },
+  "黄昏圣盾": {
+    // S19 资源名 DA_Artifact_AegisOfDusk
+    name: "黄昏圣盾",
+    englishName: "DA_Artifact_AegisOfDusk_S19",
+    equipId: "93691",
+    formula: ""
+  },
+  "枯萎珠宝": {
+    name: "枯萎珠宝",
+    englishName: "DA_Artifact_BlightingJewel",
+    equipId: "93692",
+    formula: ""
+  },
+  "帽子饮品": {
+    name: "帽子饮品",
+    englishName: "DA_Artifact_CappaJuice",
+    equipId: "93693",
+    formula: ""
+  },
+  "黎明核心": {
+    name: "黎明核心",
+    englishName: "DA_Artifact_Dawncore",
+    equipId: "93694",
+    formula: ""
+  },
+  "死亡蔑视": {
+    name: "死亡蔑视",
+    englishName: "DA_Artifact_DeathsDefiance",
+    equipId: "93695",
+    formula: ""
+  },
+  "永恒契约": {
+    // S19 资源名 DA_Artifact_EternalPact
+    name: "永恒契约",
+    englishName: "DA_Artifact_EternalPact_S19",
+    equipId: "93696",
+    formula: ""
+  },
+  "鱼骨头": {
+    name: "鱼骨头",
+    englishName: "DA_Artifact_Fishbones",
+    equipId: "93697",
+    formula: ""
+  },
+  "禁忌雕像": {
+    // S19 资源名 DA_Artifact_ForbiddenIdol
+    name: "禁忌雕像",
+    englishName: "DA_Artifact_ForbiddenIdol_S19",
+    equipId: "93698",
+    formula: ""
+  },
+  "投机者之刃": {
+    name: "投机者之刃",
+    englishName: "DA_Artifact_GamblersBlade",
+    equipId: "93699",
+    formula: ""
+  },
+  "金币收集者": {
+    name: "金币收集者",
+    englishName: "DA_Artifact_GoldCollector",
+    equipId: "93700",
+    formula: ""
+  },
+  "恶火小斧": {
+    // S19 资源名 DA_Artifact_HellfireHatchet
+    name: "恶火小斧",
+    englishName: "DA_Artifact_HellfireHatchet_S19",
+    equipId: "93701",
+    formula: ""
+  },
+  "视界专注": {
+    name: "视界专注",
+    englishName: "DA_Artifact_HorizonFocus",
+    equipId: "93702",
+    formula: ""
+  },
+  "碎舰者": {
+    name: "碎舰者",
+    englishName: "DA_Artifact_Hullcrusher",
+    equipId: "93703",
+    formula: ""
+  },
+  "三相之力": {
+    name: "三相之力",
+    englishName: "DA_Artifact_InfinityForce",
+    equipId: "93704",
+    formula: ""
+  },
+  "巫妖之祸": {
+    name: "巫妖之祸",
+    englishName: "DA_Artifact_LichBane",
+    equipId: "93705",
+    formula: ""
+  },
+  "光盾徽章": {
+    name: "光盾徽章",
+    englishName: "DA_Artifact_LightshieldCrest",
+    equipId: "93706",
+    formula: ""
+  },
+  "卢登的激荡": {
+    // S19 资源名 DA_Artifact_LudensTempest
+    name: "卢登的激荡",
+    englishName: "DA_Artifact_LudensTempest_S19",
+    equipId: "93707",
+    formula: ""
+  },
+  "魔蕴": {
+    name: "魔蕴",
+    englishName: "DA_Artifact_Manazane",
+    equipId: "93708",
+    formula: ""
+  },
+  "连指手套": {
+    name: "连指手套",
+    englishName: "DA_Artifact_Mittens",
+    equipId: "93709",
+    formula: ""
+  },
+  "大亨之铠": {
+    name: "大亨之铠",
+    englishName: "DA_Artifact_MogulsMail",
+    equipId: "93710",
+    formula: ""
+  },
+  "纳沃利烁刃": {
+    name: "纳沃利烁刃",
+    englishName: "DA_Artifact_NavoriFlickerblade",
+    equipId: "93711",
+    formula: ""
+  },
+  "疾射火炮": {
+    name: "疾射火炮",
+    englishName: "DA_Artifact_RapidFireCannon",
+    equipId: "93712",
+    formula: ""
+  },
+  "探索者的护臂": {
+    name: "探索者的护臂",
+    englishName: "DA_Artifact_SeekersArmguard",
+    equipId: "93713",
+    formula: ""
+  },
+  "密银黎明": {
+    name: "密银黎明",
+    englishName: "DA_Artifact_SilvermereDawn",
+    equipId: "93714",
+    formula: ""
+  },
+  "斯塔缇克电刃": {
+    name: "斯塔缇克电刃",
+    englishName: "DA_Artifact_StatikkShiv",
+    equipId: "93715",
+    formula: ""
+  },
+  "飞升护符": {
+    name: "飞升护符",
+    englishName: "DA_Item_Artifact_TalismanOfAscension",
+    equipId: "93716",
+    formula: ""
+  },
+  "顽强不屈": {
+    name: "顽强不屈",
+    englishName: "DA_Artifact_TheIndomitable",
+    equipId: "93717",
+    formula: ""
+  },
+  "巨型九头蛇": {
+    name: "巨型九头蛇",
+    englishName: "DA_Artifact_TitanicHydra",
+    equipId: "93718",
+    formula: ""
+  },
+  "虚空护手": {
+    // S19 资源名 DA_Artifact_VoidGauntlet
+    name: "虚空护手",
+    englishName: "DA_Artifact_VoidGauntlet_S19",
+    equipId: "93719",
+    formula: ""
+  },
+  "智慧末刃": {
+    name: "智慧末刃",
+    englishName: "DA_Artifact_WitsEnd",
+    equipId: "93720",
+    formula: ""
+  },
+  "中娅悖论": {
+    name: "中娅悖论",
+    englishName: "DA_Artifact_ZhonyasParadox",
+    equipId: "93721",
+    formula: ""
+  },
+  // ==========================================
+  // Type 9: 特殊道具 (拆卸器 / 复制器 / 护符等消耗品、辅助神器，equipId 记为 -1) (共 24 个)
+  // ==========================================
+  "能量圣杯": {
+    // 真实 equipId 93682
+    name: "能量圣杯",
+    englishName: "DA_ChaliceOfPower",
+    equipId: "-1",
+    formula: ""
+  },
+  "兰顿之兆": {
+    // 真实 equipId 93683
+    name: "兰顿之兆",
+    englishName: "DA_RanduinsOmen",
+    equipId: "-1",
+    formula: ""
+  },
+  "基克的先驱": {
+    // 真实 equipId 93684
+    name: "基克的先驱",
+    englishName: "DA_ZekesHerald",
+    equipId: "-1",
+    formula: ""
+  },
+  "兹若特传送门": {
+    // 真实 equipId 93685
+    name: "兹若特传送门",
+    englishName: "DA_ZZRotPortal",
+    equipId: "-1",
+    formula: ""
+  },
+  "英雄复制器": {
+    // 真实 equipId 93738
+    name: "英雄复制器",
+    englishName: "DA_Consumable_ChampionDuplicator",
+    equipId: "-1",
+    formula: ""
+  },
+  "次级英雄复制器": {
+    // 真实 equipId 93739
+    name: "次级英雄复制器",
+    englishName: "DA_Consumable_LesserChampionDuplicator",
+    equipId: "-1",
+    formula: ""
+  },
+  "微型英雄复制器": {
+    // 真实 equipId 93740
+    name: "微型英雄复制器",
+    englishName: "DA_Consumable_TinyChampionDuplicator",
+    equipId: "-1",
+    formula: ""
+  },
+  "装备拆卸器": {
+    // 真实 equipId 93741
+    name: "装备拆卸器",
+    englishName: "DA_Consumable_ItemRemover",
+    equipId: "-1",
+    formula: ""
+  },
+  "金制装备拆卸器": {
+    // S19 资源名 DA_Consumable_GoldenItemRemover，真实 equipId 93742
+    name: "金制装备拆卸器",
+    englishName: "TFT_Item_GoldenItemRemover",
+    equipId: "-1",
+    formula: ""
+  },
+  "幸运装备宝箱": {
+    // 真实 equipId 93773
+    name: "幸运装备宝箱",
+    englishName: "DA_LuckyItemChest",
+    equipId: "-1",
+    formula: ""
+  },
+  "杰作升级": {
+    // 真实 equipId 93775
+    name: "杰作升级",
+    englishName: "DA_MasterworkUpgrade",
+    equipId: "-1",
+    formula: ""
+  },
+  "装备重铸器": {
+    // S19 资源名 DA_Reforger，真实 equipId 93788
+    name: "装备重铸器",
+    englishName: "TFT_Item_Reforger",
+    equipId: "-1",
+    formula: ""
+  },
+  "打捞术": {
+    // 真实 equipId 93789
+    name: "打捞术",
+    englishName: "DA_ScissorSalvager",
+    equipId: "-1",
+    formula: ""
+  },
+  "无畏护符": {
+    // 真实 equipId 93827
+    name: "无畏护符",
+    englishName: "DA_IonicSpark19_SmallADConsumable",
+    equipId: "-1",
+    formula: ""
+  },
+  "大型海克斯组合": {
+    // 真实 equipId 93828
+    name: "大型海克斯组合",
+    englishName: "DA_IonicSpark19_LargeAPConsumable",
+    equipId: "-1",
+    formula: ""
+  },
+  "热情护符": {
+    // S19 资源名 DA_IonicSpark19_SmallAPConsumable，真实 equipId 93829
+    name: "热情护符",
+    englishName: "DA_IonicSpark19_LargeAPConsumable",
+    equipId: "-1",
+    formula: ""
+  },
+  "大型鲨鱼薯片": {
+    // 真实 equipId 93830
+    name: "大型鲨鱼薯片",
+    englishName: "DA_IonicSpark19_LargeASConsumable",
+    equipId: "-1",
+    formula: ""
+  },
+  "元气护符": {
+    // S19 资源名 DA_IonicSpark19_SmallASConsumable，真实 equipId 93831
+    name: "元气护符",
+    englishName: "DA_IonicSpark19_LargeASConsumable",
+    equipId: "-1",
+    formula: ""
+  },
+  "大型猫咪卷包": {
+    // S19 资源名 DA_IonicSpark19_LargeCritConsumable，真实 equipId 93832
+    name: "大型猫咪卷包",
+    englishName: "DA_IonicSpark19_SmallADConsumable",
+    equipId: "-1",
+    formula: ""
+  },
+  "幸运护符": {
+    // S19 资源名 DA_IonicSpark19_SmallCritConsumable，真实 equipId 93833
+    name: "幸运护符",
+    englishName: "DA_IonicSpark19_SmallADConsumable",
+    equipId: "-1",
+    formula: ""
+  },
+  "安可": {
+    // 真实 equipId 93834
+    name: "安可",
+    englishName: "DA_IonicSpark19_GreaterEncore",
+    equipId: "-1",
+    formula: ""
+  },
+  "小型安可应援": {
+    // 真实 equipId 93835
+    name: "小型安可应援",
+    englishName: "DA_IonicSpark19_LesserEncore",
+    equipId: "-1",
+    formula: ""
+  },
+  "大型芹菜碎粒": {
+    // 真实 equipId 93836
+    name: "大型芹菜碎粒",
+    englishName: "DA_IonicSpark19_LargeHPConsumable",
+    equipId: "-1",
+    formula: ""
+  },
+  "喜悦护符": {
+    // S19 资源名 DA_IonicSpark19_SmallHPConsumable，真实 equipId 93837
+    name: "喜悦护符",
+    englishName: "DA_IonicSpark19_LargeHPConsumable",
+    equipId: "-1",
+    formula: ""
+  }
+};
 var UnitOrigin_S16 = /* @__PURE__ */ ((UnitOrigin_S162) => {
   UnitOrigin_S162["Bilgewater"] = "比尔吉沃特";
   UnitOrigin_S162["Darkin"] = "暗裔";
@@ -11093,43 +12179,111 @@ var UnitClass_S18 = /* @__PURE__ */ ((UnitClass_S182) => {
   UnitClass_S182["Juggernaut"] = "主宰";
   return UnitClass_S182;
 })(UnitClass_S18 || {});
-const TFT_18_TRAIT_DATA = {
-  "顶级掠食者": { id: "10380", name: "顶级掠食者", type: "origins", levels: [1] },
-  "魔岩巨兽": { id: "10381", name: "魔岩巨兽", type: "origins", levels: [1] },
-  "黑荆棘": { id: "10382", name: "黑荆棘", type: "origins", levels: [2, 4, 6] },
-  "灵魂莲华": { id: "10383", name: "灵魂莲华", type: "origins", levels: [3, 5, 7, 9, 11] },
-  "帝王斑蝶": { id: "10385", name: "帝王斑蝶", type: "origins", levels: [1] },
-  "魔女": { id: "10386", name: "魔女", type: "origins", levels: [3, 4, 5, 7] },
-  "日月双蚀": { id: "10388", name: "日月双蚀", type: "origins", levels: [] },
-  "永恒之森": { id: "10389", name: "永恒之森", type: "origins", levels: [3, 5, 7, 9, 11] },
-  "花仙子": { id: "10391", name: "花仙子", type: "origins", levels: [2, 4] },
-  "翠神": { id: "10392", name: "翠神", type: "origins", levels: [1] },
-  "地狱火": { id: "10394", name: "地狱火", type: "origins", levels: [2, 3, 5, 7] },
-  "月蚀骑士": { id: "10396", name: "月蚀骑士", type: "origins", levels: [2, 3, 4, 5] },
-  "自然之力！大元素使": { id: "10397", name: "自然之力！大元素使", type: "origins", levels: [1] },
-  "远古树精": { id: "10398", name: "远古树精", type: "origins", levels: [1] },
-  "宿敌": { id: "10400", name: "宿敌", type: "origins", levels: [1, 2] },
-  "日蚀骑士": { id: "10402", name: "日蚀骑士", type: "origins", levels: [3] },
-  "约德尔人和朋友": { id: "10404", name: "约德尔人和朋友", type: "origins", levels: [3, 5, 7] },
-  "荆棘之兴": { id: "10407", name: "荆棘之兴", type: "origins", levels: [1] },
-  "月华神女": { id: "10408", name: "月华神女", type: "origins", levels: [1] },
-  "赏金猎人": { id: "10409", name: "赏金猎人", type: "origins", levels: [1] },
-  "宝石骑士": { id: "10410", name: "宝石骑士", type: "origins", levels: [1] },
-  "绝命花妖": { id: "10411", name: "绝命花妖", type: "origins", levels: [1, 2] },
-  "野兽之灵": { id: "10413", name: "野兽之灵", type: "origins", levels: [2, 4] },
-  "峡谷野怪": { id: "10414", name: "峡谷野怪", type: "origins", levels: [3, 5, 7, 10] },
-  "魔战士": { id: "10379", name: "魔战士", type: "classes", levels: [2, 3, 4] },
-  "斗士": { id: "10384", name: "斗士", type: "classes", levels: [2, 4, 6] },
-  "护卫": { id: "10387", name: "护卫", type: "classes", levels: [2, 4, 6] },
-  "裁决使": { id: "10390", name: "裁决使", type: "classes", levels: [2, 3, 4] },
-  "猎人": { id: "10393", name: "猎人", type: "classes", levels: [2, 3, 4, 5] },
-  "神谕": { id: "10395", name: "神谕", type: "classes", levels: [2, 3, 4, 5] },
-  "迅捷射手": { id: "10399", name: "迅捷射手", type: "classes", levels: [2, 3, 4, 5] },
-  "狂战士": { id: "10401", name: "狂战士", type: "classes", levels: [2, 4, 6] },
-  "法师": { id: "10403", name: "法师", type: "classes", levels: [2, 4, 6] },
-  "召唤师": { id: "10405", name: "召唤师", type: "classes", levels: [2, 3] },
-  "重装战士": { id: "10406", name: "重装战士", type: "classes", levels: [2, 4, 6] },
-  "主宰": { id: "10412", name: "主宰", type: "classes", levels: [2, 4, 6] }
+var UnitOrigin_S19 = /* @__PURE__ */ ((UnitOrigin_S192) => {
+  UnitOrigin_S192["AkaliTrueDamageUniqueTrait"] = "说唱女王";
+  UnitOrigin_S192["AlistarUniqueTrait"] = "乡村音乐";
+  UnitOrigin_S192["AmumuUniqueTrait"] = "EMO";
+  UnitOrigin_S192["BaronNashorUniqueTrait"] = "一只怪乐团";
+  UnitOrigin_S192["DemonVision"] = "摇滚恶魔";
+  UnitOrigin_S192["DrMundoUniqueTrait"] = "唱片大亨";
+  UnitOrigin_S192["EDM"] = "电子舞曲";
+  UnitOrigin_S192["GarenUniqueTrait"] = "合成器浪潮";
+  UnitOrigin_S192["GlitterBomb"] = "高能流行";
+  UnitOrigin_S192["GwenUniqueTrait"] = "灵罗吉他";
+  UnitOrigin_S192["Heartsteel"] = "心之钢";
+  UnitOrigin_S192["Heavenscale"] = "国风";
+  UnitOrigin_S192["Illbeats"] = "大触打击乐";
+  UnitOrigin_S192["IonicSpark"] = "离子火花";
+  UnitOrigin_S192["JannaUniqueTrait"] = "乐风仙子";
+  UnitOrigin_S192["Jazz"] = "爵士乐";
+  UnitOrigin_S192["KDA"] = "K/DA";
+  UnitOrigin_S192["MalzaharUniqueTrait"] = "作曲家";
+  UnitOrigin_S192["MissFortuneUniqueTrait"] = "8比特音乐";
+  UnitOrigin_S192["NidaleeUniqueTrait"] = "马里亚奇";
+  UnitOrigin_S192["NunuUniqueTrait"] = "迪斯科";
+  UnitOrigin_S192["OceanSong"] = "海之歌";
+  UnitOrigin_S192["Pentakill"] = "五杀乐队";
+  UnitOrigin_S192["RakanUniqueTrait"] = "幻翎BOYS";
+  UnitOrigin_S192["RellUniqueTrait"] = "节奏大师";
+  UnitOrigin_S192["RnB"] = "R&B";
+  UnitOrigin_S192["SeraphineIndieTrait"] = "独立音乐人";
+  UnitOrigin_S192["SeraphineRisingStarTrait"] = "明日新星";
+  UnitOrigin_S192["SeraphineSuperstarTrait"] = "超级巨星";
+  UnitOrigin_S192["SonaUniqueTrait"] = "音乐总监";
+  UnitOrigin_S192["TeemoUniqueTrait"] = "气氛大王";
+  UnitOrigin_S192["TrueDamage"] = "真实伤害";
+  UnitOrigin_S192["TwistedFateUniqueTrait"] = "探戈";
+  UnitOrigin_S192["Virtuosos"] = "古典乐";
+  UnitOrigin_S192["ZeriUniqueTrait"] = "哥特";
+  return UnitOrigin_S192;
+})(UnitOrigin_S19 || {});
+var UnitClass_S19 = /* @__PURE__ */ ((UnitClass_S192) => {
+  UnitClass_S192["Arcanist"] = "法师";
+  UnitClass_S192["Bodyguard"] = "护卫";
+  UnitClass_S192["Choreographer"] = "编舞师";
+  UnitClass_S192["Collab"] = "合奏";
+  UnitClass_S192["Frontman"] = "主唱";
+  UnitClass_S192["Juggernaut"] = "主宰";
+  UnitClass_S192["Manager"] = "经纪人";
+  UnitClass_S192["Mosher"] = "舞者";
+  UnitClass_S192["Prodigy"] = "天才";
+  UnitClass_S192["Renegade"] = "非主流";
+  UnitClass_S192["Swiftstriker"] = "迅击鼓手";
+  UnitClass_S192["Trickshot"] = "花式射手";
+  UnitClass_S192["Hitmaker"] = "音乐制作人";
+  UnitClass_S192["Encore"] = "安可";
+  return UnitClass_S192;
+})(UnitClass_S19 || {});
+const TFT_19_TRAIT_DATA = {
+  "说唱女王": { id: "10513", name: "说唱女王", type: "origins", levels: [1] },
+  "乡村音乐": { id: "10514", name: "乡村音乐", type: "origins", levels: [1] },
+  "EMO": { id: "10515", name: "EMO", type: "origins", levels: [1] },
+  "一只怪乐团": { id: "10517", name: "一只怪乐团", type: "origins", levels: [1] },
+  "摇滚恶魔": { id: "10521", name: "摇滚恶魔", type: "origins", levels: [3, 4, 5, 7] },
+  "唱片大亨": { id: "10522", name: "唱片大亨", type: "origins", levels: [1] },
+  "电子舞曲": { id: "10523", name: "电子舞曲", type: "origins", levels: [2] },
+  "合成器浪潮": { id: "10526", name: "合成器浪潮", type: "origins", levels: [1] },
+  "高能流行": { id: "10527", name: "高能流行", type: "origins", levels: [2, 3, 4, 5] },
+  "灵罗吉他": { id: "10528", name: "灵罗吉他", type: "origins", levels: [1] },
+  "心之钢": { id: "10529", name: "心之钢", type: "origins", levels: [1, 3, 5, 7] },
+  "国风": { id: "10530", name: "国风", type: "origins", levels: [2, 3, 4] },
+  "大触打击乐": { id: "10531", name: "大触打击乐", type: "origins", levels: [2, 3, 4] },
+  "离子火花": { id: "10532", name: "离子火花", type: "origins", levels: [3, 5, 7, 10] },
+  "乐风仙子": { id: "10533", name: "乐风仙子", type: "origins", levels: [1] },
+  "爵士乐": { id: "10534", name: "爵士乐", type: "origins", levels: [2, 3, 4] },
+  "K/DA": { id: "10536", name: "K/DA", type: "origins", levels: [3, 5, 7, 10, 13, 15, 21] },
+  "作曲家": { id: "10537", name: "作曲家", type: "origins", levels: [1] },
+  "8比特音乐": { id: "10539", name: "8比特音乐", type: "origins", levels: [1] },
+  "马里亚奇": { id: "10542", name: "马里亚奇", type: "origins", levels: [1] },
+  "迪斯科": { id: "10543", name: "迪斯科", type: "origins", levels: [1] },
+  "海之歌": { id: "10544", name: "海之歌", type: "origins", levels: [3, 5, 7] },
+  "五杀乐队": { id: "10545", name: "五杀乐队", type: "origins", levels: [3, 5, 7] },
+  "幻翎BOYS": { id: "10547", name: "幻翎BOYS", type: "origins", levels: [1] },
+  "节奏大师": { id: "10548", name: "节奏大师", type: "origins", levels: [1] },
+  "R&B": { id: "10550", name: "R&B", type: "origins", levels: [1, 2] },
+  "独立音乐人": { id: "10551", name: "独立音乐人", type: "origins", levels: [1] },
+  "明日新星": { id: "10552", name: "明日新星", type: "origins", levels: [1] },
+  "超级巨星": { id: "10553", name: "超级巨星", type: "origins", levels: [1] },
+  "音乐总监": { id: "10554", name: "音乐总监", type: "origins", levels: [1] },
+  "气氛大王": { id: "10556", name: "气氛大王", type: "origins", levels: [1] },
+  "真实伤害": { id: "10558", name: "真实伤害", type: "origins", levels: [3, 5] },
+  "探戈": { id: "10559", name: "探戈", type: "origins", levels: [1] },
+  "古典乐": { id: "10560", name: "古典乐", type: "origins", levels: [2, 4, 6] },
+  "哥特": { id: "10561", name: "哥特", type: "origins", levels: [1] },
+  "法师": { id: "10516", name: "法师", type: "classes", levels: [2, 4, 6] },
+  "护卫": { id: "10518", name: "护卫", type: "classes", levels: [2, 4, 6] },
+  "编舞师": { id: "10519", name: "编舞师", type: "classes", levels: [2, 3, 4, 5] },
+  "合奏": { id: "10520", name: "合奏", type: "classes", levels: [3, 5] },
+  "主唱": { id: "10525", name: "主唱", type: "classes", levels: [2, 4, 6] },
+  "主宰": { id: "10535", name: "主宰", type: "classes", levels: [2, 4, 6] },
+  "经纪人": { id: "10538", name: "经纪人", type: "classes", levels: [2, 3, 4] },
+  "舞者": { id: "10540", name: "舞者", type: "classes", levels: [2, 4, 6] },
+  "天才": { id: "10546", name: "天才", type: "classes", levels: [2, 3, 4, 5] },
+  "非主流": { id: "10549", name: "非主流", type: "classes", levels: [2, 3, 4, 5] },
+  "迅击鼓手": { id: "10555", name: "迅击鼓手", type: "classes", levels: [2, 3, 4, 5] },
+  "花式射手": { id: "10557", name: "花式射手", type: "classes", levels: [2, 3, 4] },
+  "音乐制作人": { id: "10562", name: "音乐制作人", type: "classes", levels: [2, 4] },
+  "安可": { id: "10564", name: "安可", type: "classes", levels: [2, 4] }
 };
 const TFT_SPECIAL_CHESS = {
   //  特殊的棋子，比如基础装备锻造器，这种不属于英雄
@@ -13902,6 +15056,874 @@ const _TFT_18_CHESS_DATA = {
     attackRange: 1
   }
 };
+const _TFT_19_CHESS_DATA = {
+  //  特殊棋子（魔像、锻造器、训练假人等）跨赛季共用
+  ...TFT_SPECIAL_CHESS,
+  // ====================================================================
+  // 1 费棋子 (共 15 个)
+  // ====================================================================
+  "伊莉丝": {
+    displayName: "伊莉丝",
+    englishId: "DA_Elise19",
+    price: 1,
+    traits: [UnitOrigin_S19.IonicSpark, UnitClass_S19.Frontman],
+    origins: [UnitOrigin_S19.IonicSpark],
+    classes: [UnitClass_S19.Frontman],
+    attackRange: 1
+  },
+  "纳尔": {
+    displayName: "纳尔",
+    englishId: "DA_Gnar19",
+    price: 1,
+    traits: [UnitOrigin_S19.Pentakill, UnitClass_S19.Trickshot],
+    origins: [UnitOrigin_S19.Pentakill],
+    classes: [UnitClass_S19.Trickshot],
+    attackRange: 4
+  },
+  "卡特琳娜": {
+    displayName: "卡特琳娜",
+    englishId: "DA_Katarina19",
+    price: 1,
+    traits: [UnitOrigin_S19.Virtuosos, UnitClass_S19.Mosher],
+    origins: [UnitOrigin_S19.Virtuosos],
+    classes: [UnitClass_S19.Mosher],
+    attackRange: 1
+  },
+  "凯隐": {
+    displayName: "凯隐",
+    englishId: "DA_Kayn19",
+    price: 1,
+    traits: [UnitOrigin_S19.Heartsteel, UnitClass_S19.Mosher],
+    origins: [UnitOrigin_S19.Heartsteel],
+    classes: [UnitClass_S19.Mosher],
+    attackRange: 1
+  },
+  "凯南": {
+    displayName: "凯南",
+    englishId: "DA_Kennen19",
+    price: 1,
+    traits: [UnitOrigin_S19.TrueDamage, UnitClass_S19.Bodyguard],
+    origins: [UnitOrigin_S19.TrueDamage],
+    classes: [UnitClass_S19.Bodyguard],
+    attackRange: 1
+  },
+  "可酷伯": {
+    displayName: "可酷伯",
+    englishId: "DA_Kobuko19",
+    price: 1,
+    traits: [UnitOrigin_S19.GlitterBomb, UnitClass_S19.Frontman],
+    origins: [UnitOrigin_S19.GlitterBomb],
+    classes: [UnitClass_S19.Frontman],
+    attackRange: 1
+  },
+  "莉莉娅": {
+    displayName: "莉莉娅",
+    englishId: "DA_Lillia19",
+    price: 1,
+    traits: [UnitOrigin_S19.KDA, UnitClass_S19.Bodyguard],
+    origins: [UnitOrigin_S19.KDA],
+    classes: [UnitClass_S19.Bodyguard],
+    attackRange: 1
+  },
+  "妮蔻": {
+    displayName: "妮蔻",
+    englishId: "DA_Neeko19",
+    price: 1,
+    traits: [UnitOrigin_S19.KDA, UnitClass_S19.Encore, UnitClass_S19.Prodigy],
+    origins: [UnitOrigin_S19.KDA],
+    classes: [UnitClass_S19.Encore, UnitClass_S19.Prodigy],
+    attackRange: 4
+  },
+  "奥拉夫": {
+    displayName: "奥拉夫",
+    englishId: "DA_Olaf19",
+    price: 1,
+    traits: [UnitOrigin_S19.Pentakill, UnitOrigin_S19.DemonVision, UnitClass_S19.Juggernaut],
+    origins: [UnitOrigin_S19.Pentakill, UnitOrigin_S19.DemonVision],
+    classes: [UnitClass_S19.Juggernaut],
+    attackRange: 1
+  },
+  "瑟提": {
+    displayName: "瑟提",
+    englishId: "DA_Sett19",
+    price: 1,
+    traits: [UnitOrigin_S19.Heartsteel, UnitClass_S19.Frontman],
+    origins: [UnitOrigin_S19.Heartsteel],
+    classes: [UnitClass_S19.Frontman],
+    attackRange: 1
+  },
+  "塔里克": {
+    displayName: "塔里克",
+    englishId: "DA_Taric19",
+    price: 1,
+    traits: [UnitOrigin_S19.OceanSong, UnitClass_S19.Juggernaut],
+    origins: [UnitOrigin_S19.OceanSong],
+    classes: [UnitClass_S19.Juggernaut],
+    attackRange: 1
+  },
+  "韦鲁斯": {
+    displayName: "韦鲁斯",
+    englishId: "DA_Varus19",
+    price: 1,
+    traits: [UnitOrigin_S19.DemonVision, UnitClass_S19.Encore],
+    origins: [UnitOrigin_S19.DemonVision],
+    classes: [UnitClass_S19.Encore],
+    attackRange: 4
+  },
+  "芸阿娜": {
+    displayName: "芸阿娜",
+    englishId: "DA_Yunara19",
+    price: 1,
+    traits: [UnitOrigin_S19.IonicSpark, UnitClass_S19.Swiftstriker],
+    origins: [UnitOrigin_S19.IonicSpark],
+    classes: [UnitClass_S19.Swiftstriker],
+    attackRange: 4
+  },
+  "吉格斯": {
+    displayName: "吉格斯",
+    englishId: "DA_Ziggs19",
+    price: 1,
+    traits: [UnitOrigin_S19.GlitterBomb, UnitClass_S19.Arcanist, UnitClass_S19.Swiftstriker],
+    origins: [UnitOrigin_S19.GlitterBomb],
+    classes: [UnitClass_S19.Arcanist, UnitClass_S19.Swiftstriker],
+    attackRange: 4
+  },
+  "佐伊": {
+    displayName: "佐伊",
+    englishId: "DA_Zoe19",
+    price: 1,
+    traits: [UnitOrigin_S19.OceanSong, UnitClass_S19.Arcanist],
+    origins: [UnitOrigin_S19.OceanSong],
+    classes: [UnitClass_S19.Arcanist],
+    attackRange: 4
+  },
+  // ====================================================================
+  // 2 费棋子 (共 18 个)
+  // ====================================================================
+  "安妮": {
+    displayName: "安妮",
+    englishId: "DA_Annie19",
+    price: 2,
+    traits: [UnitOrigin_S19.IonicSpark, UnitClass_S19.Arcanist, UnitClass_S19.Juggernaut],
+    origins: [UnitOrigin_S19.IonicSpark],
+    classes: [UnitClass_S19.Arcanist, UnitClass_S19.Juggernaut],
+    attackRange: 1
+  },
+  "艾希": {
+    displayName: "艾希",
+    englishId: "DA_Ashe19",
+    price: 2,
+    traits: [UnitOrigin_S19.OceanSong, UnitClass_S19.Swiftstriker],
+    origins: [UnitOrigin_S19.OceanSong],
+    classes: [UnitClass_S19.Swiftstriker],
+    attackRange: 5
+  },
+  "卡蜜尔": {
+    displayName: "卡蜜尔",
+    englishId: "DA_Camille19",
+    price: 2,
+    traits: [UnitOrigin_S19.DemonVision, UnitClass_S19.Mosher],
+    origins: [UnitOrigin_S19.DemonVision],
+    classes: [UnitClass_S19.Mosher],
+    attackRange: 1
+  },
+  "伊泽瑞尔": {
+    displayName: "伊泽瑞尔",
+    englishId: "DA_Ezreal19",
+    price: 2,
+    traits: [UnitOrigin_S19.Heartsteel, UnitClass_S19.Encore],
+    origins: [UnitOrigin_S19.Heartsteel],
+    classes: [UnitClass_S19.Encore],
+    attackRange: 4
+  },
+  "古拉加斯": {
+    displayName: "古拉加斯",
+    englishId: "DA_Gragas19",
+    price: 2,
+    traits: [UnitOrigin_S19.KDA, UnitClass_S19.Juggernaut],
+    origins: [UnitOrigin_S19.KDA],
+    classes: [UnitClass_S19.Juggernaut],
+    attackRange: 1
+  },
+  "俄洛伊": {
+    displayName: "俄洛伊",
+    englishId: "DA_Illaoi19",
+    price: 2,
+    traits: [UnitOrigin_S19.Illbeats, UnitClass_S19.Frontman],
+    origins: [UnitOrigin_S19.Illbeats],
+    classes: [UnitClass_S19.Frontman],
+    attackRange: 1
+  },
+  "贾克斯": {
+    displayName: "贾克斯",
+    englishId: "DA_Jax19",
+    price: 2,
+    traits: [UnitOrigin_S19.EDM, UnitClass_S19.Bodyguard, UnitClass_S19.Swiftstriker],
+    origins: [UnitOrigin_S19.EDM],
+    classes: [UnitClass_S19.Bodyguard, UnitClass_S19.Swiftstriker],
+    attackRange: 1
+  },
+  "卡尔萨斯": {
+    displayName: "卡尔萨斯",
+    englishId: "DA_Karthus19",
+    price: 2,
+    traits: [UnitOrigin_S19.Pentakill, UnitClass_S19.Arcanist],
+    origins: [UnitOrigin_S19.Pentakill],
+    classes: [UnitClass_S19.Arcanist],
+    attackRange: 4
+  },
+  "卢锡安": {
+    displayName: "卢锡安",
+    englishId: "DA_Lucian19",
+    price: 2,
+    traits: [UnitOrigin_S19.Jazz, UnitClass_S19.Hitmaker, UnitClass_S19.Encore],
+    origins: [UnitOrigin_S19.Jazz],
+    classes: [UnitClass_S19.Hitmaker, UnitClass_S19.Encore],
+    attackRange: 4
+  },
+  "璐璐": {
+    displayName: "璐璐",
+    englishId: "DA_Lulu19",
+    price: 2,
+    traits: [UnitOrigin_S19.GlitterBomb, UnitClass_S19.Choreographer],
+    origins: [UnitOrigin_S19.GlitterBomb],
+    classes: [UnitClass_S19.Choreographer],
+    attackRange: 4
+  },
+  "拉克丝": {
+    displayName: "拉克丝",
+    englishId: "DA_Lux19",
+    price: 2,
+    traits: [UnitOrigin_S19.IonicSpark, UnitClass_S19.Prodigy],
+    origins: [UnitOrigin_S19.IonicSpark],
+    classes: [UnitClass_S19.Prodigy],
+    attackRange: 4
+  },
+  "内瑟斯": {
+    displayName: "内瑟斯",
+    englishId: "DA_Nasus19",
+    price: 2,
+    traits: [UnitOrigin_S19.Virtuosos, UnitClass_S19.Bodyguard],
+    origins: [UnitOrigin_S19.Virtuosos],
+    classes: [UnitClass_S19.Bodyguard],
+    attackRange: 1
+  },
+  "奇亚娜": {
+    displayName: "奇亚娜",
+    englishId: "DA_Qiyana19",
+    price: 2,
+    traits: [UnitOrigin_S19.TrueDamage, UnitClass_S19.Renegade],
+    origins: [UnitOrigin_S19.TrueDamage],
+    classes: [UnitClass_S19.Renegade],
+    attackRange: 1
+  },
+  "烈娜塔·戈拉斯克": {
+    displayName: "烈娜塔·戈拉斯克",
+    englishId: "DA_RenataGlasc19",
+    price: 2,
+    traits: [UnitOrigin_S19.Virtuosos, UnitClass_S19.Choreographer],
+    origins: [UnitOrigin_S19.Virtuosos],
+    classes: [UnitClass_S19.Choreographer],
+    attackRange: 4
+  },
+  "雷克顿": {
+    displayName: "雷克顿",
+    englishId: "DA_Renekton19",
+    price: 2,
+    traits: [UnitOrigin_S19.OceanSong, UnitClass_S19.Frontman],
+    origins: [UnitOrigin_S19.OceanSong],
+    classes: [UnitClass_S19.Frontman],
+    attackRange: 1
+  },
+  "莎弥拉": {
+    displayName: "莎弥拉",
+    englishId: "DA_Samira19",
+    price: 2,
+    traits: [UnitOrigin_S19.Virtuosos, UnitClass_S19.Renegade, UnitClass_S19.Trickshot],
+    origins: [UnitOrigin_S19.Virtuosos],
+    classes: [UnitClass_S19.Renegade, UnitClass_S19.Trickshot],
+    attackRange: 4
+  },
+  "萨勒芬妮": {
+    displayName: "萨勒芬妮",
+    englishId: "DA_Seraphine19_Indie",
+    price: 2,
+    traits: [UnitOrigin_S19.SeraphineIndieTrait],
+    origins: [UnitOrigin_S19.SeraphineIndieTrait],
+    classes: [],
+    attackRange: 4
+  },
+  "崔丝塔娜": {
+    displayName: "崔丝塔娜",
+    englishId: "DA_Tristana19",
+    price: 2,
+    traits: [UnitOrigin_S19.GlitterBomb, UnitClass_S19.Hitmaker],
+    origins: [UnitOrigin_S19.GlitterBomb],
+    classes: [UnitClass_S19.Hitmaker],
+    attackRange: 4
+  },
+  // ====================================================================
+  // 3 费棋子 (共 16 个)
+  // ====================================================================
+  "阿木木": {
+    displayName: "阿木木",
+    englishId: "DA_Amumu19",
+    price: 3,
+    traits: [UnitOrigin_S19.AmumuUniqueTrait],
+    origins: [UnitOrigin_S19.AmumuUniqueTrait],
+    classes: [],
+    attackRange: 1
+  },
+  "巴德": {
+    displayName: "巴德",
+    englishId: "DA_Bard19",
+    price: 3,
+    traits: [UnitOrigin_S19.Jazz, UnitClass_S19.Swiftstriker],
+    origins: [UnitOrigin_S19.Jazz],
+    classes: [UnitClass_S19.Swiftstriker],
+    attackRange: 4
+  },
+  "布隆": {
+    displayName: "布隆",
+    englishId: "DA_Braum19",
+    price: 3,
+    traits: [UnitOrigin_S19.Illbeats, UnitClass_S19.Juggernaut],
+    origins: [UnitOrigin_S19.Illbeats],
+    classes: [UnitClass_S19.Juggernaut],
+    attackRange: 1
+  },
+  "贝蕾亚": {
+    displayName: "贝蕾亚",
+    englishId: "DA_Briar19",
+    price: 3,
+    traits: [UnitOrigin_S19.IonicSpark, UnitClass_S19.Mosher],
+    origins: [UnitOrigin_S19.IonicSpark],
+    classes: [UnitClass_S19.Mosher],
+    attackRange: 1
+  },
+  "德莱文": {
+    displayName: "德莱文",
+    englishId: "DA_Draven19",
+    price: 3,
+    traits: [UnitOrigin_S19.Illbeats, UnitClass_S19.Trickshot],
+    origins: [UnitOrigin_S19.Illbeats],
+    classes: [UnitClass_S19.Trickshot],
+    attackRange: 4
+  },
+  "艾克": {
+    displayName: "艾克",
+    englishId: "DA_Ekko19",
+    price: 3,
+    traits: [UnitOrigin_S19.TrueDamage, UnitClass_S19.Juggernaut, UnitClass_S19.Prodigy],
+    origins: [UnitOrigin_S19.TrueDamage],
+    classes: [UnitClass_S19.Juggernaut, UnitClass_S19.Prodigy],
+    attackRange: 1
+  },
+  "伊芙琳": {
+    displayName: "伊芙琳",
+    englishId: "DA_Evelynn19",
+    price: 3,
+    traits: [UnitOrigin_S19.KDA, UnitClass_S19.Renegade],
+    origins: [UnitOrigin_S19.KDA],
+    classes: [UnitClass_S19.Renegade],
+    attackRange: 1
+  },
+  "加里奥": {
+    displayName: "加里奥",
+    englishId: "DA_Galio19",
+    price: 3,
+    traits: [UnitOrigin_S19.Jazz, UnitClass_S19.Frontman],
+    origins: [UnitOrigin_S19.Jazz],
+    classes: [UnitClass_S19.Frontman],
+    attackRange: 1
+  },
+  "卡莎": {
+    displayName: "卡莎",
+    englishId: "DA_Kaisa19",
+    price: 3,
+    traits: [UnitOrigin_S19.KDA, UnitClass_S19.Trickshot],
+    origins: [UnitOrigin_S19.KDA],
+    classes: [UnitClass_S19.Trickshot],
+    attackRange: 5
+  },
+  "奎桑提": {
+    displayName: "奎桑提",
+    englishId: "DA_KSante19",
+    price: 3,
+    traits: [UnitOrigin_S19.Heartsteel, UnitClass_S19.Bodyguard],
+    origins: [UnitOrigin_S19.Heartsteel],
+    classes: [UnitClass_S19.Bodyguard],
+    attackRange: 1
+  },
+  "玛尔扎哈": {
+    displayName: "玛尔扎哈",
+    englishId: "DA_Malzahar19",
+    price: 3,
+    traits: [UnitOrigin_S19.MalzaharUniqueTrait, UnitClass_S19.Prodigy],
+    origins: [UnitOrigin_S19.MalzaharUniqueTrait],
+    classes: [UnitClass_S19.Prodigy],
+    attackRange: 4
+  },
+  "赛娜": {
+    displayName: "赛娜",
+    englishId: "DA_Senna19",
+    price: 3,
+    traits: [UnitOrigin_S19.TrueDamage, UnitClass_S19.Hitmaker],
+    origins: [UnitOrigin_S19.TrueDamage],
+    classes: [UnitClass_S19.Hitmaker],
+    attackRange: 4
+  },
+  "斯维因": {
+    displayName: "斯维因",
+    englishId: "DA_Swain19",
+    price: 3,
+    traits: [UnitOrigin_S19.DemonVision, UnitClass_S19.Arcanist, UnitClass_S19.Frontman],
+    origins: [UnitOrigin_S19.DemonVision],
+    classes: [UnitClass_S19.Arcanist, UnitClass_S19.Frontman],
+    attackRange: 1
+  },
+  "辛德拉": {
+    displayName: "辛德拉",
+    englishId: "DA_Syndra19",
+    price: 3,
+    traits: [UnitOrigin_S19.OceanSong, UnitClass_S19.Choreographer],
+    origins: [UnitOrigin_S19.OceanSong],
+    classes: [UnitClass_S19.Choreographer],
+    attackRange: 4
+  },
+  "提伯斯": {
+    displayName: "提伯斯",
+    englishId: "DA_Tibbers19",
+    price: 3,
+    traits: [UnitOrigin_S19.IonicSpark, UnitClass_S19.Bodyguard],
+    origins: [UnitOrigin_S19.IonicSpark],
+    classes: [UnitClass_S19.Bodyguard],
+    attackRange: 1
+  },
+  "佛耶戈": {
+    displayName: "佛耶戈",
+    englishId: "DA_Viego19",
+    price: 3,
+    traits: [UnitOrigin_S19.Pentakill, UnitClass_S19.Choreographer, UnitClass_S19.Mosher],
+    origins: [UnitOrigin_S19.Pentakill],
+    classes: [UnitClass_S19.Choreographer, UnitClass_S19.Mosher],
+    attackRange: 1
+  },
+  // ====================================================================
+  // 4 费棋子 (共 22 个)
+  // ====================================================================
+  "阿狸": {
+    displayName: "阿狸",
+    englishId: "DA_19_Ahri",
+    price: 4,
+    traits: [UnitOrigin_S19.KDA, UnitClass_S19.Choreographer],
+    origins: [UnitOrigin_S19.KDA],
+    classes: [UnitClass_S19.Choreographer],
+    attackRange: 4
+  },
+  "阿利斯塔": {
+    displayName: "阿利斯塔",
+    englishId: "DA_Alistar19",
+    price: 4,
+    traits: [UnitOrigin_S19.AlistarUniqueTrait],
+    origins: [UnitOrigin_S19.AlistarUniqueTrait],
+    classes: [],
+    attackRange: 1
+  },
+  "拉露恩": {
+    displayName: "拉露恩",
+    englishId: "DA_Alune19",
+    price: 4,
+    traits: [UnitOrigin_S19.Heartsteel, UnitClass_S19.Manager, UnitClass_S19.Prodigy],
+    origins: [UnitOrigin_S19.Heartsteel],
+    classes: [UnitClass_S19.Manager, UnitClass_S19.Prodigy],
+    attackRange: 4
+  },
+  "阿萝拉": {
+    displayName: "阿萝拉",
+    englishId: "DA_Aurora19",
+    price: 4,
+    traits: [UnitOrigin_S19.IonicSpark, UnitClass_S19.Renegade],
+    origins: [UnitOrigin_S19.IonicSpark],
+    classes: [UnitClass_S19.Renegade],
+    attackRange: 4
+  },
+  "盖伦": {
+    displayName: "盖伦",
+    englishId: "DA_Garen19",
+    price: 4,
+    traits: [UnitOrigin_S19.GarenUniqueTrait, UnitClass_S19.Choreographer],
+    origins: [UnitOrigin_S19.GarenUniqueTrait],
+    classes: [UnitClass_S19.Choreographer],
+    attackRange: 1
+  },
+  "格雷福斯": {
+    displayName: "格雷福斯",
+    englishId: "DA_Graves19",
+    price: 4,
+    traits: [UnitOrigin_S19.OceanSong, UnitClass_S19.Renegade],
+    origins: [UnitOrigin_S19.OceanSong],
+    classes: [UnitClass_S19.Renegade],
+    attackRange: 2
+  },
+  "烬": {
+    displayName: "烬",
+    englishId: "DA_Jhin19",
+    price: 4,
+    traits: [UnitOrigin_S19.Virtuosos, UnitClass_S19.Encore],
+    origins: [UnitOrigin_S19.Virtuosos],
+    classes: [UnitClass_S19.Encore],
+    attackRange: 5
+  },
+  "金克丝": {
+    displayName: "金克丝",
+    englishId: "DA_Jinx19",
+    price: 4,
+    traits: [UnitOrigin_S19.IonicSpark, UnitClass_S19.Hitmaker],
+    origins: [UnitOrigin_S19.IonicSpark],
+    classes: [UnitClass_S19.Hitmaker],
+    attackRange: 4
+  },
+  "凯尔": {
+    displayName: "凯尔",
+    englishId: "DA_Kayle19",
+    price: 4,
+    traits: [UnitOrigin_S19.Pentakill, UnitClass_S19.Swiftstriker],
+    origins: [UnitOrigin_S19.Pentakill],
+    classes: [UnitClass_S19.Swiftstriker],
+    attackRange: 4
+  },
+  "蕾欧娜": {
+    displayName: "蕾欧娜",
+    englishId: "DA_Leona19",
+    price: 4,
+    traits: [UnitOrigin_S19.KDA, UnitClass_S19.Bodyguard, UnitClass_S19.Manager],
+    origins: [UnitOrigin_S19.KDA],
+    classes: [UnitClass_S19.Bodyguard, UnitClass_S19.Manager],
+    attackRange: 1
+  },
+  "洛克": {
+    displayName: "洛克",
+    englishId: "DA_Locke19",
+    price: 4,
+    traits: [UnitOrigin_S19.DemonVision, UnitClass_S19.Swiftstriker],
+    origins: [UnitOrigin_S19.DemonVision],
+    classes: [UnitClass_S19.Swiftstriker],
+    attackRange: 1
+  },
+  "梅尔": {
+    displayName: "梅尔",
+    englishId: "DA_Mel19",
+    price: 4,
+    traits: [UnitOrigin_S19.RnB, UnitClass_S19.Arcanist],
+    origins: [UnitOrigin_S19.RnB],
+    classes: [UnitClass_S19.Arcanist],
+    attackRange: 4
+  },
+  "希瓦娜": {
+    displayName: "希瓦娜",
+    englishId: "DA_Shyvana19",
+    price: 4,
+    traits: [UnitOrigin_S19.IonicSpark, UnitClass_S19.Frontman],
+    origins: [UnitOrigin_S19.IonicSpark],
+    classes: [UnitClass_S19.Frontman],
+    attackRange: 1
+  },
+  "锤石": {
+    displayName: "锤石",
+    englishId: "DA_Thresh19",
+    price: 4,
+    traits: [UnitOrigin_S19.Virtuosos, UnitClass_S19.Frontman],
+    origins: [UnitOrigin_S19.Virtuosos],
+    classes: [UnitClass_S19.Frontman],
+    attackRange: 1
+  },
+  "薇恩": {
+    displayName: "薇恩",
+    englishId: "DA_Vayne19",
+    price: 4,
+    traits: [UnitOrigin_S19.DemonVision, UnitClass_S19.Trickshot],
+    origins: [UnitOrigin_S19.DemonVision],
+    classes: [UnitClass_S19.Trickshot],
+    attackRange: 5
+  },
+  "孙悟空": {
+    displayName: "孙悟空",
+    englishId: "DA_Wukong19",
+    price: 4,
+    traits: [UnitOrigin_S19.Heavenscale],
+    origins: [UnitOrigin_S19.Heavenscale],
+    classes: [],
+    attackRange: 1
+  },
+  "霞": {
+    displayName: "霞",
+    englishId: "DA_Xayah19",
+    price: 4,
+    traits: [UnitOrigin_S19.Heavenscale, UnitClass_S19.Hitmaker],
+    origins: [UnitOrigin_S19.Heavenscale],
+    classes: [UnitClass_S19.Hitmaker],
+    attackRange: 4
+  },
+  "亚索": {
+    displayName: "亚索",
+    englishId: "DA_Yasuo19",
+    price: 4,
+    traits: [UnitOrigin_S19.TrueDamage, UnitClass_S19.Mosher],
+    origins: [UnitOrigin_S19.TrueDamage],
+    classes: [UnitClass_S19.Mosher],
+    attackRange: 1
+  },
+  "永恩": {
+    displayName: "永恩",
+    englishId: "DA_Yone19",
+    price: 4,
+    traits: [UnitOrigin_S19.Heartsteel, UnitClass_S19.Mosher],
+    origins: [UnitOrigin_S19.Heartsteel],
+    classes: [UnitClass_S19.Mosher],
+    attackRange: 1
+  },
+  "约里克": {
+    displayName: "约里克",
+    englishId: "DA_Yorick19",
+    price: 4,
+    traits: [UnitOrigin_S19.Pentakill, UnitClass_S19.Juggernaut],
+    origins: [UnitOrigin_S19.Pentakill],
+    classes: [UnitClass_S19.Juggernaut],
+    attackRange: 1
+  },
+  "悠米": {
+    displayName: "悠米",
+    englishId: "DA_Yuumi19",
+    price: 4,
+    traits: [UnitOrigin_S19.Illbeats, UnitClass_S19.Encore],
+    origins: [UnitOrigin_S19.Illbeats],
+    classes: [UnitClass_S19.Encore],
+    attackRange: 4
+  },
+  "扎克": {
+    displayName: "扎克",
+    englishId: "DA_Zac19",
+    price: 4,
+    traits: [UnitOrigin_S19.OceanSong, UnitClass_S19.Juggernaut],
+    origins: [UnitOrigin_S19.OceanSong],
+    classes: [UnitClass_S19.Juggernaut],
+    attackRange: 1
+  },
+  // ====================================================================
+  // 5 费棋子 (共 19 个)
+  // ====================================================================
+  "阿卡丽": {
+    displayName: "阿卡丽",
+    englishId: "DA_AkaliKDA19",
+    price: 5,
+    traits: [UnitOrigin_S19.KDA],
+    origins: [UnitOrigin_S19.KDA],
+    classes: [],
+    attackRange: 1
+  },
+  "真实伤害阿卡丽": {
+    displayName: "真实伤害阿卡丽",
+    englishId: "DA_Akali_TrueDamage19",
+    price: 5,
+    traits: [UnitOrigin_S19.TrueDamage, UnitOrigin_S19.AkaliTrueDamageUniqueTrait],
+    origins: [UnitOrigin_S19.TrueDamage, UnitOrigin_S19.AkaliTrueDamageUniqueTrait],
+    classes: [],
+    attackRange: 1
+  },
+  "厄斐琉斯": {
+    displayName: "厄斐琉斯",
+    englishId: "DA_Aphelios19",
+    price: 5,
+    traits: [UnitOrigin_S19.Heartsteel],
+    origins: [UnitOrigin_S19.Heartsteel],
+    classes: [],
+    attackRange: 5
+  },
+  "蒙多医生": {
+    displayName: "蒙多医生",
+    englishId: "DA_DrMundo19",
+    price: 5,
+    traits: [UnitOrigin_S19.DrMundoUniqueTrait, UnitClass_S19.Manager],
+    origins: [UnitOrigin_S19.DrMundoUniqueTrait],
+    classes: [UnitClass_S19.Manager],
+    attackRange: 1
+  },
+  "格温": {
+    displayName: "格温",
+    englishId: "DA_Gwen19",
+    price: 5,
+    traits: [UnitOrigin_S19.IonicSpark, UnitOrigin_S19.GwenUniqueTrait],
+    origins: [UnitOrigin_S19.IonicSpark, UnitOrigin_S19.GwenUniqueTrait],
+    classes: [],
+    attackRange: 2
+  },
+  "迦娜": {
+    displayName: "迦娜",
+    englishId: "DA_Janna19",
+    price: 5,
+    traits: [UnitOrigin_S19.JannaUniqueTrait, UnitOrigin_S19.Heavenscale, UnitClass_S19.Prodigy],
+    origins: [UnitOrigin_S19.JannaUniqueTrait, UnitOrigin_S19.Heavenscale],
+    classes: [UnitClass_S19.Prodigy],
+    attackRange: 4
+  },
+  "李青": {
+    displayName: "李青",
+    englishId: "DA_LeeSin19",
+    price: 5,
+    traits: [UnitOrigin_S19.Heavenscale],
+    origins: [UnitOrigin_S19.Heavenscale],
+    classes: [],
+    attackRange: 1
+  },
+  "厄运小姐": {
+    displayName: "厄运小姐",
+    englishId: "DA_MissFortune19",
+    price: 5,
+    traits: [UnitOrigin_S19.MissFortuneUniqueTrait, UnitClass_S19.Hitmaker],
+    origins: [UnitOrigin_S19.MissFortuneUniqueTrait],
+    classes: [UnitClass_S19.Hitmaker],
+    attackRange: 4
+  },
+  "莫德凯撒": {
+    displayName: "莫德凯撒",
+    englishId: "DA_Mordekaiser19",
+    price: 5,
+    traits: [UnitOrigin_S19.Pentakill],
+    origins: [UnitOrigin_S19.Pentakill],
+    classes: [],
+    attackRange: 1
+  },
+  "奈德丽": {
+    displayName: "奈德丽",
+    englishId: "DA_Nidalee19",
+    price: 5,
+    traits: [UnitOrigin_S19.NidaleeUniqueTrait, UnitClass_S19.Choreographer],
+    origins: [UnitOrigin_S19.NidaleeUniqueTrait],
+    classes: [UnitClass_S19.Choreographer],
+    attackRange: 6
+  },
+  "努努和威朗普": {
+    displayName: "努努和威朗普",
+    englishId: "DA_Nunu19",
+    price: 5,
+    traits: [UnitOrigin_S19.NunuUniqueTrait, UnitClass_S19.Frontman],
+    origins: [UnitOrigin_S19.NunuUniqueTrait],
+    classes: [UnitClass_S19.Frontman],
+    attackRange: 1
+  },
+  "派克": {
+    displayName: "派克",
+    englishId: "DA_Pyke19",
+    price: 5,
+    traits: [UnitOrigin_S19.DemonVision, UnitClass_S19.Renegade],
+    origins: [UnitOrigin_S19.DemonVision],
+    classes: [UnitClass_S19.Renegade],
+    attackRange: 1
+  },
+  "芮尔": {
+    displayName: "芮尔",
+    englishId: "DA_Rell19",
+    price: 5,
+    traits: [UnitOrigin_S19.RnB, UnitOrigin_S19.RellUniqueTrait],
+    origins: [UnitOrigin_S19.RnB, UnitOrigin_S19.RellUniqueTrait],
+    classes: [],
+    attackRange: 1
+  },
+  "塔莉垭": {
+    displayName: "塔莉垭",
+    englishId: "DA_Taliyah19",
+    price: 5,
+    traits: [UnitOrigin_S19.OceanSong, UnitClass_S19.Encore],
+    origins: [UnitOrigin_S19.OceanSong],
+    classes: [UnitClass_S19.Encore],
+    attackRange: 4
+  },
+  "提莫": {
+    displayName: "提莫",
+    englishId: "DA_Teemo19",
+    price: 5,
+    traits: [UnitOrigin_S19.GlitterBomb, UnitOrigin_S19.TeemoUniqueTrait],
+    origins: [UnitOrigin_S19.GlitterBomb, UnitOrigin_S19.TeemoUniqueTrait],
+    classes: [],
+    attackRange: 4
+  },
+  "崔斯特": {
+    displayName: "崔斯特",
+    englishId: "DA_TwistedFate19",
+    price: 5,
+    traits: [UnitOrigin_S19.TwistedFateUniqueTrait, UnitClass_S19.Trickshot],
+    origins: [UnitOrigin_S19.TwistedFateUniqueTrait],
+    classes: [UnitClass_S19.Trickshot],
+    attackRange: 4
+  },
+  "蔚": {
+    displayName: "蔚",
+    englishId: "DA_Vi19",
+    price: 5,
+    traits: [UnitOrigin_S19.EDM, UnitClass_S19.Juggernaut],
+    origins: [UnitOrigin_S19.EDM],
+    classes: [UnitClass_S19.Juggernaut],
+    attackRange: 1
+  },
+  "弗拉基米尔": {
+    displayName: "弗拉基米尔",
+    englishId: "DA_Vladimir19",
+    price: 5,
+    traits: [UnitOrigin_S19.Virtuosos, UnitClass_S19.Arcanist],
+    origins: [UnitOrigin_S19.Virtuosos],
+    classes: [UnitClass_S19.Arcanist],
+    attackRange: 2
+  },
+  "泽丽": {
+    displayName: "泽丽",
+    englishId: "DA_Zeri19",
+    price: 5,
+    traits: [UnitOrigin_S19.ZeriUniqueTrait, UnitClass_S19.Swiftstriker],
+    origins: [UnitOrigin_S19.ZeriUniqueTrait],
+    classes: [UnitClass_S19.Swiftstriker],
+    attackRange: 4
+  },
+  // ====================================================================
+  // 7 费棋子 (共 4 个)
+  // ====================================================================
+  "纳什男爵": {
+    displayName: "纳什男爵",
+    englishId: "DA_BaronNashor19",
+    price: 7,
+    traits: [UnitOrigin_S19.BaronNashorUniqueTrait],
+    origins: [UnitOrigin_S19.BaronNashorUniqueTrait],
+    classes: [],
+    attackRange: 2
+  },
+  "洛": {
+    displayName: "洛",
+    englishId: "DA_Rakan19",
+    price: 7,
+    traits: [UnitOrigin_S19.RakanUniqueTrait, UnitClass_S19.Choreographer],
+    origins: [UnitOrigin_S19.RakanUniqueTrait],
+    classes: [UnitClass_S19.Choreographer],
+    attackRange: 2
+  },
+  "史密奇": {
+    displayName: "史密奇",
+    englishId: "DA_Smeech19",
+    price: 7,
+    traits: [UnitOrigin_S19.Jazz, UnitClass_S19.Mosher],
+    origins: [UnitOrigin_S19.Jazz],
+    classes: [UnitClass_S19.Mosher],
+    attackRange: 1
+  },
+  "娑娜": {
+    displayName: "娑娜",
+    englishId: "DA_Sona19",
+    price: 7,
+    traits: [UnitOrigin_S19.SonaUniqueTrait, UnitClass_S19.Collab],
+    origins: [UnitOrigin_S19.SonaUniqueTrait],
+    classes: [UnitClass_S19.Collab],
+    attackRange: 10
+  }
+};
 var GameStageType = /* @__PURE__ */ ((GameStageType2) => {
   GameStageType2["EARLY_PVE"] = "EARLY_PVE";
   GameStageType2["PVE"] = "PVE";
@@ -13988,10 +16010,12 @@ var ItemForgeType = /* @__PURE__ */ ((ItemForgeType2) => {
 const TFT_16_CHESS_DATA = _TFT_16_CHESS_DATA;
 const TFT_17_CHESS_DATA = _TFT_17_CHESS_DATA;
 const TFT_18_CHESS_DATA = _TFT_18_CHESS_DATA;
+const TFT_19_CHESS_DATA = _TFT_19_CHESS_DATA;
 const TFT_4_CHESS_DATA = _TFT_4_CHESS_DATA;
 const TFT_16_EQUIP_DATA = _TFT_16_EQUIP_DATA;
 const TFT_17_EQUIP_DATA = _TFT_17_EQUIP_DATA;
 const TFT_18_EQUIP_DATA = _TFT_18_EQUIP_DATA;
+const TFT_19_EQUIP_DATA = _TFT_19_EQUIP_DATA;
 const TFT_4_EQUIP_DATA = _TFT_4_EQUIP_DATA;
 const CHAMPION_EN_TO_CN = {};
 for (const [cnName, champion] of Object.entries(TFT_16_CHESS_DATA)) {
@@ -14014,8 +16038,13 @@ for (const [cnName, champion] of Object.entries(TFT_18_CHESS_DATA)) {
     CHAMPION_EN_TO_CN[champion.englishId] = cnName;
   }
 }
+for (const [cnName, champion] of Object.entries(TFT_19_CHESS_DATA)) {
+  if (champion.englishId) {
+    CHAMPION_EN_TO_CN[champion.englishId] = cnName;
+  }
+}
 const EQUIP_EN_TO_CN = {};
-for (const equipData of [TFT_17_EQUIP_DATA, TFT_18_EQUIP_DATA]) {
+for (const equipData of [TFT_17_EQUIP_DATA, TFT_18_EQUIP_DATA, TFT_19_EQUIP_DATA]) {
   for (const [cnName, equip] of Object.entries(equipData)) {
     const englishNames = equip.englishName.split(",");
     for (const enName of englishNames) {
@@ -14688,15 +16717,15 @@ app.whenReady().then(async () => {
   console.log("✅ [Main] 原生模块检查通过");
   console.log("🚀 [Main] 正在加载业务模块...");
   try {
-    const ServicesModule = await import("./chunks/index-DJNKJRJt.js");
+    const ServicesModule = await import("./chunks/index-DzgC5BmT.js");
     hexService = ServicesModule.hexService;
-    const TftOperatorModule = await import("./chunks/TftOperator-DpK7GbJy.js").then((n) => n.T);
+    const TftOperatorModule = await import("./chunks/TftOperator-D5VxP1iY.js").then((n) => n.T);
     tftOperator = TftOperatorModule.tftOperator;
-    const LineupModule = await import("./chunks/index-Xb_DAm_n.js");
+    const LineupModule = await import("./chunks/index-BfmADLkg.js");
     lineupLoader = LineupModule.lineupLoader;
     const GlobalHotkeyManagerModule = await import("./chunks/GlobalHotkeyManager-Cbcy0EP4.js");
     globalHotkeyManager = GlobalHotkeyManagerModule.globalHotkeyManager;
-    const TftWindowCaptureModule = await import("./chunks/TftWindowCapture-BxpbEKAq.js");
+    const TftWindowCaptureModule = await import("./chunks/TftWindowCapture-DoLtAuZj.js");
     tftWindowCapture = TftWindowCaptureModule.tftWindowCapture;
     const TftWindowLocatorModule = await import("./chunks/TftWindowLocator-BLMFn8yS.js");
     tftWindowLocator = TftWindowLocatorModule.tftWindowLocator;
@@ -15016,9 +17045,11 @@ function registerHandler() {
   });
 }
 export {
-  GameConfigHelper as A,
-  analyticsManager as B,
-  AnalyticsEvent as C,
+  sendOverlayPlayers as A,
+  closeOverlay as B,
+  GameConfigHelper as C,
+  analyticsManager as D,
+  AnalyticsEvent as E,
   GameStageType as G,
   ItemForgeType as I,
   LCUManager as L,
@@ -15030,27 +17061,27 @@ export {
   TFT_16_CHESS_DATA as a,
   TFT_4_CHESS_DATA as b,
   TFT_4_TRAIT_DATA as c,
-  TFT_18_EQUIP_DATA as d,
+  TFT_19_EQUIP_DATA as d,
   TFTMode as e,
   TFT_18_CHESS_DATA as f,
-  TFT_18_TRAIT_DATA as g,
-  TFT_4_EQUIP_DATA as h,
-  TFT_16_EQUIP_DATA as i,
-  TFT_17_EQUIP_DATA as j,
-  fs as k,
+  TFT_19_CHESS_DATA as g,
+  TFT_19_TRAIT_DATA as h,
+  TFT_4_EQUIP_DATA as i,
+  TFT_16_EQUIP_DATA as j,
+  TFT_17_EQUIP_DATA as k,
   logger as l,
-  settingsStore as m,
-  clockworkTrailsQuitNowButtonRegion as n,
-  clockworkTrailsQuitNowButtonPoint as o,
-  fightBoardSlotPoint as p,
-  minorBlessingSlot as q,
-  grandBlessingPoint as r,
+  TFT_18_EQUIP_DATA as m,
+  fs as n,
+  settingsStore as o,
+  clockworkTrailsQuitNowButtonRegion as p,
+  clockworkTrailsQuitNowButtonPoint as q,
+  fightBoardSlotPoint as r,
   sleep as s,
-  starGodSlot as t,
-  IpcChannel as u,
-  isStandardChessMode as v,
-  LcuEventUri as w,
-  showOverlay as x,
-  sendOverlayPlayers as y,
-  closeOverlay as z
+  minorBlessingSlot as t,
+  grandBlessingPoint as u,
+  starGodSlot as v,
+  IpcChannel as w,
+  isStandardChessMode as x,
+  LcuEventUri as y,
+  showOverlay as z
 };
