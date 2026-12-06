@@ -5936,6 +5936,7 @@ var IpcChannel = /* @__PURE__ */ ((IpcChannel2) => {
   IpcChannel2["TFT_GET_BENCH_INFO"] = "tft-get-bench-info";
   IpcChannel2["TFT_GET_FIGHT_BOARD_INFO"] = "tft-get-fight-board-info";
   IpcChannel2["TFT_SET_DEBUG_CLOCKWORK"] = "tft-set-debug-clockwork";
+  IpcChannel2["TFT_SURRENDER"] = "tft-surrender";
   IpcChannel2["TFT_EQUIP_RANDOM_FOR_DEBUG"] = "tft-equip-random-for-debug";
   IpcChannel2["TFT_GET_LEVEL_INFO"] = "tft-get-level-info";
   IpcChannel2["TFT_GET_COIN_COUNT"] = "tft-get-coin-count";
@@ -16123,6 +16124,13 @@ class SettingsStore {
         minutes: 5
         //  默认 5 分钟
       },
+      autoSurrender: {
+        enabled: false,
+        //  默认关闭定时投降
+        stage: 2,
+        //  默认 2-7，也是游戏允许投降的最早回合
+        round: 7
+      },
       analyticsClientId: ""
       //  默认为空，首次启动时由 AnalyticsManager 生成
     };
@@ -16717,9 +16725,9 @@ app.whenReady().then(async () => {
   console.log("✅ [Main] 原生模块检查通过");
   console.log("🚀 [Main] 正在加载业务模块...");
   try {
-    const ServicesModule = await import("./chunks/index-DzgC5BmT.js");
+    const ServicesModule = await import("./chunks/index-BhRGItMv.js");
     hexService = ServicesModule.hexService;
-    const TftOperatorModule = await import("./chunks/TftOperator-D5VxP1iY.js").then((n) => n.T);
+    const TftOperatorModule = await import("./chunks/TftOperator-CHYwOX2K.js").then((n) => n.T);
     tftOperator = TftOperatorModule.tftOperator;
     const LineupModule = await import("./chunks/index-BfmADLkg.js");
     lineupLoader = LineupModule.lineupLoader;
@@ -16851,6 +16859,7 @@ function registerHandler() {
   ipcMain.handle(IpcChannel.TFT_GET_EQUIP_INFO, async (event) => withTftWindow(() => tftOperator.getEquipInfo()));
   ipcMain.handle(IpcChannel.TFT_GET_BENCH_INFO, async (event) => withTftWindow(() => tftOperator.getBenchInfo()));
   ipcMain.handle(IpcChannel.TFT_GET_FIGHT_BOARD_INFO, async (event) => withTftWindow(() => tftOperator.getFightBoardInfo()));
+  ipcMain.handle(IpcChannel.TFT_SURRENDER, async () => withTftWindow(() => tftOperator.surrender()));
   ipcMain.handle(IpcChannel.TFT_EQUIP_RANDOM_FOR_DEBUG, async () => withTftWindow(() => tftOperator.equipRandomForDebug()));
   ipcMain.handle(IpcChannel.TFT_GET_LEVEL_INFO, async (event) => withTftWindow(() => tftOperator.getLevelInfo()));
   ipcMain.handle(IpcChannel.TFT_GET_COIN_COUNT, async (event) => withTftWindow(() => tftOperator.getCoinCount()));
