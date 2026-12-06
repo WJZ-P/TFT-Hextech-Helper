@@ -90,6 +90,12 @@ interface AppSettings {
         enabled: boolean,       // 是否启用
         minutes: number,        // 超时分钟数
     },
+    // 定时投降（匹配 / 排位打到指定回合就投降，最早 2-7）
+    autoSurrender: {
+        enabled: boolean,       // 是否启用
+        stage: number,          // 阶段，如 3-2 的 3
+        round: number,          // 回合，如 3-2 的 2
+    },
     // Google Analytics 数据统计
     analyticsClientId: string,      // GA4 设备唯一标识（随机 UUID，不含个人隐私信息）
 }
@@ -134,6 +140,11 @@ class SettingsStore {
             queueTimeout: {
                 enabled: false,         //  默认关闭排队超时
                 minutes: 5,             //  默认 5 分钟
+            },
+            autoSurrender: {
+                enabled: false,         //  默认关闭定时投降
+                stage: 2,               //  默认 2-7，也是游戏允许投降的最早回合
+                round: 7,
             },
             analyticsClientId: '',       //  默认为空，首次启动时由 AnalyticsManager 生成
         }

@@ -380,8 +380,15 @@ const DebugPage = () => {
                         退出游戏 (LCU)
                     </DebugButton>
                     
-                    <DebugButton $variant="danger" onClick={() => handleDebugClick('投降', window.lcu.surrender)}>
-                        投降 (LCU)
+                    <DebugButton $variant="danger" onClick={async () => {
+                        try {
+                            if (await window.tft.surrender()) toast.success('已确认投降');
+                            else toast.error('投降失败：没有等到【发起投降】或确认框，详见日志');
+                        } catch (e: any) {
+                            toast.error(`投降失败: ${getErrorMessage(e)}`);
+                        }
+                    }}>
+                        投降（点界面）
                     </DebugButton>
                     
                     <DebugButton onClick={() => handleDebugClick('召唤师信息', window.lcu.getSummonerInfo)}>

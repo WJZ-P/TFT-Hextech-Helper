@@ -798,6 +798,7 @@ function registerHandler() {
     ipcMain.handle(IpcChannel.TFT_GET_EQUIP_INFO, async (event) => withTftWindow(() => tftOperator.getEquipInfo()))
     ipcMain.handle(IpcChannel.TFT_GET_BENCH_INFO, async (event) => withTftWindow(() => tftOperator.getBenchInfo()))
     ipcMain.handle(IpcChannel.TFT_GET_FIGHT_BOARD_INFO, async (event) => withTftWindow(() => tftOperator.getFightBoardInfo()))
+    ipcMain.handle(IpcChannel.TFT_SURRENDER, async () => withTftWindow(() => tftOperator.surrender()))
     ipcMain.handle(IpcChannel.TFT_EQUIP_RANDOM_FOR_DEBUG, async () => withTftWindow(() => tftOperator.equipRandomForDebug()))
     ipcMain.handle(IpcChannel.TFT_GET_LEVEL_INFO, async (event) => withTftWindow(() => tftOperator.getLevelInfo()))
     ipcMain.handle(IpcChannel.TFT_GET_COIN_COUNT, async (event) => withTftWindow(() => tftOperator.getCoinCount()))

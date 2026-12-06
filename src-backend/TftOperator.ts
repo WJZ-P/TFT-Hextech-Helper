@@ -85,9 +85,12 @@ import {
     exitGameButtonRegion,
     playAgainButtonPoint,
     playAgainButtonRegion,
-    shopFairyProbeRegion,
-    shopFairyProbeRegionClockwork,
-    SHOP_FAIRY_COLOR,
+    settingsButtonPoint,
+    settingsCloseButtonPoint,
+    surrenderButtonPoint,
+    surrenderButtonRegion,
+    surrenderConfirmButtonPoint,
+    surrenderConfirmButtonRegion,
 } from "./TFTProtocolS18";
 // 赛季数据通过统一管理接口访问
 import { getCurrentChessData, getChessDataByMode, getSeasonTemplateDirByMode, getScreenshotTemplateDir } from "./TFTInfo/SeasonRegistry";
@@ -132,17 +135,14 @@ const LEVEL_OCR_OPTIONS: OcrPreprocessOptions = { threshold: 120 };
 /** 金币 OCR 预处理：用 RGB 最小值灰度去掉左侧的金币图标（S18 截图实测三个样本全部正确） */
 const COIN_OCR_OPTIONS: OcrPreprocessOptions = { grayscale: 'minChannel' };
 
-/**
- * 自然仙灵卡底色的容差（每个通道的最大差值）
- * 截图实测：仙灵卡差 1 以内，其他商店卡片和空格子最少差 23
- */
-const SHOP_FAIRY_COLOR_TOLERANCE = 8;
-
 /** 连胜 / 连败图标里，红蓝通道相差超过这个值的像素才算有颜色（灰色火焰相差 15 左右） */
 const STREAK_COLOR_DIFF = 60;
 
 /** 图标里至少这么多个有颜色的像素，才算连胜 / 连败（实测橙色 70 多个、蓝色 230 多个，灰色 0 个） */
 const STREAK_MIN_COLORED_PIXELS = 25;
+
+/** 投降时等设置界面、确认框出现的最长时间 (ms) */
+const SURRENDER_STEP_TIMEOUT_MS = 2500;
 
 /** 装备栏里认不出来的装备的占位名 */
 const UNKNOWN_EQUIP_NAME = "未识别装备";
@@ -287,10 +287,9 @@ class TftOperator {
                 buyExpPoint: buyExpPointClockwork,
                 buyExpIconRegion: buyExpIconRegionClockwork,
                 heldHintRegion: heldHintRegionClockwork,
-                shopFairyProbeRegion: shopFairyProbeRegionClockwork,
                 equipmentRegion: equipmentRegionClockwork,
             }
-            : { shopSlot, shopSlotNameRegions, levelRegion, coinRegion, streakIconRegion, streakCountRegion, refreshShopPoint, buyExpPoint, buyExpIconRegion, heldHintRegion, shopFairyProbeRegion, equipmentRegion };
+            : { shopSlot, shopSlotNameRegions, levelRegion, coinRegion, streakIconRegion, streakCountRegion, refreshShopPoint, buyExpPoint, buyExpIconRegion, heldHintRegion, equipmentRegion };
     }
 
     /** 同步游戏窗口位置的定时器（虚幻客户端窗口可以拖动，需要持续跟随） */
@@ -563,13 +562,6 @@ class TftOperator {
         const chessData = this.getActiveChessData();
 
         for (let i = 1; i <= 5; i++) {
-            // 最右边可能是自然仙灵卡，不是棋子，直接跳过
-            if (i === 5 && (await this.isShopFairyCard())) {
-                logger.debug(`[商店槽位 ${i}] 自然仙灵卡，跳过`);
-                shopUnits.push(null);
-                continue;
-            }
-
             const slotKey = `SLOT_${i}` as keyof typeof shopSlotNameRegions;
             const region = screenCapture.toAbsoluteRegion(this.hud.shopSlotNameRegions[slotKey]);
 
@@ -610,21 +602,6 @@ class TftOperator {
         }
 
         return shopUnits;
-    }
-
-    /**
-     * 商店最右边一格是不是自然仙灵卡
-     * @description 看名字栏的底色。不靠"认不出名字"来推断：仙灵卡的名字可能凑巧和某个棋子的模板比较像
-     *              （实测"抛硬币"对"奥恩"有 0.35 分，阈值是 0.40），而真正的棋子也有认不出来的时候
-     */
-    private async isShopFairyCard(): Promise<boolean> {
-        const mat = await screenCapture.captureGameRegionAsMat(this.hud.shopFairyProbeRegion);
-        try {
-            const mean = cv.mean(mat); // [R, G, B, _]
-            return SHOP_FAIRY_COLOR.every((value, channel) => Math.abs(mean[channel] - value) <= SHOP_FAIRY_COLOR_TOLERANCE);
-        } finally {
-            mat.delete();
-        }
     }
 
     /**
@@ -1802,6 +1779,49 @@ class TftOperator {
     public async clickPlayAgainButton(): Promise<void> {
         this.ensureInitialized();
         await mouseController.clickAt(playAgainButtonPoint, MouseButtonType.LEFT);
+    }
+
+    /**
+     * 投降：打开设置 → 点"发起投降" → 点确认框里的"✓"
+     * @description 每一步都等对应的按钮出现在屏幕上再点。中途没等到按钮就关掉设置界面并返回 false，
+     *              不会盲点（确认框的位置上平时是棋盘）
+     * @returns 有没有点到确认。点了之后对局是否结束由客户端日志判断
+     */
+    public async surrender(): Promise<boolean> {
+        this.ensureInitialized();
+        if (!templateLoader.isReady()) return false;
+
+        const waitForButton = async (region: SimpleRegion, name: string): Promise<boolean> => {
+            const deadline = Date.now() + SURRENDER_STEP_TIMEOUT_MS;
+            for (;;) {
+                const mat = await screenCapture.captureGameRegionAsMat(region);
+                try {
+                    if (templateMatcher.matchButton(mat, name).matched) return true;
+                } finally {
+                    mat.delete();
+                }
+                if (Date.now() >= deadline) return false;
+                await sleep(100);
+            }
+        };
+
+        await mouseController.clickAt(settingsButtonPoint, MouseButtonType.LEFT);
+        if (!await waitForButton(surrenderButtonRegion, "surrender_button")) {
+            logger.warn("[TftOperator] 投降失败：没有看到设置界面的【发起投降】");
+            await mouseController.clickAt(settingsCloseButtonPoint, MouseButtonType.LEFT);
+            return false;
+        }
+
+        await mouseController.clickAt(surrenderButtonPoint, MouseButtonType.LEFT);
+        if (!await waitForButton(surrenderConfirmButtonRegion, "surrender_confirm_button")) {
+            logger.warn("[TftOperator] 投降失败：点了【发起投降】但没有出现确认框（可能还没到可以投降的回合）");
+            await mouseController.clickAt(settingsCloseButtonPoint, MouseButtonType.LEFT);
+            return false;
+        }
+
+        await mouseController.clickAt(surrenderConfirmButtonPoint, MouseButtonType.LEFT);
+        logger.info("[TftOperator] 已确认投降");
+        return true;
     }
 
     /**

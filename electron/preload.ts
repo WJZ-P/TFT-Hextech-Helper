@@ -133,6 +133,8 @@ const tftApi = {
     getFightBoardInfo: () => ipcRenderer.invoke(IpcChannel.TFT_GET_FIGHT_BOARD_INFO),
     /** 调试面板按发条鸟（true）还是普通模式（false）的点位识别，不影响主页选的模式 */
     setDebugClockwork: (enabled: boolean): Promise<void> => ipcRenderer.invoke(IpcChannel.TFT_SET_DEBUG_CLOCKWORK, enabled),
+    /** 通过游戏界面投降（设置 → 发起投降 → 确认），返回有没有点到确认 */
+    surrender: (): Promise<boolean> => ipcRenderer.invoke(IpcChannel.TFT_SURRENDER),
     /** 随机给棋盘上的棋子穿一件装备（用于调试） */
     equipRandomForDebug: () => ipcRenderer.invoke(IpcChannel.TFT_EQUIP_RANDOM_FOR_DEBUG),
     getLevelInfo: () => ipcRenderer.invoke(IpcChannel.TFT_GET_LEVEL_INFO),

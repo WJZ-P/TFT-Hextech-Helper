@@ -29,9 +29,10 @@ const MATCH_THRESHOLDS = {
     /**
      * 战利品球匹配阈值
      * S18 截图实测：没有球的画面里银色最高 0.59、蓝色和金色最高 0.45；
-     * 银球 0.93 以上，蓝球 0.86 以上、被血条挡住一部分的 0.66，金球只有一张样本
+     * 银球 0.93 以上，蓝球 0.86 以上、被血条挡住一部分的 0.66，金球只有一张样本。
+     * 蓝球里的漩涡是动的：棋盘最远端的小球 0.68，靠近备战席的大球只有 0.52，所以蓝球的阈值压到 0.50
      */
-    LOOT_ORB: { normal: 0.75, blue: 0.62, gold: 0.65 } satisfies Record<LootOrbType, number>,
+    LOOT_ORB: { normal: 0.75, blue: 0.50, gold: 0.65 } satisfies Record<LootOrbType, number>,
     /** 按钮匹配阈值 (按钮有明显文字特征，阈值设较高) */
     BUTTON: 0.80,
     /**

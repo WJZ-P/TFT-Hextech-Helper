@@ -113,16 +113,6 @@ export const shopSlot = {
 }
 export const shopSlotClockwork = shiftPointX(shopSlot, CLOCKWORK_HUD_OFFSET_X);
 
-//  自然仙灵卡（商店最右边隔一次刷新出现一次的特殊卡，如"学徒""抛硬币"）的底色探测区域：
-//  第 5 格名字栏里名字和价格之间的空白处。仙灵卡的底色固定，和各费用的卡、空格子都不同，比认名字快也更可靠
-export const shopFairyProbeRegion = {
-    leftTop: { x: 976, y: 706 },
-    rightBottom: { x: 998, y: 714 },
-};
-export const shopFairyProbeRegionClockwork = shiftRegionX(shopFairyProbeRegion, CLOCKWORK_HUD_OFFSET_X);
-//  仙灵卡名字栏的底色 (RGB)
-export const SHOP_FAIRY_COLOR = [21, 26, 13] as const;
-
 //  商店卡片底部的英雄名字 region（名字栏 y 694-716，文字从卡片左边 +5 开始、y 698-709，右侧 +106 起是价格）
 //  宽 96 高 16，与 detailChampionNameRegion 尺寸相同，两处共用一套名字模板
 export const shopSlotNameRegions = {
@@ -310,9 +300,9 @@ export const unitHealthBar = {
     centerX: 640,
     lean: 0.045,
 }
-//  第四排和备战席的血条以这条线为界。带装备的棋子血条会再往上约 23 像素，
-//  所以按第四排最低的血条定（实测到 y 400），给备战席又高又带装备的棋子留余量（实测最高 y 446）
-const BENCH_BAR_TOP = 408;
+//  第四排和备战席的血条以这条线为界。第四排的血条最低到 y 417（矮的棋子，如纳尔实测 y 409-411，
+//  再低就超出 offsetYMax 了）；备战席又高又带装备的棋子，血条实测最高 y 446
+const BENCH_BAR_TOP = 420;
 //  能包住所有格子血条的区域，一次截图判断所有格子
 export const boardHealthBarRegion = {
     leftTop: { x: 310, y: 165 },
@@ -548,7 +538,7 @@ export const hexRefreshSlot = {
 }
 
 //  选秀站位：环形选秀区离自己（屏幕下方）最近的棋子位置
-export const sharedDraftPoint = { x: 640, y: 370 }
+export const sharedDraftPoint = { x: 640, y: 380 }
 
 // ============================================================================
 // 阶段显示
@@ -596,6 +586,30 @@ export const exitGameButtonRegion = {
 }
 
 // ============================================================================
+// 投降：右上角齿轮打开设置 → 左下角"发起投降" → 确认框里的"✓"
+// 投降是通过游戏连接发给服务器的，没有可以直接调的接口，只能点界面
+// ============================================================================
+
+//  右上角的设置按钮（齿轮）
+export const settingsButtonPoint = { x: 1136, y: 12 }
+//  设置界面右上角的关闭按钮（X）
+export const settingsCloseButtonPoint = { x: 949, y: 134 }
+//  设置界面的"发起投降"按钮（边框 x 586-690, y 571-598，文字 x 615-660, y 579-590）
+export const surrenderButtonPoint = { x: 638, y: 585 }
+//  按钮文字的检测区域，比模板（54x18）四周各大 8 像素
+export const surrenderButtonRegion = {
+    leftTop: { x: 603, y: 568 },
+    rightBottom: { x: 673, y: 602 },
+}
+//  "确认投降"对话框的"✓"按钮（边框 x 653-772, y 389-427，对勾 x 704-720, y 400-414）
+export const surrenderConfirmButtonPoint = { x: 712, y: 408 }
+//  对勾的检测区域，比模板（44x26）四周各大 8 像素
+export const surrenderConfirmButtonRegion = {
+    leftTop: { x: 682, y: 386 },
+    rightBottom: { x: 742, y: 428 },
+}
+
+// ============================================================================
 // 对局结束后的结算界面（名次列表，右下角"再玩一次"）
 // ============================================================================
 
@@ -621,9 +635,10 @@ export const selfWalkAroundPoints = {
     right: [{ x: 935, y: 450 }, { x: 925, y: 400 }, { x: 915, y: 350 }, { x: 905, y: 300 }, { x: 895, y: 250 }],
 }
 
-//  战利品掉落 region，可能的掉落区域（自己的棋盘范围）
+//  战利品掉落 region，可能的掉落区域（自己的棋盘范围）。
+//  上边界要包住棋盘最远端的台子：球会掉在那里，实测球心 y 89、球的上沿 y 71
 export const lootRegion = {
-    leftTop: { x: 300, y: 100 },
+    leftTop: { x: 300, y: 60 },
     rightBottom: { x: 980, y: 490 }
 }
 

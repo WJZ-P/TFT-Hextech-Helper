@@ -20,6 +20,10 @@
  *   来源：对局结算.png（玩家名已涂掉）
  *   输出：button/play_again_button.png，比检测区域 playAgainButtonRegion 四周各小 10 像素
  *
+ * 【投降】设置界面的"发起投降"文字，和"确认投降"对话框里的对勾
+ *   来源：投降菜单.png、投降确认.png（右侧玩家名已涂掉）
+ *   输出：button/surrender_button.png、button/surrender_confirm_button.png，比各自的检测区域四周各小 8 像素
+ *
  * 【战利品球】银色、蓝色球中间的"?"，截自 y 330 附近的球（大小随高度变化，见 TFTProtocolS18.lootOrbScaleAt）
  *   来源：基础战利品.png（右侧玩家名已涂掉）；金球没有完整截图，模板单独裁自 战利品_金色.png
  *   输出：loot/s18/loot_normal.png、loot/s18/loot_blue.png
@@ -48,6 +52,12 @@ const EXIT_BUTTON_SOURCE = '经典结算界面.png';
 /** "再玩一次"文字的裁剪区域 */
 const PLAY_AGAIN_BOX = { left: 1080, top: 642, width: 80, height: 24 };
 const PLAY_AGAIN_SOURCE = '对局结算.png';
+
+/** "发起投降"文字和确认框对勾的裁剪区域 */
+const SURRENDER_BOXES = [
+    { source: '投降菜单.png', name: 'surrender_button', box: { left: 611, top: 576, width: 54, height: 18 } },
+    { source: '投降确认.png', name: 'surrender_confirm_button', box: { left: 690, top: 394, width: 44, height: 26 } },
+];
 
 const PROTOCOL = path.join(ROOT, 'src-backend/TFTProtocolS18.ts');
 const IMAGES = path.join(ROOT, 'public/resources/assets/images');
@@ -111,6 +121,11 @@ async function main() {
 
     await crop(PLAY_AGAIN_SOURCE, PLAY_AGAIN_BOX, path.join(IMAGES, 'button/play_again_button.png'));
     console.log('1 个 → ' + path.relative(ROOT, path.join(IMAGES, 'button/play_again_button.png')));
+
+    for (const { source, name, box } of SURRENDER_BOXES) {
+        await crop(source, box, path.join(IMAGES, `button/${name}.png`));
+    }
+    console.log(`${SURRENDER_BOXES.length} 个 → ${path.relative(ROOT, path.join(IMAGES, 'button'))}（投降）`);
 }
 
 main().catch(error => {

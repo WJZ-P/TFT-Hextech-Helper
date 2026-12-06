@@ -449,6 +449,10 @@ const SettingsPage = () => {
     // 排队超时设置（普通模式下，排队超过指定分钟数自动退出房间重排）
     const [queueTimeoutEnabled, setQueueTimeoutEnabled] = useState(false);
     const [queueTimeoutMinutes, setQueueTimeoutMinutes] = useState(5);
+    // 定时投降：打到指定回合就投降
+    const [autoSurrenderEnabled, setAutoSurrenderEnabled] = useState(false);
+    const [autoSurrenderStage, setAutoSurrenderStage] = useState(2);
+    const [autoSurrenderRound, setAutoSurrenderRound] = useState(7);
 
     // 初始化时从后端获取设置
     useEffect(() => {
@@ -501,6 +505,14 @@ const SettingsPage = () => {
             if (timeoutConfig) {
                 setQueueTimeoutEnabled(timeoutConfig.enabled);
                 setQueueTimeoutMinutes(timeoutConfig.minutes);
+            }
+
+            // 加载定时投降设置
+            const surrenderConfig = await window.settings.get<{enabled: boolean, stage: number, round: number}>('autoSurrender');
+            if (surrenderConfig) {
+                setAutoSurrenderEnabled(surrenderConfig.enabled);
+                setAutoSurrenderStage(surrenderConfig.stage);
+                setAutoSurrenderRound(surrenderConfig.round);
             }
         };
         loadSettings();
@@ -829,6 +841,37 @@ const SettingsPage = () => {
         }
     };
 
+    /**
+     * 把投降回合限制在游戏允许的范围内：最早 2-7，阶段 2~7，回合 1~7
+     */
+    const clampSurrenderRound = (stage: number, round: number) => {
+        const clampedStage = Math.max(2, Math.min(7, Math.floor(stage) || 2));
+        const clampedRound = Math.max(1, Math.min(7, Math.floor(round) || 1));
+        // 第 2 阶段只有 2-7 可以投降
+        return { stage: clampedStage, round: clampedStage === 2 ? 7 : clampedRound };
+    };
+
+    /** 切换定时投降开关 */
+    const handleToggleAutoSurrender = async () => {
+        const newEnabled = !autoSurrenderEnabled;
+        const { stage, round } = clampSurrenderRound(autoSurrenderStage, autoSurrenderRound);
+        setAutoSurrenderEnabled(newEnabled);
+        setAutoSurrenderStage(stage);
+        setAutoSurrenderRound(round);
+        await window.settings.set('autoSurrender', { enabled: newEnabled, stage, round });
+        toast.success(newEnabled ? `定时投降已开启：打到 ${stage}-${round} 自动投降` : '定时投降已关闭');
+    };
+
+    /** 修改投降的回合，开关开着时实时保存 */
+    const handleAutoSurrenderChange = async (stageValue: number, roundValue: number) => {
+        const { stage, round } = clampSurrenderRound(stageValue, roundValue);
+        setAutoSurrenderStage(stage);
+        setAutoSurrenderRound(round);
+        if (autoSurrenderEnabled) {
+            await window.settings.set('autoSurrender', { enabled: true, stage, round });
+        }
+    };
+
     // 检查更新
     const handleCheckUpdate = async () => {
         setIsCheckingUpdate(true);
@@ -1001,6 +1044,38 @@ const SettingsPage = () => {
                         <span>分钟</span>
                         <ToggleSwitch onClick={handleToggleQueueTimeout}>
                             <ToggleSlider $isOn={queueTimeoutEnabled} />
+                        </ToggleSwitch>
+                    </DelayRangeRow>
+                </SettingItem>
+
+                {/* 定时投降 */}
+                <SettingItem>
+                    <SettingInfo>
+                        <SettingText>
+                            <h3>定时投降</h3>
+                            <p>匹配 / 排位打到指定回合时自动投降并开始下一局，最早 2-7（发条鸟模式不生效）。</p>
+                        </SettingText>
+                    </SettingInfo>
+                    <DelayRangeRow>
+                        <NumberInput
+                            type="number"
+                            min={2}
+                            max={7}
+                            value={autoSurrenderStage}
+                            onChange={(e) => handleAutoSurrenderChange(Number(e.target.value), autoSurrenderRound)}
+                        />
+                        <span>-</span>
+                        <NumberInput
+                            type="number"
+                            min={1}
+                            max={7}
+                            value={autoSurrenderRound}
+                            onChange={(e) => handleAutoSurrenderChange(autoSurrenderStage, Number(e.target.value))}
+                            disabled={autoSurrenderStage === 2}
+                        />
+                        <span>回合</span>
+                        <ToggleSwitch onClick={handleToggleAutoSurrender}>
+                            <ToggleSlider $isOn={autoSurrenderEnabled} />
                         </ToggleSwitch>
                     </DelayRangeRow>
                 </SettingItem>

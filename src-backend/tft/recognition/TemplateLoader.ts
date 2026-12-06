@@ -623,7 +623,8 @@ export class TemplateLoader {
      * @description 加载 button 目录下的按钮模板，用于 UI 按钮检测
      *              目前支持：clockwork_quit_button.png (老客户端的发条鸟退出按钮)、
      *              exit_game_button.png (S18 阵亡后结算界面的"现在退出")、
-     *              play_again_button.png (S18 对局结束后结算界面的"再玩一次")
+     *              play_again_button.png (S18 对局结束后结算界面的"再玩一次")、
+     *              surrender_button.png / surrender_confirm_button.png (设置界面的"发起投降"和确认框的"✓")
      *              保留 RGB 彩色信息用于模板匹配
      */
     private async loadButtonTemplates(): Promise<void> {
@@ -644,6 +645,8 @@ export class TemplateLoader {
             { key: "clockwork_quit_button", filename: "clockwork_quit_button.png" },
             { key: "exit_game_button", filename: "exit_game_button.png" },
             { key: "play_again_button", filename: "play_again_button.png" },
+            { key: "surrender_button", filename: "surrender_button.png" },
+            { key: "surrender_confirm_button", filename: "surrender_confirm_button.png" },
         ];
 
         for (const { key, filename } of buttonFiles) {
