@@ -177,6 +177,150 @@
       ],
       "tips": "前期过渡阵容"
     },
+    "level5": {
+      "champions": [
+        {
+          "name": "安妮",
+          "isCore": true,
+          "position": "R1_C4"
+        },
+        {
+          "name": "塔里克",
+          "isCore": false,
+          "position": "R3_C2"
+        },
+        {
+          "name": "奥拉夫",
+          "isCore": true,
+          "position": "R4_C1"
+        },
+        {
+          "name": "卡尔萨斯",
+          "isCore": true,
+          "position": "R4_C2"
+        },
+        {
+          "name": "古拉加斯",
+          "isCore": false,
+          "position": "R3_C4"
+        }
+      ],
+      "traits": [
+        {
+          "key": "DA_Juggernaut19",
+          "style": 2,
+          "numUnits": 4
+        },
+        {
+          "key": "DA_Arcanist19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Pentakill19",
+          "style": 0,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_IonicSpark19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_OceanSong19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_DemonVision19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_KDA19",
+          "style": 0,
+          "numUnits": 1
+        }
+      ],
+      "tips": "官方没有 5 人口的阵容，由 4 人口和 7 人口的阵容推算"
+    },
+    "level6": {
+      "champions": [
+        {
+          "name": "安妮",
+          "isCore": true,
+          "position": "R1_C4"
+        },
+        {
+          "name": "塔里克",
+          "isCore": false,
+          "position": "R3_C2"
+        },
+        {
+          "name": "奥拉夫",
+          "isCore": true,
+          "position": "R4_C1"
+        },
+        {
+          "name": "卡尔萨斯",
+          "isCore": true,
+          "position": "R4_C2"
+        },
+        {
+          "name": "布隆",
+          "isCore": false,
+          "position": "R3_C4"
+        },
+        {
+          "name": "古拉加斯",
+          "isCore": false,
+          "position": "R3_C3"
+        }
+      ],
+      "traits": [
+        {
+          "key": "DA_Juggernaut19",
+          "style": 2,
+          "numUnits": 5
+        },
+        {
+          "key": "DA_Arcanist19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Pentakill19",
+          "style": 0,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_IonicSpark19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_OceanSong19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_DemonVision19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Illbeats19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_KDA19",
+          "style": 0,
+          "numUnits": 1
+        }
+      ],
+      "tips": "官方没有 6 人口的阵容，由 4 人口和 7 人口的阵容推算"
+    },
     "level7": {
       "champions": [
         {

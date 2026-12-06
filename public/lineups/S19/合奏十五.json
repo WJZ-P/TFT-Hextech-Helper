@@ -159,6 +159,68 @@
     ]
   },
   "stages": {
+    "level4": {
+      "champions": [
+        {
+          "name": "安妮",
+          "isCore": false,
+          "position": "R1_C3"
+        },
+        {
+          "name": "奥拉夫",
+          "isCore": false,
+          "position": "R1_C5"
+        },
+        {
+          "name": "凯隐",
+          "isCore": false,
+          "position": "R4_C6"
+        },
+        {
+          "name": "卡尔萨斯",
+          "isCore": false,
+          "position": "R4_C7"
+        }
+      ],
+      "traits": [
+        {
+          "key": "DA_Arcanist19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Juggernaut19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Heartsteel19",
+          "style": 1,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Pentakill19",
+          "style": 0,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_IonicSpark19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_DemonVision19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Mosher19",
+          "style": 0,
+          "numUnits": 1
+        }
+      ],
+      "tips": "官方没有 4 人口的阵容，由 5 人口的阵容推算"
+    },
     "level5": {
       "champions": [
         {
@@ -231,27 +293,99 @@
       ],
       "tips": "前期过渡阵容"
     },
-    "level10": {
+    "level6": {
       "champions": [
-        {
-          "name": "盖伦",
-          "isCore": false,
-          "position": "R1_C1"
-        },
         {
           "name": "加里奥",
           "isCore": false,
           "position": "R1_C2"
         },
         {
-          "name": "努努和威朗普",
+          "name": "安妮",
           "isCore": false,
           "position": "R1_C3"
         },
         {
-          "name": "蕾欧娜",
+          "name": "佛耶戈",
           "isCore": false,
           "position": "R1_C4"
+        },
+        {
+          "name": "奥拉夫",
+          "isCore": false,
+          "position": "R1_C5"
+        },
+        {
+          "name": "凯隐",
+          "isCore": false,
+          "position": "R4_C6"
+        },
+        {
+          "name": "卡尔萨斯",
+          "isCore": false,
+          "position": "R4_C7"
+        }
+      ],
+      "traits": [
+        {
+          "key": "DA_Pentakill19",
+          "style": 1,
+          "numUnits": 3
+        },
+        {
+          "key": "DA_Arcanist19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Juggernaut19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Mosher19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Heartsteel19",
+          "style": 1,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Jazz19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Frontman19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_IonicSpark19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Choreographer19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_DemonVision19",
+          "style": 0,
+          "numUnits": 1
+        }
+      ],
+      "tips": "官方没有 6 人口的阵容，由 5 人口和 10 人口的阵容推算"
+    },
+    "level7": {
+      "champions": [
+        {
+          "name": "加里奥",
+          "isCore": false,
+          "position": "R1_C2"
         },
         {
           "name": "奎桑提",
@@ -259,54 +393,156 @@
           "position": "R1_C5"
         },
         {
-          "name": "芮尔",
-          "isCore": true,
+          "name": "安妮",
+          "isCore": false,
+          "position": "R1_C3"
+        },
+        {
+          "name": "佛耶戈",
+          "isCore": false,
+          "position": "R1_C4"
+        },
+        {
+          "name": "奥拉夫",
+          "isCore": false,
           "position": "R1_C6"
         },
         {
-          "name": "永恩",
+          "name": "凯隐",
           "isCore": false,
-          "position": "R2_C2"
-        },
-        {
-          "name": "洛",
-          "isCore": false,
-          "position": "R2_C5"
-        },
-        {
-          "name": "史密奇",
-          "isCore": true,
           "position": "R4_C6"
         },
         {
-          "name": "娑娜",
-          "isCore": true,
+          "name": "卡尔萨斯",
+          "isCore": false,
           "position": "R4_C7"
         }
       ],
       "traits": [
+        {
+          "key": "DA_Pentakill19",
+          "style": 1,
+          "numUnits": 3
+        },
+        {
+          "key": "DA_Heartsteel19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Arcanist19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Juggernaut19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Mosher19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Jazz19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Frontman19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Bodyguard19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_IonicSpark19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Choreographer19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_DemonVision19",
+          "style": 0,
+          "numUnits": 1
+        }
+      ],
+      "tips": "官方没有 7 人口的阵容，由 5 人口和 10 人口的阵容推算"
+    },
+    "level8": {
+      "champions": [
+        {
+          "name": "加里奥",
+          "isCore": false,
+          "position": "R1_C2"
+        },
+        {
+          "name": "奎桑提",
+          "isCore": false,
+          "position": "R1_C5"
+        },
+        {
+          "name": "盖伦",
+          "isCore": false,
+          "position": "R1_C1"
+        },
+        {
+          "name": "安妮",
+          "isCore": false,
+          "position": "R1_C3"
+        },
+        {
+          "name": "佛耶戈",
+          "isCore": false,
+          "position": "R1_C4"
+        },
+        {
+          "name": "奥拉夫",
+          "isCore": false,
+          "position": "R1_C6"
+        },
+        {
+          "name": "凯隐",
+          "isCore": false,
+          "position": "R4_C6"
+        },
+        {
+          "name": "卡尔萨斯",
+          "isCore": false,
+          "position": "R4_C7"
+        }
+      ],
+      "traits": [
+        {
+          "key": "DA_Pentakill19",
+          "style": 1,
+          "numUnits": 3
+        },
+        {
+          "key": "DA_Heartsteel19",
+          "style": 1,
+          "numUnits": 2
+        },
         {
           "key": "DA_Choreographer19",
           "style": 1,
           "numUnits": 2
         },
         {
-          "key": "DA_Jazz19",
+          "key": "DA_Arcanist19",
           "style": 1,
           "numUnits": 2
         },
         {
-          "key": "DA_Frontman19",
-          "style": 1,
-          "numUnits": 2
-        },
-        {
-          "key": "DA_Bodyguard19",
-          "style": 1,
-          "numUnits": 2
-        },
-        {
-          "key": "DA_Heartsteel19",
+          "key": "DA_Juggernaut19",
           "style": 1,
           "numUnits": 2
         },
@@ -321,28 +557,130 @@
           "numUnits": 1
         },
         {
-          "key": "DA_Nunu19_UniqueTrait",
+          "key": "DA_Jazz19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Frontman19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Bodyguard19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_IonicSpark19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_DemonVision19",
+          "style": 0,
+          "numUnits": 1
+        }
+      ],
+      "tips": "官方没有 8 人口的阵容，由 5 人口和 10 人口的阵容推算"
+    },
+    "level9": {
+      "champions": [
+        {
+          "name": "加里奥",
+          "isCore": false,
+          "position": "R1_C2"
+        },
+        {
+          "name": "奎桑提",
+          "isCore": false,
+          "position": "R1_C5"
+        },
+        {
+          "name": "盖伦",
+          "isCore": false,
+          "position": "R1_C1"
+        },
+        {
+          "name": "蕾欧娜",
+          "isCore": false,
+          "position": "R1_C4"
+        },
+        {
+          "name": "安妮",
+          "isCore": false,
+          "position": "R1_C3"
+        },
+        {
+          "name": "佛耶戈",
+          "isCore": false,
+          "position": "R1_C6"
+        },
+        {
+          "name": "奥拉夫",
+          "isCore": false,
+          "position": "R1_C7"
+        },
+        {
+          "name": "凯隐",
+          "isCore": false,
+          "position": "R4_C6"
+        },
+        {
+          "name": "卡尔萨斯",
+          "isCore": false,
+          "position": "R4_C7"
+        }
+      ],
+      "traits": [
+        {
+          "key": "DA_Pentakill19",
+          "style": 1,
+          "numUnits": 3
+        },
+        {
+          "key": "DA_Heartsteel19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Bodyguard19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Choreographer19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Arcanist19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Juggernaut19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Mosher19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Garen19_UniqueTrait",
           "style": 1,
           "numUnits": 1
         },
         {
-          "key": "DA_RnB19",
-          "style": 1,
+          "key": "DA_Jazz19",
+          "style": 0,
           "numUnits": 1
         },
         {
-          "key": "DA_Rell19_UniqueTrait",
-          "style": 1,
-          "numUnits": 1
-        },
-        {
-          "key": "DA_Rakan19_UniqueTrait",
-          "style": 1,
-          "numUnits": 1
-        },
-        {
-          "key": "DA_Sona19_UniqueTrait",
-          "style": 1,
+          "key": "DA_Frontman19",
+          "style": 0,
           "numUnits": 1
         },
         {
@@ -356,13 +694,19 @@
           "numUnits": 1
         },
         {
-          "key": "DA_Collab19",
+          "key": "DA_IonicSpark19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_DemonVision19",
           "style": 0,
           "numUnits": 1
         }
-      ]
+      ],
+      "tips": "官方没有 9 人口的阵容，由 5 人口和 10 人口的阵容推算"
     },
-    "level8": {
+    "level10": {
       "champions": [
         {
           "name": "盖伦",

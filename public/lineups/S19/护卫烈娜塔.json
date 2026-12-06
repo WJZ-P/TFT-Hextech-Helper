@@ -138,16 +138,21 @@
           "name": "烈娜塔·戈拉斯克",
           "isCore": true,
           "position": "R4_C1"
+        },
+        {
+          "name": "凯南",
+          "isCore": false,
+          "position": "R1_C5"
         }
       ],
       "traits": [
         {
-          "key": "DA_Virtuosos19",
+          "key": "DA_Bodyguard19",
           "style": 1,
-          "numUnits": 2
+          "numUnits": 3
         },
         {
-          "key": "DA_Bodyguard19",
+          "key": "DA_Virtuosos19",
           "style": 1,
           "numUnits": 2
         },
@@ -160,9 +165,14 @@
           "key": "DA_Choreographer19",
           "style": 0,
           "numUnits": 1
+        },
+        {
+          "key": "DA_TrueDamage19",
+          "style": 0,
+          "numUnits": 1
         }
       ],
-      "tips": "前期过渡阵容"
+      "tips": "官方没有 4 人口的阵容，由 3 人口和 5 人口的阵容推算"
     },
     "level5": {
       "champions": [
@@ -230,6 +240,170 @@
         }
       ],
       "tips": "中期过渡阵容"
+    },
+    "level6": {
+      "champions": [
+        {
+          "name": "贾克斯",
+          "isCore": true,
+          "position": "R3_C1"
+        },
+        {
+          "name": "内瑟斯",
+          "isCore": true,
+          "position": "R1_C2"
+        },
+        {
+          "name": "莉莉娅",
+          "isCore": false,
+          "position": "R1_C4"
+        },
+        {
+          "name": "烈娜塔·戈拉斯克",
+          "isCore": true,
+          "position": "R4_C1"
+        },
+        {
+          "name": "奎桑提",
+          "isCore": false,
+          "position": "R1_C3"
+        },
+        {
+          "name": "凯南",
+          "isCore": false,
+          "position": "R1_C5"
+        }
+      ],
+      "traits": [
+        {
+          "key": "DA_Bodyguard19",
+          "style": 2,
+          "numUnits": 5
+        },
+        {
+          "key": "DA_Virtuosos19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Heartsteel19",
+          "style": 1,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_EDM19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Swiftstriker19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_KDA19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Choreographer19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_TrueDamage19",
+          "style": 0,
+          "numUnits": 1
+        }
+      ],
+      "tips": "官方没有 6 人口的阵容，由 5 人口和 8 人口的阵容推算"
+    },
+    "level7": {
+      "champions": [
+        {
+          "name": "贾克斯",
+          "isCore": true,
+          "position": "R3_C1"
+        },
+        {
+          "name": "内瑟斯",
+          "isCore": true,
+          "position": "R1_C2"
+        },
+        {
+          "name": "莉莉娅",
+          "isCore": false,
+          "position": "R1_C4"
+        },
+        {
+          "name": "烈娜塔·戈拉斯克",
+          "isCore": true,
+          "position": "R4_C1"
+        },
+        {
+          "name": "奎桑提",
+          "isCore": false,
+          "position": "R1_C3"
+        },
+        {
+          "name": "提伯斯",
+          "isCore": false,
+          "position": "R1_C5"
+        },
+        {
+          "name": "凯南",
+          "isCore": false,
+          "position": "R1_C6"
+        }
+      ],
+      "traits": [
+        {
+          "key": "DA_Bodyguard19",
+          "style": 3,
+          "numUnits": 6
+        },
+        {
+          "key": "DA_Virtuosos19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Heartsteel19",
+          "style": 1,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_EDM19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Swiftstriker19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_KDA19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Choreographer19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_IonicSpark19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_TrueDamage19",
+          "style": 0,
+          "numUnits": 1
+        }
+      ],
+      "tips": "官方没有 7 人口的阵容，由 5 人口和 8 人口的阵容推算"
     },
     "level8": {
       "champions": [

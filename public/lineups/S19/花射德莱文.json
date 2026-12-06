@@ -106,6 +106,207 @@
     ]
   },
   "stages": {
+    "level4": {
+      "champions": [
+        {
+          "name": "莉莉娅",
+          "isCore": false,
+          "position": "R2_C2"
+        },
+        {
+          "name": "古拉加斯",
+          "isCore": false,
+          "position": "R2_C3"
+        },
+        {
+          "name": "莎弥拉",
+          "isCore": false,
+          "position": "R4_C1"
+        },
+        {
+          "name": "德莱文",
+          "isCore": true,
+          "position": "R4_C7"
+        }
+      ],
+      "traits": [
+        {
+          "key": "DA_Trickshot19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_KDA19",
+          "style": 0,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Bodyguard19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Juggernaut19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Virtuosos19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Renegade19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Illbeats19",
+          "style": 0,
+          "numUnits": 1
+        }
+      ],
+      "tips": "官方没有 4 人口的阵容，由 7 人口的阵容推算"
+    },
+    "level5": {
+      "champions": [
+        {
+          "name": "莉莉娅",
+          "isCore": false,
+          "position": "R2_C2"
+        },
+        {
+          "name": "古拉加斯",
+          "isCore": false,
+          "position": "R2_C3"
+        },
+        {
+          "name": "莎弥拉",
+          "isCore": false,
+          "position": "R4_C1"
+        },
+        {
+          "name": "卡莎",
+          "isCore": true,
+          "position": "R4_C5"
+        },
+        {
+          "name": "德莱文",
+          "isCore": true,
+          "position": "R4_C7"
+        }
+      ],
+      "traits": [
+        {
+          "key": "DA_Trickshot19",
+          "style": 2,
+          "numUnits": 3
+        },
+        {
+          "key": "DA_KDA19",
+          "style": 1,
+          "numUnits": 3
+        },
+        {
+          "key": "DA_Bodyguard19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Juggernaut19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Virtuosos19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Renegade19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Illbeats19",
+          "style": 0,
+          "numUnits": 1
+        }
+      ],
+      "tips": "官方没有 5 人口的阵容，由 7 人口的阵容推算"
+    },
+    "level6": {
+      "champions": [
+        {
+          "name": "布隆",
+          "isCore": true,
+          "position": "R1_C5"
+        },
+        {
+          "name": "莉莉娅",
+          "isCore": false,
+          "position": "R2_C2"
+        },
+        {
+          "name": "古拉加斯",
+          "isCore": false,
+          "position": "R2_C3"
+        },
+        {
+          "name": "莎弥拉",
+          "isCore": false,
+          "position": "R4_C1"
+        },
+        {
+          "name": "卡莎",
+          "isCore": true,
+          "position": "R4_C5"
+        },
+        {
+          "name": "德莱文",
+          "isCore": true,
+          "position": "R4_C7"
+        }
+      ],
+      "traits": [
+        {
+          "key": "DA_Trickshot19",
+          "style": 2,
+          "numUnits": 3
+        },
+        {
+          "key": "DA_KDA19",
+          "style": 1,
+          "numUnits": 3
+        },
+        {
+          "key": "DA_Illbeats19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Juggernaut19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Bodyguard19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Virtuosos19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Renegade19",
+          "style": 0,
+          "numUnits": 1
+        }
+      ],
+      "tips": "官方没有 6 人口的阵容，由 7 人口的阵容推算"
+    },
     "level7": {
       "champions": [
         {

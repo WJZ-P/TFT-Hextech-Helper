@@ -143,6 +143,63 @@
     ]
   },
   "stages": {
+    "level4": {
+      "champions": [
+        {
+          "name": "凯南",
+          "isCore": true,
+          "position": "R1_C1"
+        },
+        {
+          "name": "内瑟斯",
+          "isCore": true,
+          "position": "R1_C2"
+        },
+        {
+          "name": "莉莉娅",
+          "isCore": false,
+          "position": "R1_C4"
+        },
+        {
+          "name": "贾克斯",
+          "isCore": true,
+          "position": "R3_C1"
+        }
+      ],
+      "traits": [
+        {
+          "key": "DA_Bodyguard19",
+          "style": 2,
+          "numUnits": 4
+        },
+        {
+          "key": "DA_TrueDamage19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Virtuosos19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_KDA19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_EDM19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Swiftstriker19",
+          "style": 0,
+          "numUnits": 1
+        }
+      ],
+      "tips": "官方没有 4 人口的阵容，由 5 人口的阵容推算"
+    },
     "level5": {
       "champions": [
         {
@@ -292,7 +349,7 @@
       ],
       "tips": "中期过渡阵容"
     },
-    "level9": {
+    "level7": {
       "champions": [
         {
           "name": "凯南",
@@ -305,29 +362,14 @@
           "position": "R1_C2"
         },
         {
-          "name": "蔚",
-          "isCore": true,
-          "position": "R1_C3"
-        },
-        {
-          "name": "莉莉娅",
-          "isCore": false,
-          "position": "R1_C4"
-        },
-        {
-          "name": "奎桑提",
-          "isCore": false,
-          "position": "R1_C5"
-        },
-        {
           "name": "艾克",
           "isCore": false,
           "position": "R1_C6"
         },
         {
-          "name": "蕾欧娜",
-          "isCore": true,
-          "position": "R1_C7"
+          "name": "莉莉娅",
+          "isCore": false,
+          "position": "R1_C4"
         },
         {
           "name": "贾克斯",
@@ -338,6 +380,108 @@
           "name": "赛娜",
           "isCore": false,
           "position": "R4_C1"
+        },
+        {
+          "name": "奎桑提",
+          "isCore": false,
+          "position": "R1_C5"
+        }
+      ],
+      "traits": [
+        {
+          "key": "DA_Bodyguard19",
+          "style": 2,
+          "numUnits": 5
+        },
+        {
+          "key": "DA_TrueDamage19",
+          "style": 1,
+          "numUnits": 3
+        },
+        {
+          "key": "DA_Heartsteel19",
+          "style": 1,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Virtuosos19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Juggernaut19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Prodigy19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_KDA19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_EDM19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Swiftstriker19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Hitmaker19",
+          "style": 0,
+          "numUnits": 1
+        }
+      ],
+      "tips": "官方没有 7 人口的阵容，由 6 人口和 9 人口的阵容推算"
+    },
+    "level8": {
+      "champions": [
+        {
+          "name": "凯南",
+          "isCore": true,
+          "position": "R1_C1"
+        },
+        {
+          "name": "内瑟斯",
+          "isCore": true,
+          "position": "R1_C2"
+        },
+        {
+          "name": "艾克",
+          "isCore": false,
+          "position": "R1_C6"
+        },
+        {
+          "name": "莉莉娅",
+          "isCore": false,
+          "position": "R1_C4"
+        },
+        {
+          "name": "贾克斯",
+          "isCore": true,
+          "position": "R3_C1"
+        },
+        {
+          "name": "赛娜",
+          "isCore": false,
+          "position": "R4_C1"
+        },
+        {
+          "name": "奎桑提",
+          "isCore": false,
+          "position": "R1_C5"
+        },
+        {
+          "name": "蕾欧娜",
+          "isCore": true,
+          "position": "R1_C7"
         }
       ],
       "traits": [
@@ -350,16 +494,6 @@
           "key": "DA_TrueDamage19",
           "style": 1,
           "numUnits": 3
-        },
-        {
-          "key": "DA_EDM19",
-          "style": 1,
-          "numUnits": 2
-        },
-        {
-          "key": "DA_Juggernaut19",
-          "style": 1,
-          "numUnits": 2
         },
         {
           "key": "DA_Heartsteel19",
@@ -377,12 +511,17 @@
           "numUnits": 1
         },
         {
+          "key": "DA_Juggernaut19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
           "key": "DA_Prodigy19",
           "style": 0,
           "numUnits": 1
         },
         {
-          "key": "DA_Manager19",
+          "key": "DA_EDM19",
           "style": 0,
           "numUnits": 1
         },
@@ -395,10 +534,16 @@
           "key": "DA_Hitmaker19",
           "style": 0,
           "numUnits": 1
+        },
+        {
+          "key": "DA_Manager19",
+          "style": 0,
+          "numUnits": 1
         }
-      ]
+      ],
+      "tips": "官方没有 8 人口的阵容，由 6 人口和 9 人口的阵容推算"
     },
-    "level8": {
+    "level9": {
       "champions": [
         {
           "name": "凯南",

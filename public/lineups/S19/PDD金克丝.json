@@ -138,6 +138,63 @@
     ]
   },
   "stages": {
+    "level4": {
+      "champions": [
+        {
+          "name": "瑟提",
+          "isCore": false,
+          "position": "R1_C3"
+        },
+        {
+          "name": "伊莉丝",
+          "isCore": false,
+          "position": "R1_C5"
+        },
+        {
+          "name": "芸阿娜",
+          "isCore": false,
+          "position": "R4_C1"
+        },
+        {
+          "name": "吉格斯",
+          "isCore": false,
+          "position": "R4_C2"
+        }
+      ],
+      "traits": [
+        {
+          "key": "DA_Frontman19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Swiftstriker19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Heartsteel19",
+          "style": 1,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_IonicSpark19",
+          "style": 0,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_GlitterBomb19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Arcanist19",
+          "style": 0,
+          "numUnits": 1
+        }
+      ],
+      "tips": "官方没有 4 人口的阵容，由 5 人口的阵容推算"
+    },
     "level5": {
       "champions": [
         {
@@ -282,7 +339,7 @@
       ],
       "tips": "中期过渡阵容"
     },
-    "level9": {
+    "level7": {
       "champions": [
         {
           "name": "加里奥",
@@ -300,19 +357,9 @@
           "position": "R1_C5"
         },
         {
-          "name": "希瓦娜",
+          "name": "金克丝",
           "isCore": true,
-          "position": "R1_C6"
-        },
-        {
-          "name": "史密奇",
-          "isCore": true,
-          "position": "R3_C7"
-        },
-        {
-          "name": "梅尔",
-          "isCore": true,
-          "position": "R4_C1"
+          "position": "R4_C7"
         },
         {
           "name": "卢锡安",
@@ -320,34 +367,116 @@
           "position": "R4_C2"
         },
         {
-          "name": "悠米",
+          "name": "希瓦娜",
           "isCore": true,
-          "position": "R4_C6"
+          "position": "R1_C6"
         },
         {
-          "name": "金克丝",
-          "isCore": true,
-          "position": "R4_C7"
+          "name": "伊莉丝",
+          "isCore": false,
+          "position": "R1_C3"
         }
       ],
       "traits": [
         {
-          "key": "DA_Jazz19",
-          "style": 2,
-          "numUnits": 3
+          "key": "DA_IonicSpark19",
+          "style": 1,
+          "numUnits": 4
         },
         {
-          "key": "DA_IonicSpark19",
+          "key": "DA_Frontman19",
           "style": 1,
           "numUnits": 3
         },
         {
-          "key": "DA_Frontman19",
+          "key": "DA_Jazz19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Juggernaut19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Hitmaker19",
           "style": 1,
           "numUnits": 2
         },
         {
           "key": "DA_Illbeats19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Arcanist19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Encore19",
+          "style": 0,
+          "numUnits": 1
+        }
+      ],
+      "tips": "官方没有 7 人口的阵容，由 6 人口和 9 人口的阵容推算"
+    },
+    "level8": {
+      "champions": [
+        {
+          "name": "加里奥",
+          "isCore": false,
+          "position": "R1_C2"
+        },
+        {
+          "name": "布隆",
+          "isCore": false,
+          "position": "R1_C4"
+        },
+        {
+          "name": "安妮",
+          "isCore": false,
+          "position": "R1_C5"
+        },
+        {
+          "name": "金克丝",
+          "isCore": true,
+          "position": "R4_C7"
+        },
+        {
+          "name": "卢锡安",
+          "isCore": false,
+          "position": "R4_C2"
+        },
+        {
+          "name": "希瓦娜",
+          "isCore": true,
+          "position": "R1_C6"
+        },
+        {
+          "name": "梅尔",
+          "isCore": true,
+          "position": "R4_C1"
+        },
+        {
+          "name": "伊莉丝",
+          "isCore": false,
+          "position": "R1_C3"
+        }
+      ],
+      "traits": [
+        {
+          "key": "DA_IonicSpark19",
+          "style": 1,
+          "numUnits": 4
+        },
+        {
+          "key": "DA_Frontman19",
+          "style": 1,
+          "numUnits": 3
+        },
+        {
+          "key": "DA_Jazz19",
           "style": 1,
           "numUnits": 2
         },
@@ -367,23 +496,24 @@
           "numUnits": 2
         },
         {
-          "key": "DA_Encore19",
-          "style": 1,
-          "numUnits": 2
-        },
-        {
           "key": "DA_RnB19",
           "style": 1,
           "numUnits": 1
         },
         {
-          "key": "DA_Mosher19",
+          "key": "DA_Illbeats19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Encore19",
           "style": 0,
           "numUnits": 1
         }
-      ]
+      ],
+      "tips": "官方没有 8 人口的阵容，由 6 人口和 9 人口的阵容推算"
     },
-    "level8": {
+    "level9": {
       "champions": [
         {
           "name": "加里奥",

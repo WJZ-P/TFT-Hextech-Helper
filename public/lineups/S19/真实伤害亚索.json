@@ -143,12 +143,17 @@
         {
           "name": "赛娜",
           "isCore": false,
-          "position": "R1_C4"
+          "position": "R4_C7"
         },
         {
           "name": "凯南",
           "isCore": false,
-          "position": "R4_C1"
+          "position": "R1_C3"
+        },
+        {
+          "name": "艾克",
+          "isCore": false,
+          "position": "R1_C2"
         },
         {
           "name": "奇亚娜",
@@ -160,7 +165,7 @@
         {
           "key": "DA_TrueDamage19",
           "style": 1,
-          "numUnits": 3
+          "numUnits": 4
         },
         {
           "key": "DA_Hitmaker19",
@@ -173,12 +178,253 @@
           "numUnits": 1
         },
         {
+          "key": "DA_Juggernaut19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Prodigy19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
           "key": "DA_Renegade19",
           "style": 0,
           "numUnits": 1
         }
       ],
-      "tips": "前期过渡阵容"
+      "tips": "官方没有 4 人口的阵容，由 3 人口和 8 人口的阵容推算"
+    },
+    "level5": {
+      "champions": [
+        {
+          "name": "赛娜",
+          "isCore": false,
+          "position": "R4_C7"
+        },
+        {
+          "name": "凯南",
+          "isCore": false,
+          "position": "R1_C3"
+        },
+        {
+          "name": "艾克",
+          "isCore": false,
+          "position": "R1_C2"
+        },
+        {
+          "name": "亚索",
+          "isCore": true,
+          "position": "R1_C5"
+        },
+        {
+          "name": "奇亚娜",
+          "isCore": false,
+          "position": "R4_C2"
+        }
+      ],
+      "traits": [
+        {
+          "key": "DA_TrueDamage19",
+          "style": 2,
+          "numUnits": 5
+        },
+        {
+          "key": "DA_Hitmaker19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Bodyguard19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Juggernaut19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Prodigy19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Mosher19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Renegade19",
+          "style": 0,
+          "numUnits": 1
+        }
+      ],
+      "tips": "官方没有 5 人口的阵容，由 3 人口和 8 人口的阵容推算"
+    },
+    "level6": {
+      "champions": [
+        {
+          "name": "赛娜",
+          "isCore": false,
+          "position": "R4_C7"
+        },
+        {
+          "name": "凯南",
+          "isCore": false,
+          "position": "R1_C3"
+        },
+        {
+          "name": "艾克",
+          "isCore": false,
+          "position": "R1_C2"
+        },
+        {
+          "name": "亚索",
+          "isCore": true,
+          "position": "R1_C5"
+        },
+        {
+          "name": "约里克",
+          "isCore": false,
+          "position": "R1_C1"
+        },
+        {
+          "name": "奇亚娜",
+          "isCore": false,
+          "position": "R4_C2"
+        }
+      ],
+      "traits": [
+        {
+          "key": "DA_TrueDamage19",
+          "style": 2,
+          "numUnits": 5
+        },
+        {
+          "key": "DA_Juggernaut19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Hitmaker19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Bodyguard19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Prodigy19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Mosher19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Pentakill19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Renegade19",
+          "style": 0,
+          "numUnits": 1
+        }
+      ],
+      "tips": "官方没有 6 人口的阵容，由 3 人口和 8 人口的阵容推算"
+    },
+    "level7": {
+      "champions": [
+        {
+          "name": "赛娜",
+          "isCore": false,
+          "position": "R4_C7"
+        },
+        {
+          "name": "凯南",
+          "isCore": false,
+          "position": "R1_C3"
+        },
+        {
+          "name": "艾克",
+          "isCore": false,
+          "position": "R1_C2"
+        },
+        {
+          "name": "亚索",
+          "isCore": true,
+          "position": "R1_C5"
+        },
+        {
+          "name": "约里克",
+          "isCore": false,
+          "position": "R1_C1"
+        },
+        {
+          "name": "永恩",
+          "isCore": false,
+          "position": "R1_C4"
+        },
+        {
+          "name": "奇亚娜",
+          "isCore": false,
+          "position": "R4_C2"
+        }
+      ],
+      "traits": [
+        {
+          "key": "DA_TrueDamage19",
+          "style": 2,
+          "numUnits": 5
+        },
+        {
+          "key": "DA_Juggernaut19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Mosher19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Heartsteel19",
+          "style": 1,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Hitmaker19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Bodyguard19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Prodigy19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Pentakill19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Renegade19",
+          "style": 0,
+          "numUnits": 1
+        }
+      ],
+      "tips": "官方没有 7 人口的阵容，由 3 人口和 8 人口的阵容推算"
     },
     "level8": {
       "champions": [

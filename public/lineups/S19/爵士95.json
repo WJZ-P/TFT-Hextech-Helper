@@ -146,6 +146,58 @@
     ]
   },
   "stages": {
+    "level4": {
+      "champions": [
+        {
+          "name": "可酷伯",
+          "isCore": false,
+          "position": "R1_C5"
+        },
+        {
+          "name": "伊莉丝",
+          "isCore": false,
+          "position": "R1_C7"
+        },
+        {
+          "name": "吉格斯",
+          "isCore": false,
+          "position": "R4_C6"
+        },
+        {
+          "name": "芸阿娜",
+          "isCore": false,
+          "position": "R4_C7"
+        }
+      ],
+      "traits": [
+        {
+          "key": "DA_GlitterBomb19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Frontman19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Swiftstriker19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_IonicSpark19",
+          "style": 0,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Arcanist19",
+          "style": 0,
+          "numUnits": 1
+        }
+      ],
+      "tips": "官方没有 4 人口的阵容，由 5 人口的阵容推算"
+    },
     "level5": {
       "champions": [
         {
@@ -207,6 +259,180 @@
         }
       ],
       "tips": "前期过渡阵容"
+    },
+    "level6": {
+      "champions": [
+        {
+          "name": "安妮",
+          "isCore": false,
+          "position": "R1_C6"
+        },
+        {
+          "name": "伊莉丝",
+          "isCore": false,
+          "position": "R1_C7"
+        },
+        {
+          "name": "吉格斯",
+          "isCore": false,
+          "position": "R4_C6"
+        },
+        {
+          "name": "芸阿娜",
+          "isCore": false,
+          "position": "R4_C7"
+        },
+        {
+          "name": "卢锡安",
+          "isCore": false,
+          "position": "R4_C3"
+        },
+        {
+          "name": "可酷伯",
+          "isCore": false,
+          "position": "R1_C5"
+        }
+      ],
+      "traits": [
+        {
+          "key": "DA_IonicSpark19",
+          "style": 1,
+          "numUnits": 3
+        },
+        {
+          "key": "DA_Arcanist19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Frontman19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_GlitterBomb19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Swiftstriker19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Juggernaut19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Jazz19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Hitmaker19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Encore19",
+          "style": 0,
+          "numUnits": 1
+        }
+      ],
+      "tips": "官方没有 6 人口的阵容，由 5 人口和 8 人口的阵容推算"
+    },
+    "level7": {
+      "champions": [
+        {
+          "name": "安妮",
+          "isCore": false,
+          "position": "R1_C6"
+        },
+        {
+          "name": "伊莉丝",
+          "isCore": false,
+          "position": "R1_C7"
+        },
+        {
+          "name": "吉格斯",
+          "isCore": false,
+          "position": "R4_C6"
+        },
+        {
+          "name": "芸阿娜",
+          "isCore": false,
+          "position": "R4_C7"
+        },
+        {
+          "name": "卢锡安",
+          "isCore": false,
+          "position": "R4_C3"
+        },
+        {
+          "name": "伊泽瑞尔",
+          "isCore": false,
+          "position": "R4_C4"
+        },
+        {
+          "name": "可酷伯",
+          "isCore": false,
+          "position": "R1_C5"
+        }
+      ],
+      "traits": [
+        {
+          "key": "DA_IonicSpark19",
+          "style": 1,
+          "numUnits": 3
+        },
+        {
+          "key": "DA_Arcanist19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Frontman19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_GlitterBomb19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Swiftstriker19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Encore19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Heartsteel19",
+          "style": 1,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Juggernaut19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Jazz19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Hitmaker19",
+          "style": 0,
+          "numUnits": 1
+        }
+      ],
+      "tips": "官方没有 7 人口的阵容，由 5 人口和 8 人口的阵容推算"
     },
     "level8": {
       "champions": [

@@ -151,6 +151,63 @@
     ]
   },
   "stages": {
+    "level4": {
+      "champions": [
+        {
+          "name": "古拉加斯",
+          "isCore": false,
+          "position": "R1_C3"
+        },
+        {
+          "name": "莉莉娅",
+          "isCore": false,
+          "position": "R1_C4"
+        },
+        {
+          "name": "妮蔻",
+          "isCore": false,
+          "position": "R4_C1"
+        },
+        {
+          "name": "玛尔扎哈",
+          "isCore": false,
+          "position": "R4_C2"
+        }
+      ],
+      "traits": [
+        {
+          "key": "DA_KDA19",
+          "style": 1,
+          "numUnits": 3
+        },
+        {
+          "key": "DA_Prodigy19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Malzahar19_UniqueTrait",
+          "style": 1,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Juggernaut19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Bodyguard19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Encore19",
+          "style": 0,
+          "numUnits": 1
+        }
+      ],
+      "tips": "官方没有 4 人口的阵容，由 5 人口的阵容推算"
+    },
     "level5": {
       "champions": [
         {
@@ -217,6 +274,180 @@
         }
       ],
       "tips": "前期过渡阵容"
+    },
+    "level6": {
+      "champions": [
+        {
+          "name": "卢锡安",
+          "isCore": false,
+          "position": "R4_C1"
+        },
+        {
+          "name": "古拉加斯",
+          "isCore": false,
+          "position": "R1_C3"
+        },
+        {
+          "name": "莉莉娅",
+          "isCore": false,
+          "position": "R1_C4"
+        },
+        {
+          "name": "艾克",
+          "isCore": false,
+          "position": "R1_C5"
+        },
+        {
+          "name": "妮蔻",
+          "isCore": false,
+          "position": "R4_C2"
+        },
+        {
+          "name": "玛尔扎哈",
+          "isCore": false,
+          "position": "R4_C3"
+        }
+      ],
+      "traits": [
+        {
+          "key": "DA_Prodigy19",
+          "style": 2,
+          "numUnits": 3
+        },
+        {
+          "key": "DA_KDA19",
+          "style": 1,
+          "numUnits": 3
+        },
+        {
+          "key": "DA_Encore19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Juggernaut19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Malzahar19_UniqueTrait",
+          "style": 1,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Jazz19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Hitmaker19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Bodyguard19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_TrueDamage19",
+          "style": 0,
+          "numUnits": 1
+        }
+      ],
+      "tips": "官方没有 6 人口的阵容，由 5 人口和 8 人口的阵容推算"
+    },
+    "level7": {
+      "champions": [
+        {
+          "name": "卢锡安",
+          "isCore": false,
+          "position": "R4_C1"
+        },
+        {
+          "name": "奎桑提",
+          "isCore": false,
+          "position": "R1_C1"
+        },
+        {
+          "name": "古拉加斯",
+          "isCore": false,
+          "position": "R1_C3"
+        },
+        {
+          "name": "莉莉娅",
+          "isCore": false,
+          "position": "R1_C4"
+        },
+        {
+          "name": "艾克",
+          "isCore": false,
+          "position": "R1_C5"
+        },
+        {
+          "name": "妮蔻",
+          "isCore": false,
+          "position": "R4_C2"
+        },
+        {
+          "name": "玛尔扎哈",
+          "isCore": false,
+          "position": "R4_C3"
+        }
+      ],
+      "traits": [
+        {
+          "key": "DA_Prodigy19",
+          "style": 2,
+          "numUnits": 3
+        },
+        {
+          "key": "DA_KDA19",
+          "style": 1,
+          "numUnits": 3
+        },
+        {
+          "key": "DA_Encore19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Bodyguard19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Juggernaut19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Heartsteel19",
+          "style": 1,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Malzahar19_UniqueTrait",
+          "style": 1,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Jazz19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Hitmaker19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_TrueDamage19",
+          "style": 0,
+          "numUnits": 1
+        }
+      ],
+      "tips": "官方没有 7 人口的阵容，由 5 人口和 8 人口的阵容推算"
     },
     "level8": {
       "champions": [

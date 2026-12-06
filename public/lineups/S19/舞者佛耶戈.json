@@ -124,6 +124,68 @@
     ]
   },
   "stages": {
+    "level4": {
+      "champions": [
+        {
+          "name": "凯隐",
+          "isCore": false,
+          "position": "R1_C1"
+        },
+        {
+          "name": "奥拉夫",
+          "isCore": false,
+          "position": "R1_C3"
+        },
+        {
+          "name": "塔里克",
+          "isCore": false,
+          "position": "R1_C4"
+        },
+        {
+          "name": "纳尔",
+          "isCore": false,
+          "position": "R4_C1"
+        }
+      ],
+      "traits": [
+        {
+          "key": "DA_Juggernaut19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Heartsteel19",
+          "style": 1,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Pentakill19",
+          "style": 0,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Mosher19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_DemonVision19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_OceanSong19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Trickshot19",
+          "style": 0,
+          "numUnits": 1
+        }
+      ],
+      "tips": "官方没有 4 人口的阵容，由 5 人口的阵容推算"
+    },
     "level5": {
       "champions": [
         {
@@ -195,6 +257,88 @@
         }
       ],
       "tips": "前期过渡阵容"
+    },
+    "level6": {
+      "champions": [
+        {
+          "name": "凯隐",
+          "isCore": false,
+          "position": "R4_C5"
+        },
+        {
+          "name": "佛耶戈",
+          "isCore": true,
+          "position": "R4_C1"
+        },
+        {
+          "name": "卡特琳娜",
+          "isCore": false,
+          "position": "R4_C6"
+        },
+        {
+          "name": "奥拉夫",
+          "isCore": false,
+          "position": "R1_C3"
+        },
+        {
+          "name": "塔里克",
+          "isCore": false,
+          "position": "R1_C4"
+        },
+        {
+          "name": "纳尔",
+          "isCore": false,
+          "position": "R4_C2"
+        }
+      ],
+      "traits": [
+        {
+          "key": "DA_Mosher19",
+          "style": 1,
+          "numUnits": 3
+        },
+        {
+          "key": "DA_Pentakill19",
+          "style": 1,
+          "numUnits": 3
+        },
+        {
+          "key": "DA_Juggernaut19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Heartsteel19",
+          "style": 1,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Choreographer19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Virtuosos19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_DemonVision19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_OceanSong19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Trickshot19",
+          "style": 0,
+          "numUnits": 1
+        }
+      ],
+      "tips": "官方没有 6 人口的阵容，由 5 人口和 7 人口的阵容推算"
     },
     "level7": {
       "champions": [

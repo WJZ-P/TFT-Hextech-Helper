@@ -125,6 +125,68 @@
     ]
   },
   "stages": {
+    "level4": {
+      "champions": [
+        {
+          "name": "伊莉丝",
+          "isCore": false,
+          "position": "R1_C5"
+        },
+        {
+          "name": "安妮",
+          "isCore": false,
+          "position": "R1_C6"
+        },
+        {
+          "name": "妮蔻",
+          "isCore": false,
+          "position": "R4_C6"
+        },
+        {
+          "name": "拉克丝",
+          "isCore": false,
+          "position": "R4_C7"
+        }
+      ],
+      "traits": [
+        {
+          "key": "DA_IonicSpark19",
+          "style": 1,
+          "numUnits": 3
+        },
+        {
+          "key": "DA_Prodigy19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Frontman19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Arcanist19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Juggernaut19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_KDA19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Encore19",
+          "style": 0,
+          "numUnits": 1
+        }
+      ],
+      "tips": "官方没有 4 人口的阵容，由 5 人口的阵容推算"
+    },
     "level5": {
       "champions": [
         {
@@ -196,6 +258,88 @@
         }
       ],
       "tips": "前期过渡阵容"
+    },
+    "level6": {
+      "champions": [
+        {
+          "name": "伊莉丝",
+          "isCore": false,
+          "position": "R1_C4"
+        },
+        {
+          "name": "安妮",
+          "isCore": false,
+          "position": "R1_C5"
+        },
+        {
+          "name": "斯维因",
+          "isCore": false,
+          "position": "R1_C7"
+        },
+        {
+          "name": "妮蔻",
+          "isCore": false,
+          "position": "R4_C6"
+        },
+        {
+          "name": "拉克丝",
+          "isCore": false,
+          "position": "R4_C7"
+        },
+        {
+          "name": "奥拉夫",
+          "isCore": false,
+          "position": "R1_C3"
+        }
+      ],
+      "traits": [
+        {
+          "key": "DA_IonicSpark19",
+          "style": 1,
+          "numUnits": 3
+        },
+        {
+          "key": "DA_Frontman19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Arcanist19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Juggernaut19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Prodigy19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_DemonVision19",
+          "style": 0,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_KDA19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Encore19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Pentakill19",
+          "style": 0,
+          "numUnits": 1
+        }
+      ],
+      "tips": "官方没有 6 人口的阵容，由 5 人口和 7 人口的阵容推算"
     },
     "level7": {
       "champions": [

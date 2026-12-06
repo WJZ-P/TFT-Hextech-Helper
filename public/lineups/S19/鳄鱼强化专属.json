@@ -118,6 +118,120 @@
     ]
   },
   "stages": {
+    "level4": {
+      "champions": [
+        {
+          "name": "雷克顿",
+          "isCore": true,
+          "position": "R3_C1"
+        },
+        {
+          "name": "佐伊",
+          "isCore": false,
+          "position": "R3_C3"
+        },
+        {
+          "name": "塔里克",
+          "isCore": false,
+          "position": "R3_C5"
+        },
+        {
+          "name": "艾希",
+          "isCore": true,
+          "position": "R4_C1"
+        }
+      ],
+      "traits": [
+        {
+          "key": "DA_OceanSong19",
+          "style": 1,
+          "numUnits": 4
+        },
+        {
+          "key": "DA_Frontman19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Arcanist19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Juggernaut19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Swiftstriker19",
+          "style": 0,
+          "numUnits": 1
+        }
+      ],
+      "tips": "官方没有 4 人口的阵容，由 6 人口的阵容推算"
+    },
+    "level5": {
+      "champions": [
+        {
+          "name": "俄洛伊",
+          "isCore": false,
+          "position": "R1_C4"
+        },
+        {
+          "name": "雷克顿",
+          "isCore": true,
+          "position": "R3_C1"
+        },
+        {
+          "name": "佐伊",
+          "isCore": false,
+          "position": "R3_C3"
+        },
+        {
+          "name": "塔里克",
+          "isCore": false,
+          "position": "R3_C5"
+        },
+        {
+          "name": "艾希",
+          "isCore": true,
+          "position": "R4_C1"
+        }
+      ],
+      "traits": [
+        {
+          "key": "DA_OceanSong19",
+          "style": 1,
+          "numUnits": 4
+        },
+        {
+          "key": "DA_Frontman19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Illbeats19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Arcanist19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Juggernaut19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Swiftstriker19",
+          "style": 0,
+          "numUnits": 1
+        }
+      ],
+      "tips": "官方没有 5 人口的阵容，由 6 人口的阵容推算"
+    },
     "level6": {
       "champions": [
         {
@@ -189,6 +303,83 @@
         }
       ],
       "tips": "前期过渡阵容"
+    },
+    "level7": {
+      "champions": [
+        {
+          "name": "俄洛伊",
+          "isCore": false,
+          "position": "R2_C3"
+        },
+        {
+          "name": "雷克顿",
+          "isCore": true,
+          "position": "R3_C3"
+        },
+        {
+          "name": "佐伊",
+          "isCore": false,
+          "position": "R3_C4"
+        },
+        {
+          "name": "塔里克",
+          "isCore": false,
+          "position": "R3_C5"
+        },
+        {
+          "name": "艾希",
+          "isCore": true,
+          "position": "R4_C1"
+        },
+        {
+          "name": "扎克",
+          "isCore": true,
+          "position": "R1_C4"
+        },
+        {
+          "name": "辛德拉",
+          "isCore": false,
+          "position": "R4_C2"
+        }
+      ],
+      "traits": [
+        {
+          "key": "DA_OceanSong19",
+          "style": 2,
+          "numUnits": 6
+        },
+        {
+          "key": "DA_Frontman19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Juggernaut19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Illbeats19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Arcanist19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Swiftstriker19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Choreographer19",
+          "style": 0,
+          "numUnits": 1
+        }
+      ],
+      "tips": "官方没有 7 人口的阵容，由 6 人口和 8 人口的阵容推算"
     },
     "level8": {
       "champions": [

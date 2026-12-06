@@ -128,6 +128,63 @@
     ]
   },
   "stages": {
+    "level4": {
+      "champions": [
+        {
+          "name": "可酷伯",
+          "isCore": true,
+          "position": "R1_C4"
+        },
+        {
+          "name": "吉格斯",
+          "isCore": true,
+          "position": "R4_C1"
+        },
+        {
+          "name": "崔丝塔娜",
+          "isCore": false,
+          "position": "R4_C5"
+        },
+        {
+          "name": "萨勒芬妮",
+          "isCore": false,
+          "position": "R4_C7"
+        }
+      ],
+      "traits": [
+        {
+          "key": "DA_GlitterBomb19",
+          "style": 2,
+          "numUnits": 3
+        },
+        {
+          "key": "DA_Seraphine19_IndieTrait",
+          "style": 1,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Frontman19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Arcanist19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Swiftstriker19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Hitmaker19",
+          "style": 0,
+          "numUnits": 1
+        }
+      ],
+      "tips": "官方没有 4 人口的阵容，由 5 人口的阵容推算"
+    },
     "level5": {
       "champions": [
         {
@@ -272,7 +329,7 @@
       ],
       "tips": "中期过渡阵容"
     },
-    "level9": {
+    "level7": {
       "champions": [
         {
           "name": "可酷伯",
@@ -280,34 +337,9 @@
           "position": "R1_C4"
         },
         {
-          "name": "努努和威朗普",
-          "isCore": false,
-          "position": "R2_C4"
-        },
-        {
-          "name": "弗拉基米尔",
-          "isCore": false,
-          "position": "R3_C2"
-        },
-        {
-          "name": "盖伦",
-          "isCore": false,
-          "position": "R3_C6"
-        },
-        {
           "name": "吉格斯",
           "isCore": true,
           "position": "R4_C1"
-        },
-        {
-          "name": "璐璐",
-          "isCore": false,
-          "position": "R4_C2"
-        },
-        {
-          "name": "提莫",
-          "isCore": false,
-          "position": "R4_C4"
         },
         {
           "name": "崔丝塔娜",
@@ -315,16 +347,31 @@
           "position": "R4_C6"
         },
         {
+          "name": "璐璐",
+          "isCore": false,
+          "position": "R4_C2"
+        },
+        {
           "name": "萨勒芬妮",
           "isCore": false,
           "position": "R4_C7"
+        },
+        {
+          "name": "盖伦",
+          "isCore": false,
+          "position": "R3_C6"
+        },
+        {
+          "name": "斯维因",
+          "isCore": false,
+          "position": "R2_C3"
         }
       ],
       "traits": [
         {
           "key": "DA_GlitterBomb19",
-          "style": 4,
-          "numUnits": 5
+          "style": 3,
+          "numUnits": 4
         },
         {
           "key": "DA_Frontman19",
@@ -342,28 +389,13 @@
           "numUnits": 2
         },
         {
-          "key": "DA_Nunu19_UniqueTrait",
+          "key": "DA_Seraphine19_IndieTrait",
           "style": 1,
           "numUnits": 1
         },
         {
           "key": "DA_Garen19_UniqueTrait",
           "style": 1,
-          "numUnits": 1
-        },
-        {
-          "key": "DA_Teemo19_UniqueTrait",
-          "style": 1,
-          "numUnits": 1
-        },
-        {
-          "key": "DA_Seraphine19_IndieTrait",
-          "style": 1,
-          "numUnits": 1
-        },
-        {
-          "key": "DA_Virtuosos19",
-          "style": 0,
           "numUnits": 1
         },
         {
@@ -375,10 +407,113 @@
           "key": "DA_Hitmaker19",
           "style": 0,
           "numUnits": 1
+        },
+        {
+          "key": "DA_DemonVision19",
+          "style": 0,
+          "numUnits": 1
         }
-      ]
+      ],
+      "tips": "官方没有 7 人口的阵容，由 6 人口和 9 人口的阵容推算"
     },
     "level8": {
+      "champions": [
+        {
+          "name": "可酷伯",
+          "isCore": true,
+          "position": "R1_C4"
+        },
+        {
+          "name": "吉格斯",
+          "isCore": true,
+          "position": "R4_C1"
+        },
+        {
+          "name": "崔丝塔娜",
+          "isCore": false,
+          "position": "R4_C6"
+        },
+        {
+          "name": "璐璐",
+          "isCore": false,
+          "position": "R4_C2"
+        },
+        {
+          "name": "萨勒芬妮",
+          "isCore": false,
+          "position": "R4_C7"
+        },
+        {
+          "name": "盖伦",
+          "isCore": false,
+          "position": "R3_C6"
+        },
+        {
+          "name": "努努和威朗普",
+          "isCore": false,
+          "position": "R2_C4"
+        },
+        {
+          "name": "斯维因",
+          "isCore": false,
+          "position": "R2_C3"
+        }
+      ],
+      "traits": [
+        {
+          "key": "DA_GlitterBomb19",
+          "style": 3,
+          "numUnits": 4
+        },
+        {
+          "key": "DA_Frontman19",
+          "style": 1,
+          "numUnits": 3
+        },
+        {
+          "key": "DA_Arcanist19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Choreographer19",
+          "style": 1,
+          "numUnits": 2
+        },
+        {
+          "key": "DA_Seraphine19_IndieTrait",
+          "style": 1,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Garen19_UniqueTrait",
+          "style": 1,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Nunu19_UniqueTrait",
+          "style": 1,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Swiftstriker19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_Hitmaker19",
+          "style": 0,
+          "numUnits": 1
+        },
+        {
+          "key": "DA_DemonVision19",
+          "style": 0,
+          "numUnits": 1
+        }
+      ],
+      "tips": "官方没有 8 人口的阵容，由 6 人口和 9 人口的阵容推算"
+    },
+    "level9": {
       "champions": [
         {
           "name": "可酷伯",

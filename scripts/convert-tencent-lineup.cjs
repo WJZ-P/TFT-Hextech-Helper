@@ -17,7 +17,8 @@
  *   - 站位："行,列" → R{行}_C{列}（R1 是前排）
  *   - isCore：主 C，或者带装备的棋子
  *   - starTarget：标了三星的为 3；核心棋子和 3 费及以下的为 2（7 费为 1）；其余为 1
- *   - stages：前期 / 中期 / 成型各一档，人口小于 4 的归到 level4；没有 level8 时（必填）用成型阵容
+ *   - stages：4 级到成型人口每一级都有。官方只给前期 / 中期 / 成型三档，中间的人口由相邻两档推算（见 deriveUnits）；
+ *     成型人口不到 8 时，level8（必填）用成型阵容
  *   - 羁绊：按棋子表统计人数，style 为激活到第几档（0 表示没激活）
  *   - 原始数据去掉作者信息后保存到 public/resources/assets/阵容搭配/<赛季>/lineup_detail_total.json
  *
@@ -76,6 +77,52 @@ function loadTableKeys(file, constName) {
     if (start < 0) throw new Error(`${file} 中没有 ${constName}`);
     const end = text.indexOf('satisfies', start);
     return new Set([...text.slice(start, end).matchAll(/^\s*"([^"]+)":\s*\{/gm)].map(m => m[1]));
+}
+
+/**
+ * 推算官方没给的某个人口的阵容
+ * @description 有更低人口的阵容时：保留它的棋子，再从更高人口的阵容里补，先补便宜的（前期更容易拿到）；
+ *              没有更低人口的阵容时：从更高人口的阵容里去掉棋子，先去掉贵的，同费用先去掉非核心的。
+ *              站位以更高人口的阵容为准；只在更低人口阵容里的棋子保留原站位，被占了就挪到同一排最近的空位
+ * @param level 目标人口
+ * @param lowerUnits 更低人口的阵容（没有时为 undefined）
+ * @param higherUnits 更高人口的阵容
+ */
+function deriveUnits(level, lowerUnits, higherUnits, coreIds, chessByKey) {
+    const price = hero => Number(chessByKey.get(hero.hero_id).price);
+    const core = hero => (coreIds.has(hero.hero_id) ? 1 : 0);
+
+    if (!lowerUnits) {
+        const dropOrder = [...higherUnits].sort((a, b) => price(b) - price(a) || core(a) - core(b));
+        const dropped = new Set(dropOrder.slice(0, Math.max(0, higherUnits.length - level)));
+        return higherUnits.filter(hero => !dropped.has(hero));
+    }
+
+    const higherById = new Map(higherUnits.map(hero => [hero.hero_id, hero]));
+    const kept = lowerUnits.slice(0, level);
+    const keptIds = new Set(kept.map(hero => hero.hero_id));
+    const added = higherUnits
+        .filter(hero => !keptIds.has(hero.hero_id))
+        .sort((a, b) => price(a) - price(b) || core(b) - core(a))
+        .slice(0, Math.max(0, level - kept.length));
+
+    // 更高人口阵容里有的棋子用那边的站位
+    const result = [...kept.map(hero => higherById.get(hero.hero_id) ?? hero), ...added];
+    const taken = new Set();
+    const placed = [];
+    for (const hero of [...result.filter(h => higherById.has(h.hero_id)), ...result.filter(h => !higherById.has(h.hero_id))]) {
+        let location = hero.location;
+        if (taken.has(location)) {
+            const [row, column] = location.split(',').map(Number);
+            const free = [1, 2, 3, 4, 5, 6, 7]
+                .filter(c => !taken.has(`${row},${c}`))
+                .sort((a, b) => Math.abs(a - column) - Math.abs(b - column))[0];
+            if (free) location = `${row},${free}`;
+        }
+        taken.add(location);
+        placed.push({ ...hero, location });
+    }
+    return placed;
 }
 
 async function main() {
@@ -183,14 +230,31 @@ async function main() {
             ...(tips ? { tips } : {}),
         });
 
-        const stages = {};
-        const addStage = (level, units, tips) => {
-            if (units.length === 0) return;
-            stages[`level${Math.min(10, Math.max(4, Number(level) || 8))}`] = toStage(units, tips);
+        // 官方给的三档：人口 → 棋子。人口相同时后面的覆盖前面的（成型阵容优先）
+        const anchors = new Map();
+        const addAnchor = (level, units, tips) => {
+            if (units.length > 0) anchors.set(Math.min(10, Math.max(1, Number(level) || 8)), { units, tips });
         };
-        addStage(detail.needLevel_early, unitsOf(detail.y21_early_heros), '前期过渡阵容');
-        addStage(detail.needLevel_middle, unitsOf(detail.y21_metaphase_heros), '中期过渡阵容');
-        addStage(detail.needLevel, finalUnits);
+        addAnchor(detail.needLevel_early, unitsOf(detail.y21_early_heros), '前期过渡阵容');
+        addAnchor(detail.needLevel_middle, unitsOf(detail.y21_metaphase_heros), '中期过渡阵容');
+        addAnchor(detail.needLevel, finalUnits);
+        const anchorLevels = [...anchors.keys()].sort((a, b) => a - b);
+        const topLevel = anchorLevels[anchorLevels.length - 1];
+
+        // 4 级到成型人口之间，官方没给的每一级都推算出来
+        const stages = {};
+        for (let level = 4; level <= topLevel; level++) {
+            if (anchors.has(level)) {
+                stages[`level${level}`] = toStage(anchors.get(level).units, anchors.get(level).tips);
+                continue;
+            }
+            const lower = anchorLevels.filter(l => l < level).pop();
+            const higher = anchorLevels.find(l => l > level);
+            const units = deriveUnits(level, lower && anchors.get(lower).units, anchors.get(higher).units, coreIds, chessByKey);
+            stages[`level${level}`] = toStage(units, lower
+                ? `官方没有 ${level} 人口的阵容，由 ${lower} 人口和 ${higher} 人口的阵容推算`
+                : `官方没有 ${level} 人口的阵容，由 ${higher} 人口的阵容推算`);
+        }
         if (!stages.level8) stages.level8 = toStage(finalUnits);
 
         const file = `${name.replace(/[\\/:*?"<>|]/g, '_')}.json`;
