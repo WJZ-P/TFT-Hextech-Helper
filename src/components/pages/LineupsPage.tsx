@@ -118,21 +118,25 @@ const TRAIT_ICON_BASE = 'https://game.gtimg.cn/images/lol/act/img/tft';
  * 英雄原画 API 基础 URL
  * 将 {chessId} 替换为英雄的 chessId 即可获取原画
  */
-// S18 在 tftstore 下没有原画（s18/624x318 返回 404），原画打包在本地，见 S18_SPLASH_ART；
+// S18 在 tftstore 下没有原画（s18/624x318 返回 404），原画打包在本地，见 LOCAL_SPLASH_ART；
 // 这里的头像地址只在本地缺图时兜底
 const SPLASH_ART_BASE_S18 = AVATAR_URL_BASE;
-// S19 在 tftstore 下同样没有原画，本地原画也还没有生成，先用头像
+// S19 在 tftstore 下同样没有原画，原画打包在本地，头像只在缺图时兜底
 const SPLASH_ART_BASE_S19 = AVATAR_URL_BASE;
 
+/** 把 import.meta.glob 的结果整理成 { chessId: 图片地址 } */
+const toSplashArtMap = (files: Record<string, string>): Record<string, string> =>
+    Object.fromEntries(Object.entries(files).map(([file, url]) => [file.replace(/^.*\/(\d+)\.webp$/, '$1'), url]));
+
 /**
- * S18 英雄原画（key 为 chessId）
- * 由 scripts/generate_s18_splash_art.cjs 从 CommunityDragon 解包原画生成，624x312 webp
+ * 打包在本地的英雄原画（按赛季，key 为 chessId）
+ * - S18：scripts/generate_s18_splash_art.cjs 从 CommunityDragon 解包原画生成，624x312
+ * - S19：scripts/generate_s19_splash_art.cjs 从 Riot Data Dragon 下载，256x152（目前能拿到的最大尺寸）
  */
-const S18_SPLASH_ART: Record<string, string> = Object.fromEntries(
-    Object.entries(
-        import.meta.glob('../../assets/splash/s18/*.webp', { eager: true, import: 'default' }) as Record<string, string>
-    ).map(([file, url]) => [file.replace(/^.*\/(\d+)\.webp$/, '$1'), url])
-);
+const LOCAL_SPLASH_ART: Partial<Record<SeasonTab, Record<string, string>>> = {
+    S18: toSplashArtMap(import.meta.glob('../../assets/splash/s18/*.webp', { eager: true, import: 'default' }) as Record<string, string>),
+    S19: toSplashArtMap(import.meta.glob('../../assets/splash/s19/*.webp', { eager: true, import: 'default' }) as Record<string, string>),
+};
 const SPLASH_ART_BASE_S17 = 'https://game.gtimg.cn/images/lol/tftstore/s17/624x318/{chessId}.jpg';
 const SPLASH_ART_BASE_S16 = 'https://game.gtimg.cn/images/lol/tftstore/s16/624x318/{chessId}.jpg';
 const SPLASH_ART_BASE_S4 = 'https://game.gtimg.cn/images/lol/tftstore/s4/624x318/{chessId}.jpg';
@@ -1579,9 +1583,10 @@ const getSplashArtUrl = (cnName: string, season: SeasonTab): string => {
         console.warn(`未找到英雄 "${cnName}" 的原画数据 (${season})`);
         return '';
     }
-    // S18 的原画打包在本地（见 S18_SPLASH_ART），缺图时才退回到按 chessId 拼的地址
-    if (season === 'S18' && S18_SPLASH_ART[chessItem.chessId]) {
-        return S18_SPLASH_ART[chessItem.chessId];
+    // S18、S19 的原画打包在本地（见 LOCAL_SPLASH_ART），缺图时才退回到按 chessId 拼的地址
+    const localSplash = LOCAL_SPLASH_ART[season]?.[chessItem.chessId];
+    if (localSplash) {
+        return localSplash;
     }
     const baseUrl = getSplashArtBase(season);
     return baseUrl.replace('{chessId}', chessItem.chessId);
