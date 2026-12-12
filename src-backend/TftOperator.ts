@@ -488,7 +488,16 @@ class TftOperator {
              */
             const recognizeStageText = async (region: Region): Promise<string> => {
                 const rawPng = await screenCapture.captureRegionAsPng(region, false);
-                return await ocrService.recognize(rawPng, OcrWorkerType.GAME_STAGE);
+                const text = await ocrService.recognize(rawPng, OcrWorkerType.GAME_STAGE);
+                if (parseStageStringToEnum(text) !== GameStageType.UNKNOWN) return text;
+
+                // OCR 没读出合法的阶段，用数字模板兜底
+                const matched = await this.matchStageTextByTemplate(region);
+                if (matched) {
+                    logger.debug(`[TftOperator] 阶段 OCR 读到 "${text.trim()}"，模板匹配读到 ${matched}`);
+                    return matched;
+                }
+                return text;
             };
 
             // 从设置中获取当前游戏模式，根据模式选择识别策略
@@ -1822,6 +1831,23 @@ class TftOperator {
         await mouseController.clickAt(surrenderConfirmButtonPoint, MouseButtonType.LEFT);
         logger.info("[TftOperator] 已确认投降");
         return true;
+    }
+
+    /**
+     * 用数字模板读某个区域里的阶段文字
+     * @param region 阶段文字区域 (绝对坐标)
+     * @returns 阶段文字，如 "2-1"；读不到为 null
+     */
+    private async matchStageTextByTemplate(region: Region): Promise<string | null> {
+        if (!templateLoader.isReady()) return null;
+
+        const mat = await screenCapture.captureRegionAsMat(region);
+        try {
+            cv.cvtColor(mat, mat, cv.COLOR_RGB2GRAY);
+            return templateMatcher.matchStageText(mat);
+        } finally {
+            mat.delete();
+        }
     }
 
     /**

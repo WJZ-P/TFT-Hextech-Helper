@@ -33,6 +33,11 @@ const MATCH_THRESHOLDS = {
      * 蓝球里的漩涡是动的：棋盘最远端的小球 0.68，靠近备战席的大球只有 0.52，所以蓝球的阈值压到 0.50
      */
     LOOT_ORB: { normal: 0.75, blue: 0.50, gold: 0.65 } satisfies Record<LootOrbType, number>,
+    /**
+     * 顶栏阶段数字的匹配阈值
+     * S18 / S19 截图实测：27 张图的数字全部认对，正确数字的得分最低 0.85（位置和模板差半个像素时）
+     */
+    STAGE_DIGIT: 0.70,
     /** 按钮匹配阈值 (按钮有明显文字特征，阈值设较高) */
     BUTTON: 0.80,
     /**
@@ -52,6 +57,9 @@ const CHAMPION_TEXT_WIDTH_RATIO = { min: 0.8, max: 1.25 } as const;
 
 /** 匹配战利品球时每条横带的高度：带内的球按同一个尺度匹配（带内尺度差约 ±3%） */
 const LOOT_BAND_HEIGHT = 80;
+
+/** 两个阶段数字的中心至少相隔这么多像素（数字宽 4~6 像素），更近的视为同一个位置的重复匹配 */
+const STAGE_DIGIT_MIN_DISTANCE = 4;
 
 /** 二值化图像中视为"文字"的像素阈值 */
 const TEXT_PIXEL_THRESHOLD = 128;
@@ -528,6 +536,53 @@ export class TemplateMatcher {
             resultMat.delete();
             mask.delete();
         }
+    }
+
+    /**
+     * 用数字模板读顶栏的阶段文字（如 "2-1"）
+     * @description OCR 认不出来时的兜底。每个数字模板在图里找匹配位置，同一个位置只留得分最高的数字，
+     *              从左到右正好两个数字才算读到（中间的 "-" 不用认）。
+     *              只有 1~8 的模板，发条鸟的 "x-9"、"x-10" 读不了
+     * @param targetMat 阶段文字区域的灰度图 (单通道)
+     * @returns 阶段文字；读不到为 null
+     */
+    public matchStageText(targetMat: cv.Mat): string | null {
+        const templates = templateLoader.getStageDigitTemplates();
+        if (templates.size === 0) return null;
+
+        const candidates: { digit: string; x: number; score: number }[] = [];
+        for (const [digit, templateMat] of templates) {
+            if (templateMat.rows > targetMat.rows || templateMat.cols > targetMat.cols) continue;
+
+            const resultMat = new cv.Mat();
+            try {
+                cv.matchTemplate(targetMat, templateMat, resultMat, cv.TM_CCOEFF_NORMED);
+                const scores = resultMat.data32F;
+                // 每一列取最高分：数字的上下位置是固定的，只关心它在哪一列
+                for (let x = 0; x < resultMat.cols; x++) {
+                    let best = -1;
+                    for (let y = 0; y < resultMat.rows; y++) {
+                        best = Math.max(best, scores[y * resultMat.cols + x]);
+                    }
+                    if (best >= MATCH_THRESHOLDS.STAGE_DIGIT) {
+                        candidates.push({ digit, x: x + templateMat.cols / 2, score: best });
+                    }
+                }
+            } finally {
+                resultMat.delete();
+            }
+        }
+
+        // 同一个位置只留得分最高的（"1" 会和别的数字的竖笔画有一定相似度）
+        candidates.sort((a, b) => b.score - a.score);
+        const digits: typeof candidates = [];
+        for (const candidate of candidates) {
+            if (digits.every(d => Math.abs(d.x - candidate.x) >= STAGE_DIGIT_MIN_DISTANCE)) digits.push(candidate);
+        }
+        if (digits.length !== 2) return null;
+
+        digits.sort((a, b) => a.x - b.x);
+        return `${digits[0].digit}-${digits[1].digit}`;
     }
 
     /**

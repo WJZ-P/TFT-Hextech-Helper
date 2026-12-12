@@ -50,6 +50,9 @@ export class TemplateLoader {
     /** 星级模板缓存 */
     private starLevelTemplates: Map<string, cv.Mat> = new Map();
 
+    /** 顶栏阶段数字模板（灰度，key 为数字，如 "3"） */
+    private stageDigitTemplates: Map<string, cv.Mat> = new Map();
+
     /** 备战席槽位模板缓存 (RGBA 彩色图，用于空槽检测) */
     private benchSlotTemplates: Map<string, cv.Mat> = new Map();
 
@@ -100,6 +103,10 @@ export class TemplateLoader {
 
     private get equipTemplatePath(): string {
         return path.join(process.env.VITE_PUBLIC || ".", "resources/assets/images/equipment");
+    }
+
+    private get stageDigitTemplatePath(): string {
+        return path.join(process.env.VITE_PUBLIC || ".", "resources/assets/images/stageDigit");
     }
 
     private get starLevelTemplatePath(): string {
@@ -158,6 +165,7 @@ export class TemplateLoader {
             this.loadFightBoardSlotTemplates(),
             this.loadLootOrbTemplates(),
             this.loadButtonTemplates(),
+            this.loadStageDigitTemplates(),
         ]);
 
         // 启动文件监听
@@ -226,6 +234,10 @@ export class TemplateLoader {
     /**
      * 获取星级模板
      */
+    public getStageDigitTemplates(): Map<string, cv.Mat> {
+        return this.stageDigitTemplates;
+    }
+
     public getStarLevelTemplates(): Map<string, cv.Mat> {
         return this.starLevelTemplates;
     }
@@ -408,6 +420,38 @@ export class TemplateLoader {
         }
 
         logger.info(`[TemplateLoader] 英雄模板加载完成，共 ${this.championTemplates.size} 个`);
+    }
+
+    /**
+     * 加载顶栏阶段数字模板
+     * @description stageDigit 目录下的 1.png ~ 8.png，由 scripts/generate_stage_digit_templates.cjs 生成。
+     *              OCR 认不出阶段时用来兜底
+     */
+    private async loadStageDigitTemplates(): Promise<void> {
+        this.clearStageDigitTemplates();
+
+        if (!fs.existsSync(this.stageDigitTemplatePath)) {
+            logger.warn(`[TemplateLoader] 阶段数字模板目录不存在: ${this.stageDigitTemplatePath}`);
+            return;
+        }
+
+        for (const file of fs.readdirSync(this.stageDigitTemplatePath)) {
+            const digit = path.parse(file).name;
+            if (!/^\d\.png$/.test(file)) continue;
+
+            try {
+                const mat = await this.loadImageAsMat(path.join(this.stageDigitTemplatePath, file), {
+                    ensureAlpha: false,
+                    removeAlpha: true,
+                    grayscale: true,
+                });
+                if (mat) this.stageDigitTemplates.set(digit, mat);
+            } catch (e) {
+                logger.error(`[TemplateLoader] 加载阶段数字模板失败 [${file}]: ${e}`);
+            }
+        }
+
+        logger.info(`[TemplateLoader] 阶段数字模板加载完成，共 ${this.stageDigitTemplates.size} 个`);
     }
 
     /**
@@ -813,6 +857,15 @@ export class TemplateLoader {
     /**
      * 清理星级模板缓存
      */
+    private clearStageDigitTemplates(): void {
+        for (const mat of this.stageDigitTemplates.values()) {
+            if (mat && !mat.isDeleted()) {
+                mat.delete();
+            }
+        }
+        this.stageDigitTemplates.clear();
+    }
+
     private clearStarLevelTemplates(): void {
         for (const mat of this.starLevelTemplates.values()) {
             if (mat && !mat.isDeleted()) {
@@ -881,6 +934,7 @@ export class TemplateLoader {
         this.clearFightBoardSlotTemplates();
         this.clearLootOrbTemplates();
         this.clearButtonTemplates();
+        this.clearStageDigitTemplates();
 
         if (this.emptyEquipSlotTemplate && !this.emptyEquipSlotTemplate.isDeleted()) {
             this.emptyEquipSlotTemplate.delete();
