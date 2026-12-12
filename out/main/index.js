@@ -16725,9 +16725,9 @@ app.whenReady().then(async () => {
   console.log("✅ [Main] 原生模块检查通过");
   console.log("🚀 [Main] 正在加载业务模块...");
   try {
-    const ServicesModule = await import("./chunks/index-BhRGItMv.js");
+    const ServicesModule = await import("./chunks/index-68VMxpbV.js");
     hexService = ServicesModule.hexService;
-    const TftOperatorModule = await import("./chunks/TftOperator-CHYwOX2K.js").then((n) => n.T);
+    const TftOperatorModule = await import("./chunks/TftOperator-DTetPjPp.js").then((n) => n.T);
     tftOperator = TftOperatorModule.tftOperator;
     const LineupModule = await import("./chunks/index-BfmADLkg.js");
     lineupLoader = LineupModule.lineupLoader;
