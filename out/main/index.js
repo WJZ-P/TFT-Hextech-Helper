@@ -5996,6 +5996,14 @@ var IpcChannel = /* @__PURE__ */ ((IpcChannel2) => {
   IpcChannel2["WINDOW_MAXIMIZED_CHANGED"] = "window-maximized-changed";
   return IpcChannel2;
 })(IpcChannel || {});
+const EARLIEST_SURRENDER = { stage: 3, round: 1 };
+function clampSurrenderRound(stage, round) {
+  if (!Number.isFinite(stage) || stage < EARLIEST_SURRENDER.stage) return { ...EARLIEST_SURRENDER };
+  return {
+    stage: Math.min(7, Math.floor(stage)),
+    round: Math.max(1, Math.min(7, Math.floor(round) || 1))
+  };
+}
 const specialEquip = {
   //  特殊类型的装备，比如装备拆卸器，强化果实等
   "强化果实": {
@@ -16127,14 +16135,17 @@ class SettingsStore {
       autoSurrender: {
         enabled: false,
         //  默认关闭定时投降
-        stage: 2,
-        //  默认 2-7，也是游戏允许投降的最早回合
-        round: 7
+        ...EARLIEST_SURRENDER
       },
       analyticsClientId: ""
       //  默认为空，首次启动时由 AnalyticsManager 生成
     };
     this.store = new Store({ defaults });
+    const previous = this.store.get("autoSurrender");
+    const target = clampSurrenderRound(previous.stage, previous.round);
+    if (previous.stage !== target.stage || previous.round !== target.round) {
+      this.store.set("autoSurrender", { ...previous, ...target });
+    }
   }
   /**
    * 获取配置项（支持点号路径访问嵌套属性）
@@ -16725,15 +16736,15 @@ app.whenReady().then(async () => {
   console.log("✅ [Main] 原生模块检查通过");
   console.log("🚀 [Main] 正在加载业务模块...");
   try {
-    const ServicesModule = await import("./chunks/index-68VMxpbV.js");
+    const ServicesModule = await import("./chunks/index-HYvXwFBe.js");
     hexService = ServicesModule.hexService;
-    const TftOperatorModule = await import("./chunks/TftOperator-DTetPjPp.js").then((n) => n.T);
+    const TftOperatorModule = await import("./chunks/TftOperator-C_VUmaUm.js").then((n) => n.T);
     tftOperator = TftOperatorModule.tftOperator;
     const LineupModule = await import("./chunks/index-BfmADLkg.js");
     lineupLoader = LineupModule.lineupLoader;
     const GlobalHotkeyManagerModule = await import("./chunks/GlobalHotkeyManager-Cbcy0EP4.js");
     globalHotkeyManager = GlobalHotkeyManagerModule.globalHotkeyManager;
-    const TftWindowCaptureModule = await import("./chunks/TftWindowCapture-DoLtAuZj.js");
+    const TftWindowCaptureModule = await import("./chunks/TftWindowCapture-D7ZDl9wx.js");
     tftWindowCapture = TftWindowCaptureModule.tftWindowCapture;
     const TftWindowLocatorModule = await import("./chunks/TftWindowLocator-BLMFn8yS.js");
     tftWindowLocator = TftWindowLocatorModule.tftWindowLocator;
@@ -17054,11 +17065,12 @@ function registerHandler() {
   });
 }
 export {
-  sendOverlayPlayers as A,
-  closeOverlay as B,
-  GameConfigHelper as C,
-  analyticsManager as D,
-  AnalyticsEvent as E,
+  showOverlay as A,
+  sendOverlayPlayers as B,
+  closeOverlay as C,
+  GameConfigHelper as D,
+  analyticsManager as E,
+  AnalyticsEvent as F,
   GameStageType as G,
   ItemForgeType as I,
   LCUManager as L,
@@ -17086,11 +17098,11 @@ export {
   clockworkTrailsQuitNowButtonPoint as q,
   fightBoardSlotPoint as r,
   sleep as s,
-  minorBlessingSlot as t,
-  grandBlessingPoint as u,
-  starGodSlot as v,
-  IpcChannel as w,
-  isStandardChessMode as x,
-  LcuEventUri as y,
-  showOverlay as z
+  clampSurrenderRound as t,
+  minorBlessingSlot as u,
+  grandBlessingPoint as v,
+  starGodSlot as w,
+  IpcChannel as x,
+  isStandardChessMode as y,
+  LcuEventUri as z
 };
