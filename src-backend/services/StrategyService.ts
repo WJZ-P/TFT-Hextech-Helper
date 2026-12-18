@@ -47,6 +47,7 @@ import {
 } from "../TFTInfo/SeasonRegistry";
 import {gameStateManager} from "./GameStateManager";
 import {gameStageMonitor, GameStageEvent} from "./GameStageMonitor";
+import {clampSurrenderRound} from "../tft/utils/SurrenderSchedule";
 import {settingsStore} from "../utils/SettingsStore";
 import {lineupLoader} from "../lineup";
 import {LineupConfig, StageConfig, ChampionConfig} from "../lineup/LineupTypes";
@@ -108,9 +109,6 @@ enum SingleBuyResult {
     /** 其他失败原因 */
     FAILED = "FAILED",
 }
-
-/** 游戏允许投降的最早回合 */
-const EARLIEST_SURRENDER = { stage: 2, round: 7 };
 
 /** 连败达到这个次数才会为了止血 D 牌 */
 const LOSS_STREAK_ROLL_MIN_COUNT = 3;
@@ -2555,22 +2553,23 @@ export class StrategyService {
     }
 
     /**
-     * 定时投降：到了设置里指定的回合（最早 2-7）就投降
+     * 定时投降：到了设置里指定的回合（最早 3-1）就投降
      * @returns 有没有投降。没点成功时返回 false，这一回合照常运营，下一回合再试
      */
     private async trySurrenderOnSchedule(stage: number, round: number): Promise<boolean> {
         const config = settingsStore.get('autoSurrender');
         if (!config?.enabled) return false;
 
-        // 比设置的回合早、或者比游戏允许的最早回合早，都不投降
-        const order = (s: number, r: number) => s * 100 + r;
-        const target = Math.max(order(config.stage, config.round), order(EARLIEST_SURRENDER.stage, EARLIEST_SURRENDER.round));
-        if (order(stage, round) < target) return false;
+        const target = clampSurrenderRound(config.stage, config.round);
+        if (stage < target.stage || (stage === target.stage && round < target.round)) return false;
 
-        logger.info(`[StrategyService] 已到 ${stage}-${round}，按设置（${config.stage}-${config.round} 起）投降`);
-        // 先停掉后续阶段的操作，免得设置界面开着的时候去点棋盘
+        logger.info(`[StrategyService] 已到 ${stage}-${round}，按设置（${target.stage}-${target.round} 起）投降`);
+        // 打开设置期间暂停棋盘操作；截图或点击异常时也要恢复，避免之后的回合都被忽略。
         this.isGameEnded = true;
-        const surrendered = await tftOperator.surrender();
+        const surrendered = await tftOperator.surrender().catch(error => {
+            logger.error(`[StrategyService] 投降操作异常: ${error}`);
+            return false;
+        });
         if (!surrendered) {
             this.isGameEnded = false;
             logger.warn("[StrategyService] 投降没有成功，这一回合照常运营，下一回合再试");

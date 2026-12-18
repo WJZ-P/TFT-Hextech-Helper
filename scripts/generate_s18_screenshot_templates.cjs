@@ -22,7 +22,7 @@
  *
  * 【投降】设置界面的"发起投降"文字，和"确认投降"对话框里的对勾
  *   来源：投降菜单.png、投降确认.png（右侧玩家名已涂掉）
- *   输出：button/surrender_button.png、button/surrender_confirm_button.png，比各自的检测区域四周各小 8 像素
+ *   输出：button/surrender_button.png、button/surrender_confirm_button.png，以及 settings_close_button.png（关闭设置）
  *
  * 【战利品球】银色、蓝色球中间的"?"，截自 y 330 附近的球（大小随高度变化，见 TFTProtocolS18.lootOrbScaleAt）
  *   来源：基础战利品.png（右侧玩家名已涂掉）；金球没有完整截图，模板单独裁自 战利品_金色.png
@@ -55,6 +55,7 @@ const PLAY_AGAIN_SOURCE = '对局结算.png';
 
 /** "发起投降"文字和确认框对勾的裁剪区域 */
 const SURRENDER_BOXES = [
+    { source: '投降菜单.png', name: 'settings_close_button', box: { left: 937, top: 122, width: 24, height: 24 } },
     { source: '投降菜单.png', name: 'surrender_button', box: { left: 611, top: 576, width: 54, height: 18 } },
     { source: '投降确认.png', name: 'surrender_confirm_button', box: { left: 690, top: 394, width: 44, height: 26 } },
 ];

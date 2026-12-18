@@ -82,6 +82,17 @@ async function main() {
         console.log(`${digit}: ${meta.width}x${meta.height}`);
     }
     console.log(`${DIGITS.length} 个 → ${path.relative(ROOT, OUTPUT_DIR)}`);
+
+    // 3-1 是最早可投降的回合。取设置页下方变暗的顶栏，只保留文字，排除两侧图标。
+    // 本地 F3 截图不入库；缺少源图时仍可单独重新生成 1~8。
+    const source = path.join(ROOT, 'public/resources/debug/tft_window_snapshots/tft_20261218_105736_508.png');
+    if (fs.existsSync(source)) {
+        const dir = path.join(OUTPUT_DIR, '../stageText');
+        fs.mkdirSync(dir, { recursive: true });
+        await sharp(source).extract({ left: 511, top: 5, width: 23, height: 14 })
+            .removeAlpha().grayscale().png().toFile(path.join(dir, '3-1.png'));
+        console.log('3-1 → ' + path.relative(ROOT, dir));
+    }
 }
 
 main().catch(error => {

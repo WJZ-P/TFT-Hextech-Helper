@@ -1,5 +1,6 @@
 import React, { useState, useEffect, useCallback } from 'react';
 import styled, { keyframes } from 'styled-components';
+import {clampSurrenderRound, EARLIEST_SURRENDER} from "../../../src-backend/tft/utils/SurrenderSchedule";
 import {ThemeType} from "../../styles/theme.ts";
 import {hextechPanel, hextechPanelSeeThrough, hextechSectionTitle, hextechButtonGhost} from "../../styles/hextech.ts";
 import {usePageActive} from "../../hooks/usePageActive";
@@ -451,8 +452,8 @@ const SettingsPage = () => {
     const [queueTimeoutMinutes, setQueueTimeoutMinutes] = useState(5);
     // 定时投降：打到指定回合就投降
     const [autoSurrenderEnabled, setAutoSurrenderEnabled] = useState(false);
-    const [autoSurrenderStage, setAutoSurrenderStage] = useState(2);
-    const [autoSurrenderRound, setAutoSurrenderRound] = useState(7);
+    const [autoSurrenderStage, setAutoSurrenderStage] = useState(EARLIEST_SURRENDER.stage);
+    const [autoSurrenderRound, setAutoSurrenderRound] = useState(EARLIEST_SURRENDER.round);
 
     // 初始化时从后端获取设置
     useEffect(() => {
@@ -841,16 +842,6 @@ const SettingsPage = () => {
         }
     };
 
-    /**
-     * 把投降回合限制在游戏允许的范围内：最早 2-7，阶段 2~7，回合 1~7
-     */
-    const clampSurrenderRound = (stage: number, round: number) => {
-        const clampedStage = Math.max(2, Math.min(7, Math.floor(stage) || 2));
-        const clampedRound = Math.max(1, Math.min(7, Math.floor(round) || 1));
-        // 第 2 阶段只有 2-7 可以投降
-        return { stage: clampedStage, round: clampedStage === 2 ? 7 : clampedRound };
-    };
-
     /** 切换定时投降开关 */
     const handleToggleAutoSurrender = async () => {
         const newEnabled = !autoSurrenderEnabled;
@@ -1053,13 +1044,13 @@ const SettingsPage = () => {
                     <SettingInfo>
                         <SettingText>
                             <h3>定时投降</h3>
-                            <p>匹配 / 排位打到指定回合时自动投降并开始下一局，最早 2-7（发条鸟模式不生效）。</p>
+                            <p>匹配 / 排位打到指定回合时自动投降并开始下一局，最早 {EARLIEST_SURRENDER.stage}-{EARLIEST_SURRENDER.round}（发条鸟模式不生效）。</p>
                         </SettingText>
                     </SettingInfo>
                     <DelayRangeRow>
                         <NumberInput
                             type="number"
-                            min={2}
+                            min={EARLIEST_SURRENDER.stage}
                             max={7}
                             value={autoSurrenderStage}
                             onChange={(e) => handleAutoSurrenderChange(Number(e.target.value), autoSurrenderRound)}
@@ -1071,7 +1062,6 @@ const SettingsPage = () => {
                             max={7}
                             value={autoSurrenderRound}
                             onChange={(e) => handleAutoSurrenderChange(autoSurrenderStage, Number(e.target.value))}
-                            disabled={autoSurrenderStage === 2}
                         />
                         <span>回合</span>
                         <ToggleSwitch onClick={handleToggleAutoSurrender}>

@@ -38,6 +38,8 @@ const MATCH_THRESHOLDS = {
      * S18 / S19 截图实测：27 张图的数字全部认对，正确数字的得分最低 0.85（位置和模板差半个像素时）
      */
     STAGE_DIGIT: 0.70,
+    /** 3-1 设置页暗图与正常亮度截图得分均在 0.999 以上，其余样本最高 0.744。 */
+    STAGE_TEXT: 0.92,
     /** 按钮匹配阈值 (按钮有明显文字特征，阈值设较高) */
     BUTTON: 0.80,
     /**
@@ -538,6 +540,21 @@ export class TemplateMatcher {
         }
     }
 
+    /** 直接匹配整段文字。归一化相关系数消除设置页遮罩带来的亮度、对比度变化。 */
+    public matchFullStageText(gray: cv.Mat): string | null {
+        const result = new cv.Mat();
+        try {
+            for (const [text, template] of templateLoader.getStageTextTemplates()) {
+                if (template.cols > gray.cols || template.rows > gray.rows) continue;
+                cv.matchTemplate(gray, template, result, cv.TM_CCOEFF_NORMED);
+                if (result.data32F.some(score => score >= MATCH_THRESHOLDS.STAGE_TEXT)) return text;
+            }
+            return null;
+        } finally {
+            result.delete();
+        }
+    }
+
     /**
      * 用数字模板读顶栏的阶段文字（如 "2-1"）
      * @description OCR 认不出来时的兜底。每个数字模板在图里找匹配位置，同一个位置只留得分最高的数字，
@@ -599,13 +616,13 @@ export class TemplateMatcher {
      * @param targetMat 目标图像 (需要是 RGB 3 通道)
      * @param buttonName 按钮名称，例如 "clockwork_quit_button"
      * @param threshold 匹配阈值，默认 MATCH_THRESHOLDS.BUTTON
-     * @returns 匹配结果对象，包含 matched (是否匹配) 和 confidence (置信度)
+     * @returns 匹配成功时 center 是按钮中心相对于检测区域左上角的位置
      */
     public matchButton(
         targetMat: cv.Mat,
         buttonName: string,
         threshold: number = MATCH_THRESHOLDS.BUTTON
-    ): { matched: boolean; confidence: number } {
+    ): { matched: boolean; confidence: number; center?: { x: number; y: number } } {
         const templateMat = templateLoader.getButtonTemplate(buttonName);
         
         if (!templateMat) {
@@ -656,7 +673,11 @@ export class TemplateMatcher {
                 );
             }
 
-            return { matched, confidence };
+            const center = matched ? {
+                x: minMax.maxLoc.x + Math.floor(templateMat.cols / 2),
+                y: minMax.maxLoc.y + Math.floor(templateMat.rows / 2),
+            } : undefined;
+            return { matched, confidence, center };
         } catch (e) {
             logger.error(`[TemplateMatcher] 按钮匹配出错: ${e}`);
             return { matched: false, confidence: 0 };

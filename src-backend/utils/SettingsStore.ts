@@ -1,5 +1,6 @@
 import type {Rectangle} from 'electron';
 import Store from 'electron-store';
+import {clampSurrenderRound, EARLIEST_SURRENDER} from "../tft/utils/SurrenderSchedule";
 import {TFTMode} from "../TFTProtocol";
 import {LogMode} from "../types/AppTypes";
 
@@ -90,7 +91,7 @@ interface AppSettings {
         enabled: boolean,       // 是否启用
         minutes: number,        // 超时分钟数
     },
-    // 定时投降（匹配 / 排位打到指定回合就投降，最早 2-7）
+    // 定时投降（匹配 / 排位打到指定回合就投降，最早 3-1）
     autoSurrender: {
         enabled: boolean,       // 是否启用
         stage: number,          // 阶段，如 3-2 的 3
@@ -143,12 +144,16 @@ class SettingsStore {
             },
             autoSurrender: {
                 enabled: false,         //  默认关闭定时投降
-                stage: 2,               //  默认 2-7，也是游戏允许投降的最早回合
-                round: 7,
+                ...EARLIEST_SURRENDER,
             },
             analyticsClientId: '',       //  默认为空，首次启动时由 AnalyticsManager 生成
         }
-        this.store = new Store<AppSettings>({defaults})
+        this.store = new Store<AppSettings>({defaults});
+        const previous = this.store.get('autoSurrender');
+        const target = clampSurrenderRound(previous.stage, previous.round);
+        if (previous.stage !== target.stage || previous.round !== target.round) {
+            this.store.set('autoSurrender', { ...previous, ...target });
+        }
     }
 
     /**

@@ -34,7 +34,7 @@ import {
     SimplePoint,
 } from "./TFTProtocol";
 // 界面点位：S18 虚幻客户端（1280x720 客户区）
-// 底部 HUD（商店、等级、金币、升级/刷新按钮）发条鸟模式整体左移，通过 this.hud 按模式选取
+// 底部 HUD（商店、升级/刷新按钮）发条鸟模式整体左移，通过 this.hud 按模式选取
 import {
     benchSlotPoints,
     benchSlotRegion,
@@ -64,9 +64,7 @@ import {
     shopSlotClockwork,
     shopSlotNameRegionsClockwork,
     levelRegion,
-    levelRegionClockwork,
     coinRegion,
-    coinRegionClockwork,
     streakIconRegion,
     streakIconRegionClockwork,
     streakCountRegion,
@@ -86,10 +84,8 @@ import {
     playAgainButtonPoint,
     playAgainButtonRegion,
     settingsButtonPoint,
-    settingsCloseButtonPoint,
-    surrenderButtonPoint,
+    settingsCloseButtonRegion,
     surrenderButtonRegion,
-    surrenderConfirmButtonPoint,
     surrenderConfirmButtonRegion,
 } from "./TFTProtocolS18";
 // 赛季数据通过统一管理接口访问
@@ -128,6 +124,9 @@ import type {
 } from "./tft";
 import { sleep } from "./utils/HelperTools";
 import type { OcrPreprocessOptions } from "./tft/recognition/ScreenCapture";
+import { locateHud, matchCoinCount, matchLevelInfo, type HudField } from "./tft/recognition/HudDigits";
+
+type LevelInfo = { level: number; currentXp: number; totalXp: number };
 
 /** 等级 / 经验 OCR 预处理：经验值文字偏暗，阈值调低（S18 截图实测 120 时三个样本全部能解析） */
 const LEVEL_OCR_OPTIONS: OcrPreprocessOptions = { threshold: 120 };
@@ -271,7 +270,7 @@ class TftOperator {
 
     /**
      * 当前模式的 HUD 点位
-     * @description 发条鸟模式的商店、等级、金币、升级/刷新按钮整体左移 69px，装备栏左移 3px，其余模式用常规布局
+     * @description 发条鸟模式的商店、升级/刷新按钮整体左移 69px，装备栏左移 3px，其余模式用常规布局
      */
     private get hud() {
         const isClockwork = this.activeMode === TFTMode.CLOCKWORK_TRAILS;
@@ -279,8 +278,6 @@ class TftOperator {
             ? {
                 shopSlot: shopSlotClockwork,
                 shopSlotNameRegions: shopSlotNameRegionsClockwork,
-                levelRegion: levelRegionClockwork,
-                coinRegion: coinRegionClockwork,
                 streakIconRegion: streakIconRegionClockwork,
                 streakCountRegion: streakCountRegionClockwork,
                 refreshShopPoint: refreshShopPointClockwork,
@@ -289,7 +286,7 @@ class TftOperator {
                 heldHintRegion: heldHintRegionClockwork,
                 equipmentRegion: equipmentRegionClockwork,
             }
-            : { shopSlot, shopSlotNameRegions, levelRegion, coinRegion, streakIconRegion, streakCountRegion, refreshShopPoint, buyExpPoint, buyExpIconRegion, heldHintRegion, equipmentRegion };
+            : { shopSlot, shopSlotNameRegions, streakIconRegion, streakCountRegion, refreshShopPoint, buyExpPoint, buyExpIconRegion, heldHintRegion, equipmentRegion };
     }
 
     /** 同步游戏窗口位置的定时器（虚幻客户端窗口可以拖动，需要持续跟随） */
@@ -480,24 +477,28 @@ class TftOperator {
      */
     public async getGameStage(): Promise<GameStageResult> {
         try {
-            /**
-             * 阶段识别统一使用 `forOCR=false`（原图，不做二值化/灰度等预处理）。
-             *
-             * 原因：海克斯出现时背景会整体变暗，二值化(threshold)会丢失大量细节，
-             * 直接导致 "2-1" 这类阶段文字被"吃掉"。用原图 OCR 能保留色彩/对比信息。
-             */
-            const recognizeStageText = async (region: Region): Promise<string> => {
-                const rawPng = await screenCapture.captureRegionAsPng(region, false);
-                const text = await ocrService.recognize(rawPng, OcrWorkerType.GAME_STAGE);
-                if (parseStageStringToEnum(text) !== GameStageType.UNKNOWN) return text;
+            // 同一帧保留彩色原图给 OCR、灰度图给模板；不二值化，避免设置页遮罩吃掉文字。
+            const recognizeStageText = async (region: Region, normalLayout = false): Promise<string> => {
+                const raw = await screenCapture.captureRegionAsMat(region);
+                const gray = new cv.Mat();
+                try {
+                    cv.cvtColor(raw, gray, cv.COLOR_RGB2GRAY);
+                    // 3-1 先匹配完整顶栏文字，避免 OCR 误读成另一个格式合法的回合。
+                    if (normalLayout) {
+                        const full = templateMatcher.matchFullStageText(gray);
+                        if (full) return full;
+                    }
+                    const png = await screenCapture.encodePng(raw, false);
+                    const text = (await ocrService.recognize(png, OcrWorkerType.GAME_STAGE)).replace(/\s/g, "");
+                    if (parseStageStringToEnum(text) !== GameStageType.UNKNOWN) return text;
 
-                // OCR 没读出合法的阶段，用数字模板兜底
-                const matched = await this.matchStageTextByTemplate(region);
-                if (matched) {
-                    logger.debug(`[TftOperator] 阶段 OCR 读到 "${text.trim()}"，模板匹配读到 ${matched}`);
-                    return matched;
+                    const matched = templateMatcher.matchStageText(gray);
+                    if (matched) logger.debug(`[TftOperator] 阶段 OCR 读到 "${text}"，模板匹配读到 ${matched}`);
+                    return matched ?? text;
+                } finally {
+                    gray.delete();
+                    raw.delete();
                 }
-                return text;
             };
 
             // 从设置中获取当前游戏模式，根据模式选择识别策略
@@ -533,7 +534,7 @@ class TftOperator {
 
             // 1. 先尝试标准区域 (2-1, 3-5, 4-2 等)
             const normalRegion = this.getStageAbsoluteRegion(false);
-            stageText = await recognizeStageText(normalRegion);
+            stageText = await recognizeStageText(normalRegion, true);
 
             // 2. 如果标准区域识别失败，尝试 Stage 1 区域
             //    （第一阶段的 UI 位置略有不同）
@@ -1800,14 +1801,21 @@ class TftOperator {
         this.ensureInitialized();
         if (!templateLoader.isReady()) return false;
 
-        const waitForButton = async (region: SimpleRegion, name: string): Promise<boolean> => {
-            const deadline = Date.now() + SURRENDER_STEP_TIMEOUT_MS;
+        const clickButton = async (region: SimpleRegion, name: string, timeout = SURRENDER_STEP_TIMEOUT_MS) => {
+            const deadline = Date.now() + timeout;
             for (;;) {
                 const mat = await screenCapture.captureGameRegionAsMat(region);
+                let center: SimplePoint | undefined;
                 try {
-                    if (templateMatcher.matchButton(mat, name).matched) return true;
+                    center = templateMatcher.matchButton(mat, name).center;
                 } finally {
                     mat.delete();
+                }
+                if (center) {
+                    const point = { x: region.leftTop.x + center.x, y: region.leftTop.y + center.y };
+                    logger.debug(`[TftOperator] 点击 ${name} (${point.x}, ${point.y})`);
+                    await mouseController.clickAt(point, MouseButtonType.LEFT);
+                    return true;
                 }
                 if (Date.now() >= deadline) return false;
                 await sleep(100);
@@ -1815,39 +1823,19 @@ class TftOperator {
         };
 
         await mouseController.clickAt(settingsButtonPoint, MouseButtonType.LEFT);
-        if (!await waitForButton(surrenderButtonRegion, "surrender_button")) {
+        if (!await clickButton(surrenderButtonRegion, "surrender_button")) {
             logger.warn("[TftOperator] 投降失败：没有看到设置界面的【发起投降】");
-            await mouseController.clickAt(settingsCloseButtonPoint, MouseButtonType.LEFT);
+            await clickButton(settingsCloseButtonRegion, "settings_close_button", 0);
             return false;
         }
-
-        await mouseController.clickAt(surrenderButtonPoint, MouseButtonType.LEFT);
-        if (!await waitForButton(surrenderConfirmButtonRegion, "surrender_confirm_button")) {
+        if (!await clickButton(surrenderConfirmButtonRegion, "surrender_confirm_button")) {
             logger.warn("[TftOperator] 投降失败：点了【发起投降】但没有出现确认框（可能还没到可以投降的回合）");
-            await mouseController.clickAt(settingsCloseButtonPoint, MouseButtonType.LEFT);
+            await clickButton(settingsCloseButtonRegion, "settings_close_button", 0);
             return false;
         }
 
-        await mouseController.clickAt(surrenderConfirmButtonPoint, MouseButtonType.LEFT);
         logger.info("[TftOperator] 已确认投降");
         return true;
-    }
-
-    /**
-     * 用数字模板读某个区域里的阶段文字
-     * @param region 阶段文字区域 (绝对坐标)
-     * @returns 阶段文字，如 "2-1"；读不到为 null
-     */
-    private async matchStageTextByTemplate(region: Region): Promise<string | null> {
-        if (!templateLoader.isReady()) return null;
-
-        const mat = await screenCapture.captureRegionAsMat(region);
-        try {
-            cv.cvtColor(mat, mat, cv.COLOR_RGB2GRAY);
-            return templateMatcher.matchStageText(mat);
-        } finally {
-            mat.delete();
-        }
     }
 
     /**
@@ -1921,63 +1909,75 @@ class TftOperator {
         }
     }
 
-    /**
-     * 获取当前等级信息
-     * @description 通过 OCR 识别左下角等级区域，解析等级和经验值
-     * @returns 等级信息对象，包含当前等级、当前经验值、升级所需总经验值
-     * 
-     * @example
-     * // 扫描区域内容示例: "4级  4/6"
-     * const levelInfo = await operator.getLevelInfo();
-     * // 返回: { level: 4, currentXp: 4, totalXp: 6 }
-     */
-    public async getLevelInfo(): Promise<{ level: number; currentXp: number; totalXp: number } | null> {
-        this.ensureInitialized();
-
+    /** 先 OCR，再用同一帧的原始灰度图兜底，避免跨帧拼接等级和经验。 */
+    private async readHud(field: "level"): Promise<LevelInfo | null>;
+    private async readHud(field: "coin"): Promise<number | null>;
+    private async readHud(field: HudField): Promise<LevelInfo | number | null> {
+        const coin = field === "coin";
+        const region = coin ? coinRegion : levelRegion;
+        const raw = await screenCapture.captureGameRegionAsMat(region);
+        const gray = new cv.Mat();
         try {
-            // 1. 计算等级区域的绝对坐标
-            const levelRegion = this.hud.levelRegion;
-            const absoluteRegion = new Region(
-                Math.round(this.gameWindowRegion!.x + levelRegion.leftTop.x),
-                Math.round(this.gameWindowRegion!.y + levelRegion.leftTop.y),
-                Math.round(levelRegion.rightBottom.x - levelRegion.leftTop.x),
-                Math.round(levelRegion.rightBottom.y - levelRegion.leftTop.y)
-            );
-
-            // 2. 截图并 OCR 识别
-            // S18 的经验值（"4/20"）字小且偏暗，默认阈值 160 会把笔画抹掉，调低到 120
-            const pngBuffer = await screenCapture.captureRegionAsPng(absoluteRegion, true, LEVEL_OCR_OPTIONS);
-            const text = await ocrService.recognize(pngBuffer, OcrWorkerType.LEVEL);
-            
-            // logger.info(`[TftOperator] 等级区域 OCR 结果: "${text}"`);
-
-            // 3. 解析文本，格式示例: "4级  4/6" 或 "4级 4/6"
-            // 正则匹配: 数字 + "级" + 空格 + 数字 + "/" + 数字
-            const match = text.match(/(\d+)\s*级\s*(\d+)\s*\/\s*(\d+)/);
-            
-            if (match) {
-                const level = parseInt(match[1], 10);
-                const currentXp = parseInt(match[2], 10);
-                const totalXp = parseInt(match[3], 10);
-
-                logger.info(`[TftOperator] 等级解析成功: Lv.${level}, 经验 ${currentXp}/${totalXp}`);
-                
-                return { level, currentXp, totalXp };
+            cv.cvtColor(raw, gray, cv.COLOR_RGB2GRAY);
+            const templates = templateLoader.getHudDigitTemplates();
+            const { crop, anchor } = locateHud(gray, field, templates);
+            const roi = raw.roi(crop);
+            // roi 可能不连续，转为紧凑排列再交给 sharp。
+            const input = new cv.Mat();
+            let text = "";
+            let ocrError: unknown;
+            try {
+                roi.copyTo(input);
+                const png = await screenCapture.encodePng(input, true, coin ? COIN_OCR_OPTIONS : LEVEL_OCR_OPTIONS);
+                text = (await ocrService.recognize(png, coin ? OcrWorkerType.GAME_STAGE : OcrWorkerType.LEVEL))
+                    .replace(/\s/g, "");
+            } catch (error) {
+                ocrError = error;
+                logger.warn(`[TftOperator] ${field} OCR 异常，尝试模板匹配: ${error}`);
+            } finally {
+                input.delete();
+                roi.delete();
             }
 
-            // 4. 兜底策略：当 "/" 被误识别为 "1" 时，尝试修复
-            // 例如 "4级 416" 应该是 "4级 4/6"，"4级 12116" 应该是 "4级 12/16"
-            const fallbackResult = this.tryFixMisrecognizedXp(text);
-            if (fallbackResult) {
-                logger.info(
-                    `[TftOperator] 等级解析成功(兜底修复): Lv.${fallbackResult.level}, ` +
-                    `经验 ${fallbackResult.currentXp}/${fallbackResult.totalXp}`
-                );
-                return fallbackResult;
+            if (coin) {
+                if (/^(0|[1-9]\d{0,2})$/.test(text) && (!anchor || text.length === anchor.count)) {
+                    return Number(text);
+                }
+                const matched = anchor && matchCoinCount(gray, templates, anchor);
+                // OCR 服务异常不等于界面被挡住，避免触发关闭弹窗的点击。
+                if (matched === null && ocrError) throw ocrError;
+                logger.debug(`[TftOperator] 金币 OCR: "${text}"，模板: ${matched}`);
+                return matched;
             }
 
-            logger.warn(`[TftOperator] 等级解析失败，无法匹配格式: "${text}"`);
-            return null;
+            const match = text.match(/^([1-9]|10)级(0|[1-9]\d?)\/([1-9]\d?)$/);
+            if (match && Number(match[2]) < Number(match[3]) && (!anchor || match[1].length === anchor.count)) {
+                return { level: Number(match[1]), currentXp: Number(match[2]), totalXp: Number(match[3]) };
+            }
+            const matched = anchor && matchLevelInfo(gray, templates, anchor);
+            if (matched) {
+                logger.debug(`[TftOperator] 等级 OCR: "${text}"，模板: ${JSON.stringify(matched)}`);
+                return matched;
+            }
+            // 模板缺失或字形未覆盖时，保留原有的斜杠纠错。
+            return this.tryFixMisrecognizedXp(text);
+        } finally {
+            gray.delete();
+            raw.delete();
+        }
+    }
+
+    /** 识别左下角等级及经验，例如 "4级 4/10"。 */
+    public async getLevelInfo(): Promise<LevelInfo | null> {
+        this.ensureInitialized();
+        try {
+            const info = await this.readHud("level");
+            if (info) {
+                logger.info(`[TftOperator] 等级解析成功: Lv.${info.level}, 经验 ${info.currentXp}/${info.totalXp}`);
+            } else {
+                logger.warn("[TftOperator] 等级 OCR 和模板匹配均失败");
+            }
+            return info;
         } catch (error) {
             logger.error(`[TftOperator] 获取等级信息异常: ${error}`);
             return null;
@@ -1990,7 +1990,7 @@ class TftOperator {
      * @returns 修复后的等级信息，无法修复返回 null
      * 
      * @description TFT 经验值规则：
-     * - totalXp 只有固定的几个值: 2, 6, 10, 20, 36, 48, 76, 84
+     * - 只在缺少斜杠且模板也未读出时用已知分母限制切分，正常读数不依赖此表
      * - currentXp 范围是 0 ~ totalXp-1（可以是奇数，比如通过任务/战斗获得 1 点经验）
      * - currentXp 和 totalXp 最多都是两位数
      * 
@@ -2006,16 +2006,15 @@ class TftOperator {
      * 2. 先假设 "/" 被误识别，遍历数字串里可能是 "/" 的字符；都不合法再假设 "/" 丢失，遍历所有切分位置
      * 3. 检查切分后的 currentXp 和 totalXp 是否符合规则
      */
-    private tryFixMisrecognizedXp(text: string): { level: number; currentXp: number; totalXp: number } | null {
-        // TFT 各等级升级所需经验（totalXp 的所有合法值）
-        // 等级3=2, 等级4=6, 等级5=10, 等级6=20, 等级7=36, 等级8=60, 等级9=68, 等级10=68
-        const VALID_TOTAL_XP = new Set([2, 6, 10, 20, 36, 60, 68]);
+    private tryFixMisrecognizedXp(text: string): LevelInfo | null {
+        // 不同模式分母可能不同，例如 5 级在截图中有 18 和 20 两种。
+        const VALID_TOTAL_XP = new Set([2, 6, 10, 18, 20, 36, 60, 68]);
         
         // "/" 可能被误识别的字符（斜杠形状类似 1、7，有时也会识别成 0）
         const SLASH_MISRECOGNIZED_CHARS = ['1', '7', '0'];
 
         // 匹配 "X级 纯数字" 格式（没有 / 的情况）
-        const match = text.match(/(\d+)\s*级\s*(\d+)/);
+        const match = text.match(/^([1-9]|10)级(\d{2,5})$/);
         if (!match) return null;
 
         const level = parseInt(match[1], 10);
@@ -2064,68 +2063,29 @@ class TftOperator {
         return null;
     }
 
-    /**
-     * 获取当前持有的金币数量
-     * @description 通过 OCR 识别左下角金币区域，解析当前金币数
-     *              金币显示区域只会出现 0-9 的数字，复用 GAME_STAGE worker
-     * @returns 金币数量，识别失败返回 null
-     * 
-     * @example
-     * const coins = await operator.getCoinCount();
-     * // 返回: 50 (当前持有 50 金币)
-     */
+    /** OCR、数字模板都读不到时，才走原有的关闭遮挡重试。 */
     public async getCoinCount(): Promise<number | null> {
         this.ensureInitialized();
-
         try {
-            // 1. 计算金币区域的绝对坐标
-            const coinRegion = this.hud.coinRegion;
-            const absoluteRegion = new Region(
-                Math.round(this.gameWindowRegion!.x + coinRegion.leftTop.x),
-                Math.round(this.gameWindowRegion!.y + coinRegion.leftTop.y),
-                Math.round(coinRegion.rightBottom.x - coinRegion.leftTop.x),
-                Math.round(coinRegion.rightBottom.y - coinRegion.leftTop.y)
-            );
-
-            // 2. 截图并 OCR 识别
-            // 复用 GAME_STAGE worker，因为金币只会是 0-9 的数字
-            // S18 的金币图标紧挨着数字、随数字位数一起移动，没法靠裁剪排除，用 RGB 最小值灰度把它压暗
-            const pngBuffer = await screenCapture.captureRegionAsPng(absoluteRegion, true, COIN_OCR_OPTIONS);
-            const text = await ocrService.recognize(pngBuffer, OcrWorkerType.GAME_STAGE);
-
-            // 3. 解析数字（去除空格和非数字字符）
-            const cleanText = text.replace(/\D/g, "");
-
-            if (cleanText.length > 0) {
-                const coinCount = parseInt(cleanText, 10);
-                logger.info(`[TftOperator] 金币识别成功: ${coinCount}`);
-                return coinCount;
+            const coins = await this.readHud("coin");
+            if (coins !== null) {
+                logger.info(`[TftOperator] 金币识别成功: ${coins}`);
+                return coins;
             }
+            logger.warn("[TftOperator] 金币 OCR 和模板匹配均失败，尝试点击关闭遮挡...");
 
-            // 4. 识别失败：可能有弹窗/海克斯选择/事件遮挡，尝试点击关闭遮挡
-            logger.warn(`[TftOperator] 金币解析失败，OCR 结果: "${text}"，尝试点击关闭遮挡...`);
-            
-            // 4.1 先点击海克斯槽位 2（可能是海克斯选择弹窗遮挡了金币区域）
+            // 先点击海克斯槽位 2（可能是海克斯选择弹窗遮挡了金币区域）
             await mouseController.clickAt(hexSlot.SLOT_2, MouseButtonType.LEFT);
             await sleep(50);
 
-            // 4.2 再点击商店槽位 3 关闭可能的其他遮挡弹窗/事件
+            // 再点击商店槽位 3 关闭可能的其他遮挡弹窗/事件
             await this.buyAtSlot(3);
             await sleep(100);  // 等待弹窗关闭动画
 
-            // 5. 重新尝试识别一次
-            const retryBuffer = await screenCapture.captureRegionAsPng(absoluteRegion, true, COIN_OCR_OPTIONS);
-            const retryText = await ocrService.recognize(retryBuffer, OcrWorkerType.GAME_STAGE);
-            const retryClean = retryText.replace(/\D/g, "");
-
-            if (retryClean.length > 0) {
-                const coinCount = parseInt(retryClean, 10);
-                logger.info(`[TftOperator] 金币重试识别成功: ${coinCount}`);
-                return coinCount;
-            }
-
-            logger.warn(`[TftOperator] 金币重试仍失败，OCR 结果: "${retryText}"`);
-            return null;
+            const retry = await this.readHud("coin");
+            if (retry === null) logger.warn("[TftOperator] 金币重试仍失败");
+            else logger.info(`[TftOperator] 金币重试识别成功: ${retry}`);
+            return retry;
         } catch (error) {
             logger.error(`[TftOperator] 获取金币数量异常: ${error}`);
             return null;

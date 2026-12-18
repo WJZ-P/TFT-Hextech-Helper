@@ -115,19 +115,22 @@ export class ScreenCapture {
 
         // nut-js 返回 BGRA，需要先转换为 RGBA，否则颜色会偏/颠倒
         const mat = new cv.Mat(screenshot.height, screenshot.width, cv.CV_8UC4);
-        mat.data.set(new Uint8Array(screenshot.data));
-        cv.cvtColor(mat, mat, cv.COLOR_BGRA2RGBA);
+        try {
+            mat.data.set(new Uint8Array(screenshot.data));
+            cv.cvtColor(mat, mat, cv.COLOR_BGRA2RGBA);
+            return await this.encodePng(mat, forOCR, ocrOptions);
+        } finally {
+            mat.delete();
+        }
+    }
 
-        // 拷贝一份 RGBA Buffer 供 sharp 使用，避免 mat.delete() 释放内存后被引用
-        const rgbaBuffer = Buffer.from(mat.data);
-
-        let pipeline = sharp(rgbaBuffer, {
-            raw: {
-                width: screenshot.width,
-                height: screenshot.height,
-                channels: 4, // RGBA
-            },
-        });
+    /** 从同一帧 RGB/RGBA 原图生成 OCR 输入；调用方保留原图用于模板匹配。 */
+    public async encodePng(mat: cv.Mat, forOCR: boolean, ocrOptions: OcrPreprocessOptions = {}): Promise<Buffer> {
+        const width = mat.cols;
+        const height = mat.rows;
+        const channels = mat.channels() as 3 | 4;
+        const pixels = Buffer.from(mat.data);
+        let pipeline = sharp(pixels, { raw: { width, height, channels } });
 
         if (forOCR) {
             // OCR 专用流程：放大 + 灰度 + 二值化 + 锐化
@@ -135,20 +138,20 @@ export class ScreenCapture {
 
             if (ocrOptions.grayscale === 'minChannel') {
                 // 先按 RGB 最小值转成单通道，再走同样的放大和二值化
-                const pixelCount = screenshot.width * screenshot.height;
+                const pixelCount = width * height;
                 const minChannel = Buffer.alloc(pixelCount);
                 for (let i = 0; i < pixelCount; i++) {
-                    const offset = i * 4;
-                    minChannel[i] = Math.min(rgbaBuffer[offset], rgbaBuffer[offset + 1], rgbaBuffer[offset + 2]);
+                    const offset = i * channels;
+                    minChannel[i] = Math.min(pixels[offset], pixels[offset + 1], pixels[offset + 2]);
                 }
                 pipeline = sharp(minChannel, {
-                    raw: { width: screenshot.width, height: screenshot.height, channels: 1 },
+                    raw: { width, height, channels: 1 },
                 });
             }
 
             pipeline = pipeline.resize({
-                width: Math.round(screenshot.width * 3),
-                height: Math.round(screenshot.height * 3),
+                width: width * 3,
+                height: height * 3,
                 kernel: "lanczos3",
             });
             if (ocrOptions.grayscale !== 'minChannel') {
@@ -161,11 +164,7 @@ export class ScreenCapture {
         }
         // 非 OCR 场景保持原图，不做任何处理
 
-        try {
-            return await pipeline.toFormat("png").toBuffer();
-        } finally {
-            mat.delete();
-        }
+        return pipeline.png().toBuffer();
     }
 
 

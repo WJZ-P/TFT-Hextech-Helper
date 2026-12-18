@@ -9,7 +9,7 @@
  *   - 数据来源：public/gamePhotos/S18 下的截图，用像素扫描测量（格子轮廓、文字包围盒、边框边缘）
  *
  * 布局差异：
- *   常规模式和发条鸟模式的底部 HUD（等级、金币、商店、升级/刷新按钮）位置不同，发条鸟整体左移 69px，
+ *   常规模式和发条鸟模式的底部 HUD（商店、升级/刷新按钮）位置不同，旧发条鸟整体左移 69px，
  *   这些点位提供了 xxx（常规）和 xxxClockwork（发条鸟）两套；左侧装备栏发条鸟偏左 3px；棋盘、备战席两种模式相同。
  *
  * 不需要的点位：发条鸟阵亡后的"现在退出"按钮（打完会自动回到主菜单）
@@ -52,20 +52,17 @@ function shiftRegionsX<T extends Record<string, SimpleRegion>>(regions: T, dx: n
 // 底部 HUD：等级、金币、升级 / 刷新按钮
 // ============================================================================
 
-//  左下角等级 region，包含等级和经验（"5级" 文字 x 232-252，"4/20" 文字 x 317-335，y 592-603）
-//  getLevelInfo 按 "5级 4/20" 的格式解析，两段文字都要框进来
+// 等级和金币单独定位：旧发条鸟、12/18 新布局（含常规模式）、旧常规模式。
+// 搜索框覆盖三种布局，识别到“级”和金币图标后再裁出相应的 OCR 窗口。
+export const HUD_TEXT_OFFSETS = { oldClockwork: 0, current: 24, oldNormal: 69 } as const;
 export const levelRegion = {
-    leftTop: { x: 229, y: 589 },
+    leftTop: { x: 160, y: 589 },
     rightBottom: { x: 345, y: 606 }
 }
-export const levelRegionClockwork = shiftRegionX(levelRegion, CLOCKWORK_HUD_OFFSET_X);
-
-//  持有金币 region（数字居中显示，"22" 文字 x 679-694, y 594-604）
 export const coinRegion = {
-    leftTop: { x: 671, y: 591 },
+    leftTop: { x: 586, y: 591 },
     rightBottom: { x: 702, y: 607 }
 }
-export const coinRegionClockwork = shiftRegionX(coinRegion, CLOCKWORK_HUD_OFFSET_X);
 
 //  金币右边的连胜 / 连败：火焰图标（蓝色是连败，橙色是连胜，灰色是没有），右边是次数
 export const streakIconRegion = {
@@ -592,17 +589,16 @@ export const exitGameButtonRegion = {
 
 //  右上角的设置按钮（齿轮）
 export const settingsButtonPoint = { x: 1136, y: 12 }
-//  设置界面右上角的关闭按钮（X）
-export const settingsCloseButtonPoint = { x: 949, y: 134 }
-//  设置界面的"发起投降"按钮（边框 x 586-690, y 571-598，文字 x 615-660, y 579-590）
-export const surrenderButtonPoint = { x: 638, y: 585 }
-//  按钮文字的检测区域，比模板（54x18）四周各大 8 像素
+// 新设置菜单增加音频选项，“发起投降”中心从 y=585 移到 631，右上角 X 从 134 移到 88。
+// 搜索范围覆盖两版，点击位置使用匹配结果的中心。
+export const settingsCloseButtonRegion = {
+    leftTop: { x: 929, y: 66 },
+    rightBottom: { x: 969, y: 156 },
+}
 export const surrenderButtonRegion = {
     leftTop: { x: 603, y: 568 },
-    rightBottom: { x: 673, y: 602 },
+    rightBottom: { x: 673, y: 648 },
 }
-//  "确认投降"对话框的"✓"按钮（边框 x 653-772, y 389-427，对勾 x 704-720, y 400-414）
-export const surrenderConfirmButtonPoint = { x: 712, y: 408 }
 //  对勾的检测区域，比模板（44x26）四周各大 8 像素
 export const surrenderConfirmButtonRegion = {
     leftTop: { x: 682, y: 386 },
